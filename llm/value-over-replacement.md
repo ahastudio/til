@@ -86,7 +86,8 @@ AI를 전혀 쓰지 않는 것이 meat proxy보다 낫지만, 가장 좋은 것�
 
 ### 두 가지 우위의 지속성
 
-HN의 mike_hearn은 코드베이스 친숙함도 의사소통도 오래갈 우위가 아니며 이미 아니라고 반박했다.
+HN의 mike_hearn은 코드베이스 친숙함도 의사소통도 오래갈 우위가 아니며 이미
+아니라고 반박했다.
 Claudish는 Claude의 문제일 뿐 GPT 5.6에서는 비슷한 문제를 보지 못했고,
 코드베이스를 찾아 쓰는 능력은 코드가 얼마나 잘 구조화되어 있는지에 달려 있다고
 했다.
@@ -96,6 +97,11 @@ Claudish는 Claude의 문제일 뿐 GPT 5.6에서는 비슷한 문제를 보지 
 표적에서 벗어나 있다는 보증은 글에 없다.
 bayarearefugee도 평생 모델보다 앞서려 뛰는 러닝머신 위에 서게 된다고 같은 취지로
 말했다.[^bayarearefugee]
+GeekNews의 nemorize는 글이 깊은 전문성이 필요한 고난도 엔지니어링으로 물러나는
+전략은 영구적인 해법이 되기 어렵다고 하면서 시스템의 기술적 세부에 대한 이해와
+그것을 명확하게 쓰는 능력은 중장기적인 해법이라고 보는 이유가 궁금하다고 물었다.
+VRAM 제조 단가와 AI 학습 및 운용 단가가 떨어지면 결국 앞의 경우와 같지 않느냐는
+것이다.[^nemorize]
 
 ### 의사소통 논거의 근거
 
@@ -138,6 +144,8 @@ AI가 주고받으면 만 줄의 편집증적 쓰레기 코드가 된다는 것�
 [^mike_hearn]: <https://news.ycombinator.com/item?id=49499389>
 
 [^bayarearefugee]: <https://news.ycombinator.com/item?id=49496536>
+
+[^nemorize]: <https://news.hada.io/topic?id=38090#cid70825>
 
 [^SturgeonsLaw]: <https://news.ycombinator.com/item?id=49496475>
 

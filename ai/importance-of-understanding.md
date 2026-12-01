@@ -2,7 +2,7 @@
 
 원문: [The importance of understanding what the fuck is going on](https://blog.jsbarretto.com/post/understanding)
 
-HN 토론: <https://news.ycombinator.com/item?id=50682381> (533점, 403개 댓글)
+HN 토론: <https://news.ycombinator.com/item?id=50682381> (543점, 410개 댓글)
 
 GN 토론: <https://news.hada.io/topic?id=38044>
 
