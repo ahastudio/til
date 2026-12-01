@@ -3,7 +3,7 @@
 ## Contents
 
 - Twitter Naming: Twitter, never X; tweet URLs use `twitter.com`
-- Tweet Terminology: 트윗 unless the user says 스레드
+- Tweet Terminology: the word for a tweet is the glossary row `tweet`
 - Argument and Evidence: keep fact, inference and judgment distinguishable
 
 ## Twitter Naming (ABSOLUTE PRIORITY — ZERO TOLERANCE)
@@ -47,8 +47,8 @@ sending ANY chat message:**
 
 ## Tweet Terminology
 
-Call it a "트윗" unless the user explicitly says "스레드". Long tweets are still
-tweets.
+The word for a tweet is a term decision: see the `tweet` row of
+`_agent/rules/glossary.md`.
 
 ## Argument and Evidence
 

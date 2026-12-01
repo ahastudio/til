@@ -29,7 +29,8 @@ are authoritative. Search for a section title to read it in full.
 - Every Text File Ends With A Newline: every text file you create or edit ends with exactly one newline; measure the last byte after every write, after every script that rewrites the file, and for all touched files before reporting
 - Forbidden Actions: never use the memory system; never touch global paths such as `~/.claude/`; never declare something missing from one failed search
 - No Process Reports In Documents: a document never states what the author read, opened, ran, installed, verified or failed to find, and never states whether a discussion thread or comment exists; no section for it; the gate fails it; such a line is a defect to be deleted, not a courtesy
-- Documentation Work: separate what a source reports from inference and recommendation; the analyzed source never takes a footnote; outside pages get exact footnotes per sentence; the service is Twitter, never X; do not force English terms into Korean; every sentence must make sense to a stranger
+- Glossary Is The Single Place For Term Decisions: look every term up in `_agent/rules/glossary.md` before writing; any doubt, however small, becomes a row in the same task; English-or-Korean forms and rejected renderings of terms all live there, never in a chat message, a memory or another rule file
+- Documentation Work: separate what a source reports from inference and recommendation; the analyzed source never takes a footnote; outside pages get exact footnotes per sentence; the service is Twitter, never X; term decisions follow the glossary; every sentence must make sense to a stranger
 
 ## User Authority Protocol (ABSOLUTE PRIORITY)
 
@@ -648,6 +649,38 @@ saving any document, search it for `이 문서` and `확인할 것` and delete e
 hit that reports the process. When a file you did not write contains such a
 line, delete it as part of the same edit.
 
+## Glossary Is The Single Place For Term Decisions (ABSOLUTE PRIORITY — NO EXCEPTIONS)
+
+**Every decision about a term is a row in `_agent/rules/glossary.md`: whether it
+stays in English, which Korean form it takes, and which renderings are rejected.
+Look every term up there before writing, and put every doubt there.**
+
+Root cause of a repeated failure: word decisions were scattered across this
+file, several rule files and chat messages, so each new task rediscovered
+them, and the same corrections had to be made again.
+
+- Before writing any document, heading, table cell, footnote or Korean chat
+  message, look up every technical term and product vocabulary in the glossary. A listed row is binding.
+- Any doubt, however small, becomes a row, in the same task and without asking:
+  an unsettled English-or-Korean choice, a Korean word that could be read
+  another way, a clipped or coined word, a
+  term the user corrected or rejected. When unsure whether it is doubtful, it
+  is doubtful.
+- A term the user names, corrects or rejects is recorded at once as decided by
+  the user and stays final for every later document. A word the agent decided
+  by itself is marked provisional and is named in the final report.
+- Term decisions never live in other rule files. When a rule needs the form of
+  a specific term, put it in the glossary and leave the rule with the behavior
+  and a pointer. Proper nouns, banned vocabulary, figures of speech and
+  connectives are not terms and stay in their rule files.
+- The memory system stays forbidden. The glossary, not memory, is where term
+  decisions persist.
+
+The Term column holds English terms only; a rejected Korean rendering is
+recorded under the English term it renders. Rules about style, vocabulary and
+figures of speech are not terms and stay in the rule files.
+The usage rules, the form values and the table are in the glossary itself.
+
 ## Documentation Work
 
 When a task changes a document, preserve the distinction between what a
@@ -673,12 +706,13 @@ source that writes X, 엑스, or X(옛 트위터) never changes this: write Twit
 and tweet URLs use `twitter.com`. Search every text for a standalone X before
 finishing it. The full rule is `Twitter Naming` in the `writing-guidelines`
 skill, and the analyze-article format gate fails any prose that calls the service X.
+Twitter is a proper noun, not a term, so it is not a glossary row.
 
-**Never force an English term into Korean.** A word the field writes in
-English stays in English; never coin a Korean word for it or reuse a Korean
-word that already carries another meaning in that field. Check every Korean
-noun that stands in for a foreign term before finishing. The full rule is in
-the `writing-guidelines` skill.
+**Term decisions follow the glossary.** A word the field writes in English stays
+in English; never coin a Korean word for it or reuse a Korean word that already
+carries another meaning in that field. Every such decision is a row in
+`_agent/rules/glossary.md`, and the `Glossary` section above governs how it is
+used and kept up to date.
 
 Every sentence must make sense to a reader who has not seen the source. Read
 the finished text sentence by sentence as a stranger would, and rebuild any

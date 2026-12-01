@@ -71,7 +71,7 @@ sending ANY chat message in Korean:**
 
 ## Never Force an English Term Into Korean (ABSOLUTE PRIORITY — ZERO TOLERANCE)
 
-**A word that the field uses in English stays in English. Inventing a Korean
+**Every word decision is made in `_agent/rules/glossary.md`: look the term up there first and add a row whenever the form is not settled. A word that the field uses in English stays in English. Inventing a Korean
 word for it, or picking a dictionary equivalent that readers have never
 seen in that role, is forbidden in every document, heading, table cell,
 footnote, and chat message.**
@@ -84,10 +84,10 @@ and the document loses credibility. The user treats this as a severe defect.
 - Before writing a Korean word for a foreign term, ask whether Korean
   practitioners actually write that word for that concept. If you cannot name
   a document, product, or standard that does, keep the original term.
-- Design, graphics, and platform vocabulary is the highest-risk area. Terms
-  such as material, surface, backdrop, layer, shader, and sample belong to
-  their field in English. Do not turn them into coined Korean nouns or
-  common-noun look-alikes.
+- Design, graphics, and platform vocabulary is the highest-risk area. Its terms
+  (material, surface, backdrop, layer, shader, sample and the like) are rows in
+  `_agent/rules/glossary.md` and stay in English as the rows say. Add a row for every new term of
+  that kind in the same task.
 - A Korean word that already carries another established meaning in the same
   field is never reused for the English term. If the reader could mistake it
   for that other thing, the word is wrong.
@@ -130,22 +130,20 @@ Principles:
   Korean wording across the whole document. Rendering one phrase three different
   ways hides that it is one concept. Fix the choice at first use and reuse it.
 - The field decides the word, not the dictionary. Choose the word that
-  practitioners of that field write for that sense, and read the sense from the
-  context: `action` in a sentence about a team's work is closer to 업무 than to
-  행동, and `client` in a sentence about objects and systems is a technical
-  term, not a customer. If you do not know the field's word, keep the English
-  and describe the sense once in plain Korean. A guess from the dictionary is
-  the typical failure of translators who are not experts in the field.
+  practitioners of that field write for that sense and read the sense from the
+  context. The decided forms of the words that keep failing here (`action`,
+  `client`, `design` and the like) are rows in `_agent/rules/glossary.md`; follow them and
+  never substitute a dictionary guess. If you do not know the field's word,
+  keep the English, describe the sense once in plain Korean, and add a row.
 - Connectives and small words carry the logic. Read what each connective
   relates (contrast, addition, cause, sequence) before choosing the Korean.
   Rendering `meanwhile` with a contrast word reverses the relation between two
   sentences, while the field's usual rendering for that sense is closer to 한편.
   A wrong connective changes what the paragraph claims.
 - A term can bring a foreign practice with it. When the usual Korean rendering
-  of a term encodes a different concept (design rendered as 설계 or 기획 carries
-  the engineering split of design and build, and a custom from another country),
-  do not use that rendering silently. Keep the English and explain the sense in
-  a footnote.
+  of a term encodes a different concept, do not use that rendering silently:
+  look the term up in `_agent/rules/glossary.md`, follow its row, and when the row does not settle
+  it, add one and explain the sense in a footnote.
 - Check the Korean against the English. When a sentence matters, set the
   English beside the Korean and compare in both directions. A Korean sentence
   that cannot be matched back to the English sentence is rebuilt from the

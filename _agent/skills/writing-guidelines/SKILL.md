@@ -11,6 +11,9 @@ run its mandatory check before finishing.
 
 ## Which file to read
 
+- Every term decision (English or Korean form, rejected renderings, name spellings):
+  `_agent/rules/glossary.md`. Look every term up there before writing and add
+  a row for any doubt, in the same task.
 - Any Korean prose, including a chat message: `references/korean-translation.md`
   and `references/korean-clarity.md`
 - Any `.md` file written or edited: `references/markdown-format.md`
@@ -34,5 +37,5 @@ run its mandatory check before finishing.
 - `references/source-footnotes.md`: titled footnotes per sentence for outside
   pages, the analyzed source never takes a footnote, social posts as a
   starting point
-- `references/twitter-and-argument.md`: Twitter never X, tweet terminology,
-  separating fact, inference and judgment
+- `references/twitter-and-argument.md`: the check for a stray X (the naming
+  forms are glossary rows), separating fact, inference and judgment

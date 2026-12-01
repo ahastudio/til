@@ -217,15 +217,16 @@ Forbidden, without exception:
 
 Process, not intention:
 
-1. Before writing a term, ask: is this the name the field writes in its
-   documentation? If you are not sure, look it up in the repository's own
-   notes or the primary source before using it.
+1. Before writing a term, look it up in `_agent/rules/glossary.md`. When it is not listed,
+   ask: is this the name the field writes in its documentation? If you are not
+   sure, look it up in the primary source, and then add the term to the
+   glossary in the same task with the form you chose.
 2. When the user corrects one term, search the whole document, and every
    other file you touched this session, for every variant of it. Fix all of
    them in the same edit. Fixing only the sentence the user pointed at is a
    violation.
 3. Do not wait to be told twice. A term the user has rejected once must
-   never reappear.
+   never reappear: record it in `_agent/rules/glossary.md` at once, as `Decided by the user`.
 
 **Mandatory check before finishing ANY `.md` write or edit, and before
 sending ANY chat message:** list every technical noun and verb you used,

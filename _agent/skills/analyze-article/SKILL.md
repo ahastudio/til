@@ -13,7 +13,6 @@ description: >-
   as written. Takes a URL as an argument. Use when the user asks to analyze an
   article/repo/site, document it, or organize a technical post.
 argument-hint: '<url> [output-path]'
-disable-model-invocation: true
 ---
 
 Read a web source and write a TIL document whose structure follows what the
