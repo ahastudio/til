@@ -24,7 +24,7 @@ run its mandatory check before finishing.
 
 ## What each file covers
 
-- `references/korean-translation.md`: no literal translation, collocation, never
+- `references/korean-translation.md`: no literal translation, collocation, never translating names, commands or code, never
   force an English term into Korean, translation is understanding first,
   explanatory footnotes for ambiguous terms
 - `references/korean-clarity.md`: every sentence must make sense, the banned verb

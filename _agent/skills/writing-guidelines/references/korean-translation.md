@@ -3,6 +3,7 @@
 ## Contents
 
 - Natural Korean, including Collocation: no literal translation; a noun must take the predicate Korean actually pairs with it
+- Never Translate Names, Commands Or Code: proper nouns, commands, identifiers and quoted text keep their original form
 - Never Force an English Term Into Korean: a term the field writes in English stays in English
 - Translation Is Understanding First: keep the author's intent; one source term, one Korean term; footnote ambiguous terms
 
@@ -68,6 +69,26 @@ sending ANY chat message in Korean:**
 4. Do this for the whole text you produced, not just the sentence a
    previous correction pointed at. A correction to one sentence means the
    same failure may exist elsewhere; search for it.
+
+## Never Translate Names, Commands Or Code (ABSOLUTE PRIORITY — NO EXCEPTIONS)
+
+**A proper noun, a command, an identifier or any text that is quoted or run
+keeps its original form. Never convert any part of it into Korean.**
+
+This holds for every term in every document, not only for a term in the glossary.
+
+- Proper nouns: product, tool, package, repository, project and company names
+  (`git-worktree-toolbox`, Worktree Map). A hyphenated or compound name is one
+  unit; never translate one of its parts.
+- Commands, flags, file paths, config keys, code, JSON, prompts written in a
+  code block, URLs, footnote keys, and source titles.
+- A term decision in the glossary applies to the word used as a common noun in
+  prose, never inside the items above.
+- Never apply a term decision with a search-and-replace over a whole file. Read
+  each occurrence in context and decide it alone.
+- After any term change, list every occurrence that touches an ASCII character,
+  a hyphen, a slash, a dot, a backtick, a code fence or a footnote key, and
+  confirm none of them was altered.
 
 ## Never Force an English Term Into Korean (ABSOLUTE PRIORITY — ZERO TOLERANCE)
 

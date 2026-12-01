@@ -36,9 +36,9 @@ commit message, an agent's memory or another rule file does not exist.
    and never translate Korean into it. A Korean rendering the user rejected is
    recorded under the English term it renders, with the Korean word named in
    the Note. Keep the table in ABC order by the Term column. A Term cell holds exactly one
-   term, never a list and never alternatives; each term gets its own row. Run
-   `python3 .claude/skills/analyze-article/scripts/align_tables.py _agent/rules/glossary.md`
-   after editing so the columns stay aligned.
+   term, never a list and never alternatives; each term gets its own row. Write
+   every row as `| a | b | c | d |` with exactly one space inside each cell edge
+   and never align the columns, so that adding a term changes only its own line.
 
 ## Forms
 
@@ -56,29 +56,51 @@ mislead) also gets an explanatory footnote in Korean prose that carries no URL.
 
 ## Terms
 
-| Term                | Form    | Korean equivalent                  | Note                                                                                                            |
-| ------------------- | ------- | ---------------------------------- | --------------------------------------------------------------------------------------------------------------- |
-| action              | English | none                               | Keep `action`. Never 업무, and never 행동 as a replacement. Decided by the user.                                |
-| active-active       | Korean  | 액티브-액티브                      | The Korean transliteration is allowed. Decided by the user.                                                     |
-| backdrop            | English | none                               | Design and platform vocabulary. Never a coined Korean noun.                                                     |
-| clean-room          | English | none                               | A reimplementation procedure that separates people who saw the original from people who implement. Provisional. |
-| client              | Korean  | 클라이언트                         | Write 클라이언트. Keep it apart from `customer` (고객) when both appear. Decided by the user.                   |
-| compaction          | English | none                               | Summarizing old context in an agent. Never 압축 alone, which collides with data compression. Provisional.       |
-| design              | Korean  | 디자인                             | Write 디자인 by default. By context, 설계 or 기획 is also allowed. Decided by the user.                         |
-| failover            | English | none                               | Never transliterate to `페일오버`. Decided by the user.                                                         |
-| harness             | Korean  | 하네스                             | Write 하네스, with `(harness)` alongside in headings and at first use. Decided by the user.                     |
-| heartbeat           | English | none                               | The periodic wake-up trigger of an agent. Provisional.                                                          |
-| layer               | English | none                               | Design and platform vocabulary. Never a coined Korean noun.                                                     |
-| material            | English | none                               | Design and platform vocabulary. Never a coined Korean noun.                                                     |
-| parity              | Korean  | 동작 일치(parity)                  | Match of behavior with a reference implementation. Write the English alongside. Provisional.                    |
-| reverse engineering | Korean  | 역공학(reverse engineering)        | Write the English alongside. Provisional.                                                                       |
-| sample              | English | none                               | Design and platform vocabulary. Never a coined Korean noun.                                                     |
-| saveable moment     | Korean  | 구할 수 있는 순간(saveable moment) | The author's own term. Write the English alongside at first use and in headings. Provisional.                   |
-| shader              | Korean  | 셰이더                             | Write 셰이더, never 쉐이더. Decided by the user.                                                                |
-| shim                | English | none                               | A thin compatibility piece of code, as in a C shim. Decided by the user.                                        |
-| skill               | Korean  | 스킬                               | An agent skill. Write 스킬. Decided by the user.                                                                |
-| steer               | Korean  | 조종하다                           | Noun steering is 조종. Write the English alongside in headings and at first use. Decided by the user.           |
-| subagent            | Korean  | 서브에이전트                       | Write 서브에이전트, with `(subagent)` alongside in headings and at first use. Decided by the user.              |
-| surface             | English | none                               | Design and platform vocabulary. Never a coined Korean noun.                                                     |
-| tweet               | Korean  | 트윗                               | A long tweet is still a 트윗. Write 스레드 only when the user says so. Decided by the user.                     |
-| warm standby        | English | none                               | Never transliterate to `웜 스탠바이`. Kept in English like failover.                                            |
+| Term | Form | Korean equivalent | Note |
+| --- | --- | --- | --- |
+| action | English | none | Keep `action`. Never 업무, and never 행동 as a replacement. Decided by the user. |
+| active-active | Korean | 액티브-액티브 | The Korean transliteration is allowed. Decided by the user. |
+| agent teams | Korean | 에이전트 팀 | Anthropic's coordination pattern of persistent workers claiming tasks from a shared queue. Write the English alongside in headings and at first use. Provisional. |
+| backdrop | English | none | Design and platform vocabulary. Never a coined Korean noun. |
+| circuit breaker | English | none | A budget or limit that stops a runaway loop. Provisional. |
+| clean-room | English | none | A reimplementation procedure that separates people who saw the original from people who implement. Provisional. |
+| client | Korean | 클라이언트 | Write 클라이언트. Keep it apart from `customer` (고객) when both appear. Decided by the user. |
+| compaction | English | none | Summarizing old context in an agent. Never 압축 alone, which collides with data compression. Provisional. |
+| context layer | English | none | Atlan's term for a governed layer that holds shared business definitions for agents. Provisional. |
+| coordination tax | Korean | 조율 비용(coordination tax) | The overhead each interaction between agents adds. Write the English alongside at first use. Provisional. |
+| design | Korean | 디자인 | Write 디자인 by default. By context, 설계 or 기획 is also allowed. Decided by the user. |
+| failover | English | none | Never transliterate to `페일오버`. Decided by the user. |
+| fork-join | English | none | Parallel pattern: split a task, run the parts in parallel, join the results. Keep the hyphenated English form. Provisional. |
+| generator-verifier | English | none | Anthropic's coordination pattern in which one agent generates and another verifies against explicit criteria. Provisional. |
+| Git | English | none | Proper noun: write Git with a capital G in prose; keep lowercase git in commands, paths, branch and tool names. Decided by the user. |
+| guardrail | English | none | Runtime control that filters or blocks an agent's actions. Provisional. |
+| handoff | English | none | Transfer of task ownership from one agent to another. Provisional. |
+| harness | Korean | 하네스 | Write 하네스, with `(harness)` alongside in headings and at first use. Decided by the user. |
+| heartbeat | English | none | The periodic wake-up trigger of an agent. Provisional. |
+| layer | English | none | Design and platform vocabulary. Never a coined Korean noun. |
+| material | English | none | Design and platform vocabulary. Never a coined Korean noun. |
+| merge | Korean | 병합 | Joining Git branches. The whole stage of gathering piece results is 합치기(combine), never 합치기(merge). Provisional. |
+| message bus | English | none | Coordination pattern in which agents publish and subscribe to events through a router. Provisional. |
+| multi-agent | Korean | 멀티 에이전트 | Write 멀티 에이전트. Provisional. |
+| orchestrator | Korean | 오케스트레이터 | The agent that plans, delegates and synthesizes. Provisional. |
+| orchestrator-subagent | Korean | 오케스트레이터-서브에이전트 | Anthropic's coordination pattern in which a lead agent delegates bounded subtasks to subagents and synthesizes the results. Write 오케스트레이터-서브에이전트, with the English alongside in headings and at first use. Decided by the user. |
+| orchestrator-workers | English | none | Anthropic's workflow in which a central model splits a task at runtime and delegates to workers. Provisional. |
+| parity | Korean | 동작 일치(parity) | Match of behavior with a reference implementation. Write the English alongside. Provisional. |
+| peer-to-peer | English | none | Coordination pattern in which agents talk to each other directly without a central dispatcher. Provisional. |
+| reverse engineering | Korean | 역공학(reverse engineering) | Write the English alongside. Provisional. |
+| sample | English | none | Design and platform vocabulary. Never a coined Korean noun. |
+| saveable moment | Korean | 구할 수 있는 순간(saveable moment) | The author's own term. Write the English alongside at first use and in headings. Provisional. |
+| scatter-gather | English | none | Pattern that sends work to several units in parallel and gathers the replies. Never transliterate. Provisional. |
+| shader | Korean | 셰이더 | Write 셰이더, never 쉐이더. Decided by the user. |
+| shared state | English | none | Coordination pattern in which agents coordinate through a persistent store they all read and write. Provisional. |
+| shim | English | none | A thin compatibility piece of code, as in a C shim. Decided by the user. |
+| skill | Korean | 스킬 | An agent skill. Write 스킬. Decided by the user. |
+| steer | Korean | 조종하다 | Noun steering is 조종. Write the English alongside in headings and at first use. Decided by the user. |
+| subagent | Korean | 서브에이전트 | Write 서브에이전트, with `(subagent)` alongside in headings and at first use. Decided by the user. |
+| supervisor | English | none | The component that applies a coordination pattern and decides when the combined work is complete. Never translate to 감독자 or 슈퍼바이저. Decided by the user. |
+| surface | English | none | Design and platform vocabulary. Never a coined Korean noun. |
+| synthesis | Korean | 종합 | An orchestrator turning subagent results into one answer. Write the English alongside at first use. Provisional. |
+| tweet | Korean | 트윗 | A long tweet is still a 트윗. Write 스레드 only when the user says so. Decided by the user. |
+| warm standby | English | none | Never transliterate to `웜 스탠바이`. Kept in English like failover. |
+| worker | Korean | 워커 | An agent that a supervisor or orchestrator assigns subtasks to. Provisional. |
+| worktree | Korean | 워크트리 | git worktree. Write 워크트리 as a common noun in prose. Decided by the user. |
