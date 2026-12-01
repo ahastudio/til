@@ -2,9 +2,9 @@
 
 원문: [Moratorium](https://www-cs-faculty.stanford.edu/~knuth/moratorium.html)
 
-HN 토론: <https://news.ycombinator.com/item?id=50674452> (602점, 401개 댓글)
+HN 토론: <https://news.ycombinator.com/item?id=50674452> (615점, 408개 댓글)
 
-Lobste.rs 토론: <https://lobste.rs/s/xkvuyy/knuth_moratorium_on_bug_reports> (79점, 20개 댓글)
+Lobste.rs 토론: <https://lobste.rs/s/xkvuyy/knuth_moratorium_on_bug_reports> (93점, 20개 댓글)
 
 GN 토론: <https://news.hada.io/topic?id=37999>
 

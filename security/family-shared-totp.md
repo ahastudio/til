@@ -2,7 +2,7 @@
 
 원문: [Your family should have a shared two-factor authentication code](https://shkspr.mobi/blog/2026/11/your-family-should-have-a-shared-two-factor-authentication-code/)
 
-HN 토론: <https://news.ycombinator.com/item?id=50687538> (213점, 71개 댓글)
+HN 토론: <https://news.ycombinator.com/item?id=50687538> (372점, 132개 댓글)
 
 GN 토론: <https://news.hada.io/topic?id=38070>
 
@@ -27,6 +27,9 @@ Terence Eden이 2026년 11월에 블로그에 올린 글이다.
 모든 앱이 정확히 같은 숫자를 보이는지 확인하라고 한다.
 QR 코드는 저자가 만든 브라우저 안에서 돌아가는 생성기로 만들 수 있고, 데이터를
 어디에도 보내지 않는다고 한다.
+생성기에는 5분이나 10분짜리 코드를 고르는 옵션도 있지만 일부 보안 앱이 이를
+지원하지
+않으므로, 등록할 때 가족의 모든 기기가 같은 코드를 보이는지 확인하라고 한다.
 저자는 코드를 반씩 읽는 이유를 코드가 바뀔 때까지 기다리는 시간을 줄이기
 위해서라고
 설명한다.
@@ -101,6 +104,9 @@ mahboi는 가족 중 누구도 이해하지 못하고 코드를 잃어버릴 것
 sixhobbits는 같은 노력을 들일 바에는 가족에게 모의 사기 보이스 메시지를 보내
 교육하는 편이 낫다고 보았다.[^sixhobbits]
 글도 어르신이나 산만한 아이에게는 습관으로 만드는 것이 필요하다고 인정한다.
+GeekNews의 tyeolrik은 아빠와 엄마에게 하라고 하면 귀찮고 할 줄 모른다며 하지
+않는다고
+적었다.[^tyeolrik]
 
 ### 다른 유형의 사기에는 닿지 않는다
 
@@ -178,3 +184,5 @@ mistercow는 TOTP는 규모를 위한 것이지 신뢰성을 위한 것이 아�
 [^russdill]: <https://news.ycombinator.com/item?id=50689874>
 
 [^mistercow]: <https://news.ycombinator.com/item?id=50689194>
+
+[^tyeolrik]: <https://news.hada.io/topic?id=38070#cid70818>

@@ -309,11 +309,11 @@ AI 시대에 오픈소스의 값은 코드의 양이 아니라 “이 기여 뒤
 
 ## 참고
 
-- 관련 문서: [Shopify가 재고를 Redis에서 MySQL로 되돌린 이유](../redis/shopify-inventory-redis-to-mysql.md), [넓게 만들고 좁게 출하하라](../agentic-coding/build-wide-ship-narrow.md), [Firefox가 uBlock Origin을 지원하는 마지막 주요 브라우저가 되다](../web/firefox-last-ublock-origin.md), [AI 텍스트 워터마킹은 어떻게 작동하는가](../llm/text-watermarking.md)
+- 관련 문서: [Shopify가 재고를 Redis에서 MySQL로 되돌린 이유](../mysql/shopify-inventory-redis-to-mysql.md), [넓게 만들고 좁게 출하하라](../agentic-coding/build-wide-ship-narrow.md), [Firefox가 uBlock Origin을 지원하는 마지막 주요 브라우저가 되다](../web/firefox-last-ublock-origin.md), [AI 텍스트 워터마킹은 어떻게 작동하는가](../llm/text-watermarking.md)
 
 ---
 
-[^ref-shopify]: 정확성의 원천을 어디에 둘 것인가에 대한 논의는 이 저장소의 [Shopify 재고 문서](../redis/shopify-inventory-redis-to-mysql.md)에 정리해 두었다.
+[^ref-shopify]: 정확성의 원천을 어디에 둘 것인가에 대한 논의는 이 저장소의 [Shopify 재고 문서](../mysql/shopify-inventory-redis-to-mysql.md)에 정리해 두었다.
 [^ref-bwsn]: 생성이 싸지면 검증이 병목이 된다는 논의는 이 저장소의 [관련 문서](../agentic-coding/build-wide-ship-narrow.md)에 정리해 두었다.
 [^ref-firefox]: 인프라를 소유한 자가 통제한다는 논의는 이 저장소의 [Firefox·uBlock 문서](../web/firefox-last-ublock-origin.md)에 정리해 두었다.
 [^ref-watermark]: AI 생성물을 식별하려는 시도에 대한 논의는 이 저장소의 [워터마킹 문서](../llm/text-watermarking.md)에 정리해 두었다.
