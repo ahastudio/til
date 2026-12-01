@@ -40,7 +40,7 @@ Postgres나 샤딩으로 수평 확장한다.
 [GeekNews 댓글](https://news.hada.io/topic?id=29999)에서 강조된 것처럼,
 여러 워커가 비싼 행 잠금 없이 안전하게 조율하는 열쇠는 `SKIP LOCKED`와
 `pg_advisory_lock()`이다.
-이는 [Shopify의 재고 예약 시스템](../redis/shopify-inventory-redis-to-mysql.md)이
+이는 [Shopify의 재고 예약 시스템](../mysql/shopify-inventory-redis-to-mysql.md)이
 MySQL의 `SKIP LOCKED`로 동시성 경합을 분산한 것과 같은 패턴으로, RDBMS를
 작업 큐로 쓰는 검증된 기법이다.
 
