@@ -61,36 +61,53 @@ mislead) also gets an explanatory footnote in Korean prose that carries no URL.
 | action | English | none | Keep `action`. Never 업무, and never 행동 as a replacement. Decided by the user. |
 | active-active | Korean | 액티브-액티브 | The Korean transliteration is allowed. Decided by the user. |
 | agent teams | Korean | 에이전트 팀 | Anthropic's coordination pattern of persistent workers claiming tasks from a shared queue. Write the English alongside in headings and at first use. Provisional. |
+| attribution | English | none | Assigning credit for a conversion to an ad or channel. Never 어트리뷰션. Decided by the user. |
 | backdrop | English | none | Design and platform vocabulary. Never a coined Korean noun. |
+| blend shape | English | none | A stored mesh deformation target blended by weight. Never 블렌드 셰이프. Provisional. |
+| bootstrap | English | none | Seeding a client SDK with values computed elsewhere, usually by a server SDK. Never 부트스트랩. Provisional. |
 | circuit breaker | English | none | A budget or limit that stops a runaway loop. Provisional. |
 | clean-room | English | none | A reimplementation procedure that separates people who saw the original from people who implement. Provisional. |
 | client | Korean | 클라이언트 | Write 클라이언트. Keep it apart from `customer` (고객) when both appear. Decided by the user. |
+| cold switch | English | none | Switching to a longer cache lifetime after the first miss. Never 콜드 전환. Provisional. |
 | compaction | English | none | Summarizing old context in an agent. Never 압축 alone, which collides with data compression. Provisional. |
 | context layer | English | none | Atlan's term for a governed layer that holds shared business definitions for agents. Provisional. |
 | coordination tax | Korean | 조율 비용(coordination tax) | The overhead each interaction between agents adds. Write the English alongside at first use. Provisional. |
 | design | Korean | 디자인 | Write 디자인 by default. By context, 설계 or 기획 is also allowed. Decided by the user. |
+| early access | English | none | A feature status that is not generally available. Never 얼리 액세스. Provisional. |
+| embedded analytics | English | none | Analytics placed inside a customer-facing product. Never 임베디드 애널리틱스. Decided by the user. |
+| evil maid | English | none | Attack by someone with brief physical access to an unattended device. Never 이블 메이드. Provisional. |
 | failover | English | none | Never transliterate to `페일오버`. Decided by the user. |
 | fork-join | English | none | Parallel pattern: split a task, run the parts in parallel, join the results. Keep the hyphenated English form. Provisional. |
 | generator-verifier | English | none | Anthropic's coordination pattern in which one agent generates and another verifies against explicit criteria. Provisional. |
 | Git | English | none | Proper noun: write Git with a capital G in prose; keep lowercase git in commands, paths, branch and tool names. Decided by the user. |
+| goodput | English | none | Share of compute that does useful work. Never 굿풋. Provisional. |
+| grain | English | none | The unit one table row represents. Never 그레인. Decided by the user. |
 | guardrail | English | none | Runtime control that filters or blocks an agent's actions. Provisional. |
 | handoff | English | none | Transfer of task ownership from one agent to another. Provisional. |
 | harness | Korean | 하네스 | Write 하네스, with `(harness)` alongside in headings and at first use. Decided by the user. |
 | heartbeat | English | none | The periodic wake-up trigger of an agent. Provisional. |
+| kill switch | English | none | A rule that turns a feature off at once. Never 킬 스위치. Provisional. |
 | layer | English | none | Design and platform vocabulary. Never a coined Korean noun. |
+| maintenance mode | English | none | A product kept running with little new development. Never 유지보수 모드. Provisional. |
 | material | English | none | Design and platform vocabulary. Never a coined Korean noun. |
 | merge | Korean | 병합 | Joining Git branches. The whole stage of gathering piece results is 합치기(combine), never 합치기(merge). Provisional. |
 | message bus | English | none | Coordination pattern in which agents publish and subscribe to events through a router. Provisional. |
+| mixture-of-experts | English | none | Model architecture that routes each token to a few experts. Never 혼합 전문가. Provisional. |
 | multi-agent | Korean | 멀티 에이전트 | Write 멀티 에이전트. Provisional. |
 | orchestrator | Korean | 오케스트레이터 | The agent that plans, delegates and synthesizes. Provisional. |
 | orchestrator-subagent | Korean | 오케스트레이터-서브에이전트 | Anthropic's coordination pattern in which a lead agent delegates bounded subtasks to subagents and synthesizes the results. Write 오케스트레이터-서브에이전트, with the English alongside in headings and at first use. Decided by the user. |
 | orchestrator-workers | English | none | Anthropic's workflow in which a central model splits a task at runtime and delegates to workers. Provisional. |
 | parity | Korean | 동작 일치(parity) | Match of behavior with a reference implementation. Write the English alongside. Provisional. |
 | peer-to-peer | English | none | Coordination pattern in which agents talk to each other directly without a central dispatcher. Provisional. |
+| retopology | English | none | Rebuilding a mesh with clean quad topology. Never 리토폴로지. Provisional. |
 | reverse engineering | Korean | 역공학(reverse engineering) | Write the English alongside. Provisional. |
+| Rubber Ducky | English | none | USB device attack that impersonates a keyboard. Never 러버 덕키. Provisional. |
 | sample | English | none | Design and platform vocabulary. Never a coined Korean noun. |
 | saveable moment | Korean | 구할 수 있는 순간(saveable moment) | The author's own term. Write the English alongside at first use and in headings. Provisional. |
 | scatter-gather | English | none | Pattern that sends work to several units in parallel and gathers the replies. Never transliterate. Provisional. |
+| sculpting | English | none | Shaping a 3D model with brushes. Never 스컬프팅. Provisional. |
+| semantic layer | English | none | A layer that defines tables and columns as shared business meaning. Never 시맨틱 레이어. Decided by the user. |
+| semantic model | English | none | Power BI term for the modeled tables and measures. Never 시맨틱 모델. Provisional. |
 | shader | Korean | 셰이더 | Write 셰이더, never 쉐이더. Decided by the user. |
 | shared state | English | none | Coordination pattern in which agents coordinate through a persistent store they all read and write. Provisional. |
 | shim | English | none | A thin compatibility piece of code, as in a C shim. Decided by the user. |

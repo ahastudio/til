@@ -15,6 +15,54 @@ Anthropic은 이 구조를
 도구마다 쓰는 공식 표현이 달라서
 비교표에는 각 도구가 쓰는 이름을 그대로 적었다.
 
+## 목차
+
+- [비교 기준](#비교-기준)
+- [정립된 용어](#정립된-용어)
+  - [오케스트레이터-서브에이전트(orchestrator-subagent)](#오케스트레이터-서브에이전트orchestrator-subagent)
+  - [parallelization과 orchestrator-workers](#parallelization과-orchestrator-workers)
+  - [scatter-gather와 fork-join](#scatter-gather와-fork-join)
+  - [이 문서의 용어 선택](#이-문서의-용어-선택)
+- [한눈에 보기](#한눈에-보기)
+- [속도와 비용](#속도와-비용)
+  - [속도를 내는 조건](#속도를-내는-조건)
+  - [속도에 따르는 비용](#속도에-따르는-비용)
+- [다른 자료가 부르는 이름과 구성](#다른-자료가-부르는-이름과-구성)
+- [병렬 실행의 세 가지 모양](#병렬-실행의-세-가지-모양)
+- [쓸 때와 피할 때](#쓸-때와-피할-때)
+- [병목과 비용을 줄이는 방법](#병목과-비용을-줄이는-방법)
+- [실험과 측정이 보여 주는 것](#실험과-측정이-보여-주는-것)
+- [배포 전에 정할 결정](#배포-전에-정할-결정)
+- [Cursor](#cursor)
+  - [공식 표현](#공식-표현)
+  - [공식 기능과 부품](#공식-기능과-부품)
+  - [쪼개기](#쪼개기)
+  - [병렬 실행과 충돌 방지](#병렬-실행과-충돌-방지)
+  - [합치기](#합치기)
+  - [다른 공식 조율 기능](#다른-공식-조율-기능)
+  - [병합용 외부 도구](#병합용-외부-도구)
+  - [도구를 고르는 기준](#도구를-고르는-기준)
+  - [쓸 때의 주의](#쓸-때의-주의)
+  - [Cursor에 없는 것](#cursor에-없는-것)
+  - [이름에 대한 메모](#이름에-대한-메모)
+- [Claude Code](#claude-code)
+  - [`/batch`](#batch)
+  - [서브에이전트의 워크트리 격리](#서브에이전트의-워크트리-격리)
+  - [에이전트 팀(agent teams)](#에이전트-팀agent-teams)
+  - [동적 워크플로(dynamic workflows)](#동적-워크플로dynamic-workflows)
+- [GitHub Copilot CLI의 `/fleet`](#github-copilot-cli의-fleet)
+- [Gemini CLI](#gemini-cli)
+- [Codex](#codex)
+- [독립 오케스트레이터 도구](#독립-오케스트레이터-도구)
+  - [분해에서 병합까지 있는 도구](#분해에서-병합까지-있는-도구)
+  - [조각이 아니라 독립 작업을 돌리는 도구](#조각이-아니라-독립-작업을-돌리는-도구)
+- [정리](#정리)
+  - [어디까지 되는가](#어디까지-되는가)
+  - [모든 자료가 공통으로 말하는 조건](#모든-자료가-공통으로-말하는-조건)
+  - [속도의 원천](#속도의-원천)
+  - [상황별 선택과 실패 조건](#상황별-선택과-실패-조건)
+
+
 ## 비교 기준
 
 한 작업이 결과가 되기까지 네 단계를 지나고,
@@ -30,7 +78,8 @@ Anthropic은 이 구조를
 2. 병렬 실행(parallel execution): 조각을 동시에 돌리는가, 의존 순서를 지키는가.
 3. 합치기(combine): 조각이 하나의 결과로 모이는가, 조각마다 PR이 되는가.
 4. 검증(verification): 합치기 전에 테스트나 검토 단계가 있는가.
-5. 충돌 방지(conflict avoidance): 동시에 편집하는 조각이 서로 덮어쓰지 않게 하는 장치가 있는가.
+5. 충돌 방지(conflict avoidance): 동시에 편집하는 조각이 서로 덮어쓰지 않게 하는
+장치가 있는가.
 
 이 문서에서 합치기는 조각의 결과가 하나로 모이는 단계 전체를 가리킨다.
 병합(merge)은 그 가운데 Git 브랜치를 합치는 일이고,
@@ -145,6 +194,146 @@ Cursor 문서를 옮긴 사이트는 병합할 때마다 테스트를 돌리라�
 Claude Code 문서는 팀원마다 다른 파일 집합을 맡도록 작업을 나누라고
 한다.[^cc-teams]
 두 권고 모두 조각의 경계를 파일 단위로 나누고 병합 뒤에 확인하라는 방향이다.
+
+## 다른 자료가 부르는 이름과 구성
+
+같은 골격을 여러 자료가 제 이름으로 부른다.
+한 주체가 일을 쪼개 맡기고 끝난 결과를 모은다는 점은 같고, 무엇을 강조하는지가
+다르다.
+
+| 자료                   | 부르는 이름                                       | 구조와 강조점                                                                                  |
+| ---------------------- | ------------------------------------------------- | ---------------------------------------------------------------------------------------------- |
+| Anthropic 조율 패턴 글 | 오케스트레이터-서브에이전트                       | 리드가 계획하고 위임하고 종합하며, 서브에이전트는 한정된 하위 작업을 끝내면 종료한다           |
+| Anthropic 에이전트 글  | orchestrator-workers                              | 하위 작업을 미리 정하지 않고 입력에 따라 오케스트레이터가 그때그때 정한다                      |
+| Oxotall                | 오케스트레이터-서브에이전트                       | 순차 보내기, sectioning, voting의 세 모양과 진행 중 재계획을 포괄한다                          |
+| Akka                   | 위임형(delegative)                                | 코디네이터가 격리된 하위 작업을 워커에게 주고 결과를 합치며, 분해와 종합이 코디네이터에 몰린다 |
+| Atlan                  | supervisor/worker                                 | 중앙 오케스트레이터가 전문 에이전트에게 작업을 라우팅하고 출력을 집계한다                      |
+| AZD for Beginners      | 병렬(fan-out/fan-in), 계층형(관리자-워커)         | 병렬은 독립 작업을 동시에 돌리고 끝에서 합치며, 계층형은 위임을 여러 단으로 나눈다             |
+| Splunk                 | 계층적 목표 분해(hierarchical goal decomposition) | 부모와 자식의 책임 사슬로 수평 잡담을 수직 인계로 바꾼다                                       |
+
+Oxotall의 글은 Anthropic의 앞선 글을 참고 글로 들고,[^oxotall] Atlan의
+supervisor/worker와 Akka의 위임형은 각자의 제품과 프레임워크 용어로 같은 구조를
+설명한다.[^atlan][^akka]
+AZD for Beginners의 병렬 패턴은 Azure에서 Service Bus로 작업을 흘리고 Cosmos
+DB에 상태를 두는 구성으로 풀어 쓴다.[^azd]
+Splunk는 이 구조를 에이전트 사이의 다툼과 순환을 막는 두 번째 전략으로 놓고,
+NeurIPS 2024의 DEPART 프레임워크를 예로 든다. 나누고, 상태를 평가하고, 다음
+action을 계획하고, 전문 에이전트로 수행하고, 돌아보고, 진행을 추적하는 여섯
+단계다.[^splunk]
+
+## 병렬 실행의 세 가지 모양
+
+Oxotall은 이 패턴이 세 가지 흔한 모양을 포괄한다고 정리한다.[^oxotall]
+
+| 모양        | 쓰는 때                                       | 예                                                                        |
+| ----------- | --------------------------------------------- | ------------------------------------------------------------------------- |
+| 순차 보내기 | 하위 작업이 서로의 출력에 의존할 때           | 메뉴 고르기, 부족한 재료의 장보기 목록 만들기, 가게별로 묶기              |
+| sectioning  | 독립된 하위 작업이 작업의 다른 면을 맡을 때   | 중고차의 기계 상태, 차체와 도장, 가격, 정비 이력을 서브에이전트 넷이 점검 |
+| voting      | 같은 작업을 독립적으로 여러 번 돌려 집계할 때 | 모호한 콘텐츠를 여러 분류기로 판정하고 다수결로 정한다                    |
+
+sectioning과 voting은 Anthropic의 에이전트 구축 글이 말한 parallelization의 두
+변형과 같다.[^anthropic-agents]
+voting에서는 집계 규칙(다수결, 평균 점수, 가장 전문화된 에이전트 우선)이
+voting의 실제 의미를 정한다고 한다.[^oxotall]
+Cursor의 `/best-of-n`이 같은 작업을 여러 모델에 돌려 고르는 것은 이 가운데
+voting에 해당한다.
+
+오케스트레이터는 순차로 보낼지 병렬로 보낼지를 하위 작업 사이에 순서 의존이
+있는지로 정한다.
+진행 중에도 서브에이전트의 출력을 살펴 빈틈을 메울 후속 서브에이전트를 보내거나,
+발견에 따라 원래 계획을 고치거나, 지금 결과로 충분하면 일찍 끝낼 수
+있다.[^oxotall]
+
+## 쓸 때와 피할 때
+
+Anthropic은 작업 분해가 분명하고 하위 작업끼리 의존이 적을 때 이 패턴을 쓰라고
+한다.
+예는 자동 코드 리뷰다. PR이 오면 보안 취약점, 테스트 범위, 코드 스타일, 아키텍처
+일관성을 서브에이전트마다 하나씩 맡기고, 오케스트레이터가 결과를 모아 하나의
+리뷰로 종합한다.
+각 서브에이전트가 자기 맥락 창에서 일하고 정리된 결과만 돌려주므로
+오케스트레이터의 맥락이 주된 작업에 집중한다.[^anthropic-patterns]
+
+피할 때는 서브에이전트들이 중간 발견을 많이 공유해야 할 때다.
+한 서브에이전트가 찾은 정보를 다른 서브에이전트가 쓰려면 오케스트레이터를 거쳐야
+하고, 그 과정에서 보통 요약되어 세부가 사라진다.
+Anthropic은 여러 번 넘기는 사이에 핵심이 빠지곤 한다고
+쓴다.[^anthropic-patterns][^oxotall]
+서브에이전트가 여러 단계에 걸쳐 맥락을 쌓아야 하면 워커가 오래 사는 에이전트
+팀이 맞고, 단계의 전체 순서를 실행 전에 적을 수 있으면 조율 패턴이 아니라
+워크플로로 충분하다.[^anthropic-patterns][^oxotall]
+
+## 병목과 비용을 줄이는 방법
+
+오케스트레이터가 모든 흐름을 지나가는 구조라 병목과 단일 장애점이 생긴다.
+자료들이 내놓는 완화책은 서로 다른 지점을 겨냥한다.
+
+supervisor가 느리거나 멈추거나 라우팅을 잘못하면 하류 작업이 모두 영향을 받는다.
+Atlan은 supervisor 중복, 반복되는 작업 유형의 라우팅 결정 캐시, 사전 검증된 하위
+작업을 워커가 자율적으로 처리해 supervisor의 관여를 초기 라우팅과 최종 집계로
+한정하는 방법을 든다.[^atlan]
+
+오케스트레이터 하나가 문제를 맥락에 담지 못하면 계층형으로 단을 늘린다.
+Oxotall은 단을 더하는 것을 오케스트레이터의 맥락이 병목임이 드러날 때만 하라고
+한다. 단마다 정보 손실이 생기고 지연이 쌓이며, 토큰의 상당 부분이 단 사이로
+정보를 나르는 데 쓰이면 계층이 문제에 맞지 않는다는 신호라는 것이다.[^oxotall]
+
+비용은 토큰과 시간의 한도로 누른다.
+Splunk는 전체 대화 턴을 제한하는 단계 수 상한, 제때 끝나게 하는 경과 시간 상한,
+응답을 멈춘 에이전트를 없애는 유휴 시간 감시를 회로 차단기로 쓰라고 한다.
+에이전트 사이의 무제한 맥락 공유가 이론상 필요한 것보다 여러 배 많은 토큰을 쓰게
+한다는 연구도 인용한다.[^splunk]
+
+하위 에이전트들이 같은 용어를 다르게 쓰면 오케스트레이터가 서로 맞지 않는 결과를
+받는다.
+Atlan은 매출 질의를 두 에이전트에 동시에 보냈는데 한쪽은 GAAP 인식 규칙으로,
+다른 쪽은 계약일 기준으로 계산해 숫자가 갈리는 예를 든다. 두 에이전트는 각자
+맞고, 해법은 둘이 같은 정의를 끌어오는 공유 맥락 계층이라고 한다.[^atlan]
+
+## 실험과 측정이 보여 주는 것
+
+Anthropic의 취약점 탐지 실험은 같은 문제를 독립 병렬 에이전트와 조율하는
+스웜으로 돌려 비교했다.
+Mythos Preview에서 독립 병렬은 650만 토큰으로 21개를, 스웜은 2,700만 토큰으로
+266개를 찾았다.
+스웜이 찾은 것의 절반가량은 독립 병렬에게 지정한 핵심 디렉터리 바깥이었고, 핵심
+디렉터리로 한정하면 토큰당 취약점은 비슷했다.
+두 방법이 공통으로 찾은 것은 12개뿐이라 서로를 대체하기보다 보완한다고
+평가한다.[^anthropic-multiagent]
+이 실험은 [멀티 에이전트는 저절로 협력하지 않는다](./multi-agent-patterns.md)에
+따로 정리했다.
+
+논문 하나는 조율 전략을 과제 유형에 따라 고르는 라우팅을 실험했다.
+예측한 전략은 모든 모델 팔에서 관측된 최선과 0.10 품질 점수 안에 들었지만 정확한
+최선은 아니었고, 구조화된 규정 준수 검증에서는 네 모델 모두 조율이 아니라 단일
+에이전트가 최선이었다.
+조율을 더하면 평가자가 틀렸다고 보는 외부 인용이 덧붙는다는 설명이다.[^arxiv]
+이 논문은 [기업 멀티 에이전트의 조율 전략 동적
+선택](./dynamic-coordination-strategy-selection.md)에 정리했다.
+
+Databricks는 자사 보고서 안내에서 기업이 단일 챗봇에서 멀티 에이전트 시스템으로
+옮겨 가며 그 시스템이 4개월이 안 되는 기간에 327% 늘었다고 쓴다.
+무엇을 시스템 하나로 세는지는 이 안내에 나오지 않는다.[^databricks]
+
+## 배포 전에 정할 결정
+
+Oxotall은 어떤 패턴이든 배포 전에 명시적으로 정할 다섯 가지를 든다.[^oxotall]
+
+| 결정      | 내용                                                                                                        |
+| --------- | ----------------------------------------------------------------------------------------------------------- |
+| 실패 처리 | 재시도, 대체 동작, 상향 보고, 타임아웃. 하나의 실패가 시스템을 세우는 오케스트레이터 패턴에서 특히 중요하다 |
+| 종료 조건 | 반복 한도, 시간 예산, 수렴 규칙, 지정된 결정권자                                                            |
+| 집계 전략 | 충돌하는 출력을 어떻게 조정할지                                                                             |
+| 측정      | 멀티 에이전트 시스템과 견줄 단일 에이전트 기준선                                                            |
+| 자원 예산 | 지연과 비용의 한도가 에이전트와 반복의 최대 수를 정한다                                                     |
+
+작업을 큐로 흘리는 구현에는 더 구체적인 조건이 붙는다.
+AZD for Beginners의 조율 패턴 문서는 Service Bus 전달이 최소 한 번이라 중복이
+생기므로 작업과 단계마다 멱등성을 저장하고, 순환 의존을 만들지 말고 방향 비순환
+그래프를 쓰며, 부분 실패는 오류 표시를 단 부분 결과로 돌려주고, 재시도는 최대 세
+번 뒤 dead-letter queue로 보내라고 한다.[^azd]
+이 과는 [AZD for Beginners의 멀티 에이전트 조율
+패턴](./azd-multi-agent-coordination-patterns.md)에 정리했다.
 
 ## Cursor
 
@@ -323,7 +512,8 @@ README는 동반 스킬을 Cursor의 사용자 스킬 폴더에 설치하거나
 세션이 워크트리에 묶여 나중에 재개할 수 있다.[^toolbox]
 병합은 `grab`으로 가져오는 단계이고 검증이나 순서 관리는 없다.
 이 도구를 쓴 Medium 글은
-[Cursor 서브에이전트와 Git 워크트리 병렬 실행](../cursor/subagents-git-worktrees.md)에
+[Cursor 서브에이전트와 Git 워크트리 병렬
+실행](../cursor/subagents-git-worktrees.md)에
 정리했다.
 
 #### agentfleet
@@ -682,3 +872,19 @@ Cursor나 Claude Code가 병합 순서와 병합 뒤 검증을 공식 기능으�
 [^anthropic-agents]: Anthropic, [Building effective agents](https://www.anthropic.com/engineering/building-effective-agents)
 
 [^anthropic-patterns]: Anthropic, [Multi-agent coordination patterns: Five approaches and when to use them](https://claude.com/blog/multi-agent-coordination-patterns), 2026-04-10
+
+[^oxotall]: Oxotall, [Multi-Agent Coordination Patterns](https://oxotall.medium.com/875469cfc6d2), Medium, 2026-06-08
+
+[^akka]: Akka, [Multi-agent coordination](https://doc.akka.io/concepts/ai-orchestration-patterns.html)
+
+[^atlan]: Emily Winks, [3 Multi-Agent Coordination Patterns for Enterprise AI in 2026](https://atlan.com/know/multi-agent-coordination-patterns/), Atlan, 2026-05-12
+
+[^splunk]: Pratik Bhavsar, [Multi-Agent Coordination: 10 Strategies to Prevent System Failures](https://www.splunk.com/en_us/blog/artificial-intelligence/multi-agent-coordination-strategies.html), Splunk, 2026-08-12
+
+[^azd]: Microsoft, [Multi-Agent Coordination Patterns](https://github.com/microsoft/AZD-for-beginners/blob/main/docs/chapter-06-pre-deployment/coordination-patterns.md), AZD for Beginners
+
+[^anthropic-multiagent]: Anthropic, [Patterns and problems in multiagent systems](https://www.anthropic.com/research/multiagent-systems)
+
+[^arxiv]: Thanh Luong Tuan, [Dynamic Coordination Strategy Selection for Enterprise Multi-Agent Systems](https://arxiv.org/abs/2606.00804), arXiv, 2026-06-04
+
+[^databricks]: Databricks, [State of AI Agents](https://www.databricks.com/resources/ebook/state-of-ai-agents)
