@@ -37,8 +37,7 @@ same thread.
 For Twitter, the service is always called Twitter in prose, never X, even
 when the source writes X or 엑스; the format gate fails prose that calls it X.
 For Twitter, `twitter.com` is used instead of `x.com` per
-the `writing-guidelines` skill. For a long tweet, call it a `트윗`, not a `스레드`,
-unless the user says otherwise.
+the `writing-guidelines` skill. The word for a tweet follows the glossary row `tweet`.
 
 A tweet that links to a Twitter Article (long-form post) shows only a `t.co`
 link in its text; the article body renders on the same status page.

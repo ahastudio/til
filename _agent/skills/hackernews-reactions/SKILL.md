@@ -27,7 +27,7 @@ Never substitute a check of Lobste.rs or GeekNews for actually searching
 HN — each platform is searched independently, because a thread existing (or
 not) on one platform says nothing about whether one exists on another.
 
-**Reports about the search never go into the document (ABSOLUTE).** When no thread or no comment is found, say so to the user in chat. Never write it into the file, in any form. See `No Process Reports In Documents` in `AGENTS.md`.
+**Reports about the search never go into the document (ABSOLUTE).** When no thread or no comment is found, say so to the user in chat. Never write it into the file, in any form. See `_agent/rules/no-process-reports.md`.
 
 ## Contents
 
@@ -190,7 +190,7 @@ If footnotes already exist, append new ones to the existing block.
 
 ### 7. Writing rules
 
-- Follow all writing guidelines in AGENTS.md.
+- Follow all writing guidelines in `_agent/rules/` and `_agent/guides/writing/`.
 - Do not alter sections that have no relevant HN reactions.
 - Do not remove or rewrite existing content — only add or extend.
 - New content must match the tone and depth of the existing document.

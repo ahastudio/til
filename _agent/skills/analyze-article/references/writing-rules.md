@@ -13,7 +13,7 @@ time, rather than writing freely and patching afterwards.
 - Write in Korean. Technical terms may be written alongside their original
   English form.
 - Lists and prose: follow "Lists And Prose" in
-  `_agent/skills/writing-guidelines/references/markdown-format.md` in full.
+  `_agent/guides/writing/markdown-format.md` in full.
   Judge every list on its own: reasoning is never a bullet list, a short
   parallel enumeration is never flattened into a sentence, and `## 인사이트`,
   `## 비평` and `## 분석` never contain bullet lists (`###` headings that are

@@ -1,3 +1,9 @@
+---
+paths:
+  - "_agent/skills/**"
+  - ".claude/skills/**"
+---
+
 # Skills
 
 ## Skill Location (ABSOLUTE PRIORITY)
@@ -25,8 +31,8 @@ Skills are project-specific artifacts and must live with the project.
 - Give the skill a check that comes back pass or fail, such as a script or a
   gate, and make the final report quote its result.
 - A rule that must hold on every run does not live only in a skill: also
-  enforce it in the agent's enforcement settings (see Rule Writing Guidelines
-  in `AGENTS.md`).
+  enforce it in the agent's enforcement settings (see
+  `_agent/guides/rule-writing.md`).
 - No time-sensitive statements, one term per concept, forward slashes in
   paths.
 

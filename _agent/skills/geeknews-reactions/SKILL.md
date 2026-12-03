@@ -30,7 +30,7 @@ GN — each platform is searched independently, because GN's own userbase and
 discussion patterns differ from HN's and Lobste.rs's, and a thread on one
 platform says nothing about whether one exists on another.
 
-**Reports about the search never go into the document (ABSOLUTE).** When no thread or no comment is found, say so to the user in chat. Never write it into the file, in any form. See `No Process Reports In Documents` in `AGENTS.md`.
+**Reports about the search never go into the document (ABSOLUTE).** When no thread or no comment is found, say so to the user in chat. Never write it into the file, in any form. See `_agent/rules/no-process-reports.md`.
 
 ## Contents
 
@@ -293,7 +293,7 @@ If footnotes already exist, append new ones to the existing block.
 
 ### 8. Writing rules
 
-- Follow all writing guidelines in AGENTS.md, including the `writing-guidelines` skill
+- Follow all writing guidelines in `_agent/rules/` and `_agent/guides/writing/`, including the `writing-guidelines` skill
   (natural Korean, sentence-per-line body text, heading spacing, etc.).
 - Do not alter sections that have no relevant GN reactions.
 - Do not remove or rewrite existing content — only add or extend.
