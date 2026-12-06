@@ -48,32 +48,31 @@
 
 ## 소개
 
-Claude Agent SDK는 Claude Code가 쓰는 도구, 에이전트 루프(agent loop),
-컨텍스트 관리를 Python과 TypeScript에서 프로그램으로 부르게 해 주는
-라이브러리다.
+Claude Agent SDK는 Claude Code가 쓰는 도구, 에이전트 루프(agent loop), 컨텍스트
+관리를 Python과 TypeScript에서 프로그램으로 부르게 해 주는 라이브러리다.
 공식 개요 문서는 이 SDK를 Claude Code 바이너리를 실행하는 라이브러리로 설명한다.
 따라서 SDK로 만든 에이전트와 터미널의 Claude Code는 같은 루프를 돈다.
 npm 레지스트리 기준으로 TypeScript 패키지 `@anthropic-ai/claude-agent-sdk`의
 최신판은 0.3.312(2026-10-27)이고, Python 패키지 이름은 `claude-agent-sdk`다.
 
 이 문서는 두 가지를 다룬다.
-첫째, SDK와 `claude -p`(헤드리스 실행)와 Client SDK와 Managed Agents 중
-무엇을 고를지.
-둘째, SDK에서 권한, hooks, subagents, MCP, 구조화 출력, 세션,
-비용을 다루는 방법이다.
+첫째, SDK와 `claude -p`(헤드리스 실행)와
+Client SDK와 Managed Agents 중 무엇을 고를지.
+둘째, SDK에서 권한, hooks, subagents, MCP,
+구조화 출력, 세션, 비용을 다루는 방법이다.
 `claude -p` 자체의 사용법은 [별도 문서](claude-code-print-mode.md)에 있다.
 끝에는 기존에 정리해 둔 개발 워크플로 자동화 예제를 그대로 남겼다.
 
 ### 설치와 전제
 
 Node.js 18.14 이상 또는 Python 3.10 이상이 필요하다.[^quickstart]
-TypeScript와 Python SDK는 모두 네이티브 Claude Code 바이너리를 함께
-내려받으므로, 대부분의 설치에서는 Claude Code를 따로 설치하지 않아도
-된다.[^quickstart]
+TypeScript와 Python SDK는 모두 네이티브 Claude Code
+바이너리를 함께 내려받으므로, 대부분의 설치에서는
+Claude Code를 따로 설치하지 않아도 된다.[^quickstart]
 바이너리는 SDK 패키지 버전에 고정되어 있어서,
 SDK를 올리는 일이 곧 CLI를 올리는 일이다.[^hosting]
-이전 문서에서 안내하던 `npm install -g @anthropic-ai/claude-code`는 SDK 사용에
-필수가 아니다.
+이전 문서에서 안내하던 `npm install -g @anthropic-ai/claude-code`는
+SDK 사용에 필수가 아니다.
 
 ```bash
 mkdir my-agent && cd my-agent
@@ -86,14 +85,13 @@ pip install claude-agent-sdk
 ```
 
 인증은 API 키나 Amazon Bedrock, Google Cloud, Microsoft Foundry로 한다.
-Anthropic은 사전 승인이 없는 한 제3자 개발자가 claude.ai 로그인이나 그 사용량
-한도를 자기 제품에 제공하는 것을 허용하지 않는다.
+Anthropic은 사전 승인이 없는 한 제3자 개발자가
+claude.ai 로그인이나 그 사용량 한도를 자기 제품에 제공하는 것을 허용하지 않는다.
 
 ## 어떤 도구를 쓸까
 
-공식 개요는 Agent SDK, Claude Code CLI, Client SDK,
-Managed Agents를 “누가 에이전트를 실행하고, 무엇이 기본으로 들어 있고,
-어떻게 접근하는가”로 구분한다.
+공식 개요는 Agent SDK, Claude Code CLI, Client SDK, Managed Agents를 “누가
+에이전트를 실행하고, 무엇이 기본으로 들어 있고, 어떻게 접근하는가”로 구분한다.
 다섯 번째 선택지는 개요가 따로 안내한다.
 Python이나 TypeScript가 아닌 언어에서 같은 에이전트 루프를 쓰려면 `-p` 플래그와
 `--output-format json`으로 CLI를 하위 프로세스로 실행하라는 것이다.
@@ -106,9 +104,9 @@ Python이나 TypeScript가 아닌 언어에서 같은 에이전트 루프를 쓰
 | Claude API를 직접 호출                    | Client SDK      | 도구 루프를 직접 작성하거나 beta 도구 실행기(tool runner)에 맡김      |
 | Anthropic이 에이전트를 호스팅             | Managed Agents  | 호스팅되는 루프와 Anthropic 관리 클라우드 샌드박스 또는 자체 샌드박스 |
 
-`claude -p`의 공식 문서는 스스로를 “CLI로 쓰는 Agent SDK”로 소개하며, CLI,
-Python, TypeScript 어느 쪽에서든 같은 루프를 프로그램으로 실행한다고
-설명한다.[^headless]
+`claude -p`의 공식 문서는 스스로를 “CLI로 쓰는 Agent SDK”로 소개하며,
+CLI, Python, TypeScript 어느 쪽에서든 같은 루프를
+프로그램으로 실행한다고 설명한다.[^headless]
 그래서 두 길은 서로 다른 제품이 아니라 같은 에이전트의 두 입구다.
 차이는 입구에 있다.
 SDK는 함수 호출과 콜백과 타입이 있는 메시지를 주고,
@@ -180,28 +178,29 @@ asyncio.run(main())
 Python의 `ClaudeCodeOptions`는 `ClaudeAgentOptions`가 되었고,
 패키지는 `claude_code_sdk`에서 `claude_agent_sdk`로 바뀌었다.[^migration]
 시스템 프롬프트는 더 이상 Claude Code 기본값이 아니다.
-Claude Code의 프롬프트를 쓰려면 `systemPrompt: { type: “preset”,
-preset: “claude_code” }`로 명시해야 한다.[^migration]
+Claude Code의 프롬프트를 쓰려면
+`systemPrompt: { type: "preset", preset: "claude_code" }`로
+명시해야 한다.[^migration]
 `settingSources`를 생략하면 사용자, 프로젝트,
 로컬 설정을 모두 읽어 CLI와 같게 동작한다.[^migration]
-다른 사용자의 데이터를 다루는 서비스라면 `settingSources: []`로 파일 설정을 끊어
-격리해야 한다.[^migration]
+다른 사용자의 데이터를 다루는 서비스라면 `settingSources: []`로
+파일 설정을 끊어 격리해야 한다.[^migration]
 
 ### 권한 평가 순서
 
 도구 호출은 hooks, 거부 규칙, 확인 규칙, 권한 모드, 허용 규칙,
 `canUseTool` 콜백 순서로 평가된다.[^perms]
-권한 모드는 `default`, `acceptEdits`, `plan`, `dontAsk`, `auto`,
-`bypassPermissions`다.[^perms]
+권한 모드는 `default`, `acceptEdits`, `plan`,
+`dontAsk`, `auto`, `bypassPermissions`다.[^perms]
 앞 단계에서 이미 결정된 호출은 뒤 단계까지 가지 않으므로,
 막아야 할 것은 hooks나 거부 규칙에 두는 편이 확실하다.
 
 ### hooks
 
-hooks는 도구 호출 전후나 세션 시작, 중지 같은 이벤트에서 코드를 실행하는
-콜백이다.[^hooks]
-`PreToolUse`에서 `permissionDecision: "deny"`를 돌려주면 호출을 막을 수
-있다.[^hooks]
+hooks는 도구 호출 전후나 세션 시작,
+중지 같은 이벤트에서 코드를 실행하는 콜백이다.[^hooks]
+`PreToolUse`에서 `permissionDecision: "deny"`를
+돌려주면 호출을 막을 수 있다.[^hooks]
 다만 `Write|Edit` 매처는 Write와 Edit 도구만 걸러서,
 Claude가 Bash 명령으로 `.env`를 쓰면 그 hook은 돌지 않는다.[^hooks]
 이벤트 종류는 Python과 TypeScript가 다르다.
@@ -211,11 +210,10 @@ Claude가 Bash 명령으로 `.env`를 쓰면 그 hook은 돌지 않는다.[^hook
 
 ### subagents
 
-subagent는 메인 에이전트가 띄우는 별도의 에이전트 인스턴스로, 컨텍스트 격리,
-병렬 실행, 전용 지시문, 도구 제한을 준다.[^subagents]
-`agents` 옵션으로 프로그램에서 정의하며,
-`description`과 `prompt`가 필수이고 `tools`, `model`, `maxTurns`,
-`permissionMode` 등을 고른다.[^subagents]
+subagent는 메인 에이전트가 띄우는 별도의 에이전트 인스턴스로,
+컨텍스트 격리, 병렬 실행, 전용 지시문, 도구 제한을 준다.[^subagents]
+`agents` 옵션으로 프로그램에서 정의하며, `description`과 `prompt`가 필수이고
+`tools`, `model`, `maxTurns`, `permissionMode` 등을 고른다.[^subagents]
 subagent는 부모의 대화 기록을 받지 않고,
 부모가 Agent 도구 호출에 적은 프롬프트 문자열만 받는다.[^subagents]
 필요한 파일 경로나 오류 메시지는 그 프롬프트에 직접 적어야 한다.[^subagents]
@@ -226,67 +224,64 @@ subagent는 부모의 대화 기록을 받지 않고,
 
 사용자 정의 도구는 이름, 설명, 입력 스키마, 핸들러 네 요소로 만든다.[^tools]
 TypeScript는 `tool()`과 Zod 스키마를, Python은 `@tool` 데코레이터를 쓰고,
-`create_sdk_mcp_server` 또는 `createSdkMcpServer`로 같은 프로세스 안의 MCP
-서버로 묶어 `mcpServers`에 넘긴다.[^tools]
-부작용이 없는 도구에 `readOnlyHint: true`를 달면 Claude가 그 도구를 병렬로
-호출할 수 있다.[^tools]
+`create_sdk_mcp_server` 또는 `createSdkMcpServer`로 같은
+프로세스 안의 MCP 서버로 묶어 `mcpServers`에 넘긴다.[^tools]
+부작용이 없는 도구에 `readOnlyHint: true`를
+달면 Claude가 그 도구를 병렬로 호출할 수 있다.[^tools]
 외부 MCP 서버는 같은 `mcpServers` 옵션으로 연결하며,
 도구가 많으면 tool search로 필요할 때만 불러온다.[^mcp]
 
 ### 구조화 출력
 
-JSON Schema를 `outputFormat`(TypeScript)이나 `output_format`(Python)에 넘기면
-결과 메시지의 `structured_output`에 검증된 데이터가 담긴다.[^structured]
-SDK는 JSON Schema draft-07로 검증하므로 Zod는 `target: "draft-7"`로 변환해야
-한다.[^structured]
-검증이 재시도 한도 안에 성공하지 못하면 데이터 대신
-`error_max_structured_output_retries` 결과가 돌아온다.[^structured]
+JSON Schema를 `outputFormat`(TypeScript)이나 `output_format`(Python)에
+넘기면 결과 메시지의 `structured_output`에 검증된 데이터가 담긴다.[^structured]
+SDK는 JSON Schema draft-07로 검증하므로 Zod는
+`target: "draft-7"`로 변환해야 한다.[^structured]
+검증이 재시도 한도 안에 성공하지 못하면
+데이터 대신 `error_max_structured_output_retries` 결과가 돌아온다.[^structured]
 
 ### 세션
 
-세션은 대화 기록을 디스크에 저장하고, `continue`는 가장 최근 세션을,
-`resume`은 ID로 지정한 세션을 이어가며,
-fork는 원본을 보존한 채 갈라진다.[^sessions]
+세션은 대화 기록을 디스크에 저장하고, `continue`는 가장 최근 세션을, `resume`은
+ID로 지정한 세션을 이어가며, fork는 원본을 보존한 채 갈라진다.[^sessions]
 서버리스 함수나 자동 확장 워커처럼 파일 시스템을 공유하지 않는 환경에서는
 `SessionStore`로 대화 기록을 객체 저장소나 데이터베이스에 미러링해,
 한 호스트에서 만든 세션을 다른 호스트에서 이어간다.[^sessionstore]
 
 ### 비용 추적
 
-결과 메시지의 `total_cost_usd`는 클라이언트가 번들된 가격표로 계산한 추정치이며,
-청구 데이터가 아니다.[^cost]
+결과 메시지의 `total_cost_usd`는 클라이언트가 번들된 가격표로
+계산한 추정치이며, 청구 데이터가 아니다.[^cost]
 가격이 바뀌었거나, 설치한 SDK가 모델을 모르거나,
 클라이언트가 모델링하지 못하는 청구 규칙이 있으면 실제 청구액과 어긋난다.[^cost]
-사용자에게 요금을 매기거나 재무 판단을 하는 데 이 값을 쓰면 안 되고,
-정확한 값은 Usage and Cost API나 Console의 Usage 페이지에서 확인해야
-한다.[^cost]
-같은 메시지 ID를 가진 어시스턴트 메시지는 사용량이 같으므로 ID로 중복을 제거해야
-이중 집계가 없다.[^cost]
+사용자에게 요금을 매기거나 재무 판단을 하는 데 이 값을 쓰면 안 되고, 정확한 값은
+Usage and Cost API나 Console의 Usage 페이지에서 확인해야 한다.[^cost]
+같은 메시지 ID를 가진 어시스턴트 메시지는 사용량이
+같으므로 ID로 중복을 제거해야 이중 집계가 없다.[^cost]
 `-p`의 `--max-budget-usd`도 같은 추정치를 기준으로 상한을 건다.[^cli]
 
 ## 배포
 
 ### 실행 형태와 자원
 
-호스팅 공식 문서는 단발 실행(ephemeral), 장기 실행(long-running), 혼합(hybrid),
+호스팅 공식 문서는 단발 실행(ephemeral),
+장기 실행(long-running), 하이브리드(hybrid),
 한 컨테이너에 여러 에이전트를 두는 형태를 소개한다.[^hosting]
 에이전트 하나당 RAM 1GiB, 디스크 5GiB, CPU 1개를 시작점으로 권하지만,
 이는 막 시작한 인스턴스의 값이고 세션이 길어지면 메모리가 늘어난다.[^hosting]
 SDK는 `claude` 하위 프로세스를 stdio로 띄워 관리하므로,
-컨테이너 안에 그 프로세스가 돌 자리와 Node.js 18.14 이상 또는 Python 3.10 이상이
-있어야 한다.[^hosting]
+컨테이너 안에 그 프로세스가 돌 자리와 Node.js 18.14 이상 또는
+Python 3.10 이상이 있어야 한다.[^hosting]
 
 ### 보안
 
 에이전트는 처리하는 파일, 웹페이지, 사용자 입력에 든 지시에 영향을 받을 수 있다.
-공식 보안 가이드는 이를 프롬프트 인젝션(prompt injection)이라 부르고,
-다층 방어를 권한다.[^secure]
-권한 시스템은 bash 명령을 AST로 해석해 규칙과 맞춰 보지만,
-샌드박스가 아니라 권한 관문(permission gate)이라고 가이드는 분명히
-밝힌다.[^secure]
-네트워크 통제와 샌드박스 모드를 함께 써야,
-악성 파일이 고객 데이터를 외부로 보내라고 시켜도 요청 자체를 막을 수
-있다.[^secure]
+공식 보안 가이드는 이를 프롬프트 인젝션(prompt
+injection)이라 부르고, 다층 방어를 권한다.[^secure]
+권한 시스템은 bash 명령을 AST로 해석해 규칙과 맞춰 보지만, 샌드박스가
+아니라 권한 관문(permission gate)이라고 가이드는 분명히 밝힌다.[^secure]
+네트워크 통제와 샌드박스 모드를 함께 써야, 악성 파일이 고객 데이터를
+외부로 보내라고 시켜도 요청 자체를 막을 수 있다.[^secure]
 여러 사용자를 한 환경에서 다루면 `settingSources: []`와 환경 변수
 `CLAUDE_CODE_DISABLE_AUTO_MEMORY=1`로 설정과 자동 메모리를 끊는다.[^secure]
 
@@ -303,10 +298,10 @@ SDK는 `claude` 하위 프로세스를 stdio로 띄워 관리하므로,
 | 호스팅까지 맡기고 싶음                        | Managed Agents                          | Anthropic이 루프와 샌드박스를 운영                         |
 
 두 입구를 섞는 것도 가능하다.
-예를 들어 개발 중에는 `claude -p`로 프롬프트와 도구 허용 목록을 빠르게 다듬고,
-값이 정해지면 같은 옵션을 SDK의 `options`로 옮긴다.
-두 입구가 같은 루프를 쓰므로 옵션 이름만 다를 뿐 동작이 같다는 점이 이
-방식을 받쳐 준다.
+예를 들어 개발 중에는 `claude -p`로 프롬프트와 도구 허용 목록을
+빠르게 다듬고, 값이 정해지면 같은 옵션을 SDK의 `options`로 옮긴다.
+두 입구가 같은 루프를 쓰므로 옵션 이름만 다를 뿐 동작이
+같다는 점이 이 방식을 받쳐 준다.
 다만 이 대응이 모든 옵션에서 일대일이라는 공식 보증은 찾지 못했다.
 옮긴 뒤에는 결과를 다시 확인해야 한다.
 
@@ -634,60 +629,68 @@ runPipeline("사용자 프로필에 아바타 이미지 업로드 기능 추가"
 이 설명이 가장 강하게 성립하는 범위는 에이전트 루프와 도구와 권한 규칙이다.
 두 입구가 같은 바이너리를 쓰기 때문이다.
 그 설명이 약해지는 곳은 기본값이다.
-`claude -p`는 작업 디렉터리와 `~/.claude`의 설정을 읽는 상호작용 세션처럼
-시작하고, SDK는 `settingSources`를 생략하면 사용자, 프로젝트,
-로컬 설정을 읽는다.[^headless][^migration]
+`claude -p`는 작업 디렉터리와 `~/.claude`의 설정을 읽는
+상호작용 세션처럼 시작하고, SDK는 `settingSources`를 생략하면
+사용자, 프로젝트, 로컬 설정을 읽는다.[^headless][^migration]
 둘 다 환경의 설정을 끌어들이는 쪽이 기본이므로,
 같은 코드를 개발자 노트북과 CI에서 돌리면 결과가 갈릴 수 있다.
-이 주장을 뒤집는 관찰은 `--bare`로 같은 프롬프트를 서로 다른 머신에서 돌렸는데도
-결과가 갈리는 경우다.
+이 주장을 뒤집는 관찰은 `--bare`로 같은
+프롬프트를 서로 다른 머신에서 돌렸는데도 결과가 갈리는 경우다.
 그런 경우가 나오면 원인은 설정 유입이 아니라 모델이나 도구 환경의 차이일 것이다.
 
 ### 비용 수치는 예산 도구이지 청구 근거가 아니다
 
-`--max-budget-usd`와 `max_budget_usd`는 클라이언트가 계산한 추정치에 상한을
-건다.[^cost][^cli]
+`--max-budget-usd`와 `max_budget_usd`는 클라이언트가
+계산한 추정치에 상한을 건다.[^cost][^cli]
 그 추정치는 가격이 바뀌거나 SDK가 모델을 모르면 어긋난다.[^cost]
 그러므로 이 상한은 과도한 지출을 막는 안전장치로는 유용하지만,
 사용자별 과금이나 예산 집행의 근거가 될 수 없다.
-정확한 지출을 알아야 하는 서비스는 Usage and Cost API를 별도로 읽어야
-한다.[^cost]
+정확한 지출을 알아야 하는 서비스는
+Usage and Cost API를 별도로 읽어야 한다.[^cost]
 
 ### 권한 규칙은 샌드박스가 아니다
 
 hooks 문서의 예제는 Write와 Edit 호출만 막고,
 Bash로 같은 파일을 쓰는 길은 열려 있다고 스스로 경고한다.[^hooks]
 보안 가이드도 권한 시스템이 샌드박스가 아니라 권한 관문이라고 밝힌다.[^secure]
-이 두 문서를 함께 읽으면, 허용 목록과 hook만으로 민감한 파일을 지켰다고 판단하는
-설계는 근거가 약하다.
-Bash를 허용하는 에이전트에는 파일 시스템과 네트워크 단위의 격리를
-따로 둬야 한다.
+이 두 문서를 함께 읽으면, 허용 목록과 hook만으로
+민감한 파일을 지켰다고 판단하는 설계는 근거가 약하다.
+Bash를 허용하는 에이전트에는 파일 시스템과
+네트워크 단위의 격리를 따로 둬야 한다.
 
 ## 체크리스트
 
 1. 실행 형태를 정했는가: 스크립트 한 번이면 `claude -p`, 서비스 내부면 SDK.
 2. CI와 무인 실행에는 `--bare`를 붙였고, `ANTHROPIC_API_KEY`를 환경에 두었는가.
-3. 승인해 줄 사람이 없는 실행에 `--permission-mode`와 `--allowedTools` 또는 `--permission-prompts none`을 정했는가.
-4. 외부에서 받은 저장소를 여는 자동화에서 프로젝트의 hooks와 `.mcp.json`이 돌아도 되는지 확인했는가.
-5. 다중 사용자 서비스에 `settingSources: []`와 `CLAUDE_CODE_DISABLE_AUTO_MEMORY=1`을 적용했는가.
-6. `max_turns`와 `max_budget_usd`(또는 `--max-turns`, `--max-budget-usd`)를 걸었는가.
-7. 결과를 프로그램이 읽는다면 `--json-schema`나 `outputFormat`으로 구조화했고, 검증 실패 결과를 처리하는가.
+3. 승인해 줄 사람이 없는 실행에 `--permission-mode`와 `--allowedTools` 또는
+`--permission-prompts none`을 정했는가.
+4. 외부에서 받은 저장소를 여는 자동화에서 프로젝트의 hooks와 `.mcp.json`이
+돌아도 되는지 확인했는가.
+5. 다중 사용자 서비스에 `settingSources: []`와
+`CLAUDE_CODE_DISABLE_AUTO_MEMORY=1`을 적용했는가.
+6. `max_turns`와 `max_budget_usd`(또는 `--max-turns`,
+`--max-budget-usd`)를 걸었는가.
+7. 결과를 프로그램이 읽는다면 `--json-schema`나 `outputFormat`으로 구조화했고,
+검증 실패 결과를 처리하는가.
 8. Bash를 허용했다면 샌드박스나 컨테이너 격리를 따로 두었는가.
 9. 비용 필드를 청구 근거로 쓰지 않고 Usage and Cost API와 대조하는가.
-10. SDK를 올릴 때 번들된 CLI 바이너리도 함께 바뀐다는 점을 릴리스 노트로 확인하는가.
+10. SDK를 올릴 때 번들된 CLI 바이너리도 함께 바뀐다는 점을 릴리스 노트로
+확인하는가.
 
 ## 기억할 원칙
 
 SDK와 `claude -p`는 입구만 다른 같은 에이전트이므로,
 먼저 `claude -p --bare`로 프롬프트와 권한을 정하고,
 앱 안에서 콜백이나 같은 프로세스의 도구가 필요해지는 시점에 SDK로 옮긴다.
-옮길 때는 설정 유입(`settingSources`)과 시스템 프롬프트 기본값을 명시해 두
-환경이 같은 조건에서 돌게 한다.
+옮길 때는 설정 유입(`settingSources`)과 시스템 프롬프트 기본값을
+명시해 두 환경이 같은 조건에서 돌게 한다.
 
 ## 다음 단계
 
-- [Demo Repository](https://github.com/anthropics/claude-agent-sdk-demos)에서 Research Agent(멀티에이전트) 예제를 확인한다.
-- [Python SDK](https://github.com/anthropics/claude-agent-sdk-python)의 hooks로 위험한 명령을 차단해 본다.
+- [Demo Repository](https://github.com/anthropics/claude-agent-sdk-demos)에서
+  Research Agent(멀티에이전트) 예제를 확인한다.
+- [Python SDK](https://github.com/anthropics/claude-agent-sdk-python)의
+  hooks로 위험한 명령을 차단해 본다.
 
 ---
 
