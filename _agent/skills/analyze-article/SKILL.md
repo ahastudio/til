@@ -236,6 +236,20 @@ python3 .claude/skills/analyze-article/scripts/align_tables.py <file>
 python3 .claude/skills/analyze-article/scripts/check_format.py <file>
 ```
 
+Before the four commands, and again after every later edit (a term
+replacement, a woven-in reaction, a fix), run the layout tools. They count
+display columns (Hangul = 2), never bytes:
+
+```bash
+python3 .claude/skills/analyze-article/scripts/rewrap_prose.py <file>
+python3 .claude/skills/analyze-article/scripts/audit_layout.py <file>
+```
+
+`rewrap_prose.py` rejoins each sentence and breaks it at clause boundaries into
+balanced lines of at most 80 columns; `audit_layout.py` must report 0 problems
+(a TOC's nested list and header lines are exempt). The gate also fails a prose
+line over 80 columns, a line with two sentences and an orphan fragment line.
+
 The last command must print `OK`. A `FAIL` is not advisory: fix the file and
 run it again. Do not edit the gate to make a document pass; if the gate seems
 wrong about a rule, say so and stop.

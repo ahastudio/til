@@ -26,6 +26,14 @@ the document says Twitter and drops the parenthetical.
 - Tweet URLs use `twitter.com`, never `x.com`. The domain `x.com` may appear
   only where the literal domain is the point, such as a rule about which URLs
   to rewrite.
+- **Never gloss the name Twitter with a domain, a former name or any other
+  parenthetical (ABSOLUTE).** Forbidden: `Twitter(도메인 x.com)`,
+  `Twitter(x.com)`, `Twitter(현 X)`, `Twitter(옛 트위터)`, `트위터(도메인 …)`.
+  Twitter is Twitter. The reader needs no domain to know what Twitter is, and a
+  domain beside the name is the source's X leaking in through the side door.
+  Write the bare word Twitter and nothing after it. A host name such as a
+  measured server may appear in code font only when that host is itself what
+  the sentence is about, never as a label for the service.
 - Quoting is not an exception. A quotation that contains X as the service
   name is paraphrased in prose or the service name inside it is replaced by
   Twitter. Never keep the source's X for fidelity.
@@ -35,8 +43,8 @@ the document says Twitter and drops the parenthetical.
 **Mandatory check before finishing ANY `.md` write or edit, and before
 sending ANY chat message:**
 
-1. Search the text for the capital letter X standing alone, for 엑스, and for
-   x.com.
+1. Search the text for the capital letter X standing alone, for 엑스, for
+   x.com, and for `Twitter(` or `트위터(` followed by anything.
 2. For each hit, decide whether it names the service. If it does, rewrite it
    as Twitter now.
 3. The format gate of the analyze-article skill fails any document that calls

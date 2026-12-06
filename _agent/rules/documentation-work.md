@@ -28,6 +28,9 @@ source that writes X, 엑스, or X(옛 트위터) never changes this: write Twit
 and tweet URLs use `twitter.com`. Search every text for a standalone X before
 finishing it. The full rule is `Twitter Naming` in the `writing-guidelines`
 skill, and the analyze-article format gate fails any prose that calls the service X.
+Never gloss the name with a domain, a former name or a parenthetical:
+`Twitter(도메인 x.com)`, `Twitter(현 X)` are forbidden, and the gate fails
+them. Twitter is Twitter.
 Twitter is a proper noun, not a term, so it is not a glossary row.
 
 **Term decisions follow the glossary.** A word the field writes in English stays

@@ -27,6 +27,10 @@ them, and the same corrections had to be made again.
   a specific term, put it in the glossary and leave the rule with the behavior
   and a pointer. Proper nouns, banned vocabulary, figures of speech and
   connectives are not terms and stay in their rule files.
+- Applying a term decision is not finished at the word. After replacing a term
+  in a document, rejoin and re-break every sentence whose line widths changed
+  (80 display columns, Hangul = 2, never bytes), then run the layout check.
+  See `Line Breaks in Body Text` in `_agent/guides/writing/markdown-format.md`.
 - The memory system stays forbidden. The glossary, not memory, is where term
   decisions persist.
 

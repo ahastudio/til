@@ -293,6 +293,45 @@ analytical structure on a document whose job is something else.
 
 ## Line Breaks in Body Text
 
+**Columns are display columns, never bytes or characters (ABSOLUTE PRIORITY
+— NO EXCEPTIONS).** One Hangul syllable is 2 columns, an ASCII character is 1.
+Measure with `unicodedata.east_asian_width` (`W` and `F` count 2), never with
+`len()`, `wc -c`, `awk length` or any byte count. A prose line over 80 columns
+is a defect, and so is an ugly break inside the limit.
+
+Ugly breaks the user has rejected, all of them defects:
+
+- A greedy fill that stops at column 80 in the middle of a phrase and leaves a
+  fragment on the next line (`… 절반을 꺼서 11개로` / `줄였는데도` /
+  `어느 때보다 …`).
+- Short lines that waste the 80 columns: a sentence cut into lines of 24, 27
+  and 28 columns (`컨텍스트 관리를 Python과` / `TypeScript에서 프로그램으로` /
+  `부르게 해 주는 라이브러리다.`) when the previous line had room and the
+  sentence fits in fewer lines.
+- An orphan fragment line under about 20 columns in the middle of a sentence.
+- A break between a number and its counter, between a modifier and its noun,
+  or before a one- or two-syllable tail.
+
+The number of lines is the fewest that fit: a sentence of 150 columns takes 2
+lines, never 3 or 4. Two adjacent lines of one sentence that fit together in
+80 columns are one line. The gate fails such a pair.
+
+How to break a sentence that is over 80 columns: split it into clauses at
+commas and connective endings (`고`, `며`, `는데`, `지만`, `면서`, `으나`,
+`도록`, `때문에`), then pack whole clauses into lines of at most 80 columns,
+balancing the line lengths. Only a single clause that is itself over 80
+columns is split inside, at the most natural word boundary, into balanced
+pieces. A link, a code span and a footnote reference are never split.
+
+**Every edit re-checks the layout (ABSOLUTE).** Replacing a term, adding a
+comment, fixing a name or any other change alters line widths, so after the last
+edit of a document, and after any bulk replacement across documents, rejoin each
+changed sentence and break it again by the rules above, then run
+`rewrap_prose.py`, `audit_layout.py` and `check_format.py` (see the
+analyze-article skill, step 8b). Never patch one word and leave the lines as
+they are. The gate fails a prose line over 80 columns, a line holding more than
+one sentence, and an orphan fragment line.
+
 Break body text at sentence boundaries first, then keep every line within
 80 columns by breaking at natural semantic units. Each sentence starts on its
 own line, and no line may exceed 80 columns.

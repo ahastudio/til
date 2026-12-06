@@ -34,6 +34,14 @@ TWITTER_AS_X = re.compile(
 )
 
 
+# Twitter is never glossed with a domain, a former name or a parenthetical:
+# `Twitter(도메인 x.com)`, `Twitter(x.com)`, `Twitter(현 X)` are all forbidden.
+TWITTER_GLOSS = re.compile(
+    r"(?:Twitter|트위터)\s*\(\s*(?:도메인|x\.com|twitter\.com|현|구|옛|전|이전|"
+    r"former|formerly|now|aka)"
+)
+
+
 def width(s):
     return sum(2 if unicodedata.east_asian_width(c) in "WF" else 1 for c in s)
 
@@ -326,6 +334,59 @@ def check_prose(lines, in_fence, issues):
                 issues.append(f"{i + 1}: 제목 앞뒤에 빈 줄이 없음")
 
 
+LAYOUT_EXEMPT = re.compile(
+    r"^(\||\[\^|<|#|원문:|트윗:|영상:|논문:|HN 토론:|Lobste\.rs 토론:|GN 토론:|"
+    r"Show GN:|Show HN:|Ask GN:|Ask HN:|---|>|!\[|\s|([-*+]|\d+\.)\s)"
+)
+SENT_END = re.compile(r"[.?!:][”’)\]]*(?:\[\^[^\]]+\])*$")
+
+
+LIST_ITEM = re.compile(r"^\s*([-*+]|\d+\.)\s+\S")
+
+
+def check_list_width(lines, in_fence, issues):
+    """List items and their continuation lines also stay within 80 columns."""
+    for i, line in enumerate(lines):
+        if in_fence[i] or not line.strip():
+            continue
+        if LIST_ITEM.match(line) or (line.startswith("  ") and not line.startswith("    ")):
+            if re.search(r"\]\(#", line):
+                continue
+            w = width(line)
+            if w > 80:
+                issues.append(f"{i + 1}: 목록 줄이 80컬럼 초과 ({w}컬럼, 한글 2컬럼)")
+
+
+def check_layout(lines, in_fence, issues):
+    """Body text: at most 80 columns (Hangul = 2), one sentence per line,
+    no orphan fragment lines. Columns, never bytes."""
+    for i, line in enumerate(lines):
+        if in_fence[i] or not line.strip() or LAYOUT_EXEMPT.match(line):
+            continue
+        w = width(line)
+        if w > 80:
+            issues.append(f"{i + 1}: 본문 줄이 80컬럼 초과 ({w}컬럼, 한글 2컬럼)")
+        plain = re.sub(r"`[^`]*`|\[\^[^\]]*\]", "", line)
+        if re.search(r"[다요까][.?!]\s+\S", plain) and not re.search(r"\d\.\s\d", plain):
+            issues.append(f"{i + 1}: 한 줄에 문장이 둘 이상 — 문장마다 줄을 나눔")
+        nxt = lines[i + 1] if i + 1 < len(lines) else ""
+        if (
+            nxt.strip()
+            and not LAYOUT_EXEMPT.match(nxt)
+            and not SENT_END.search(line.rstrip())
+            and w + 1 + width(nxt) <= 80
+        ):
+            issues.append(f"{i + 1}: 한 줄로 합칠 수 있는 짧은 두 줄 — 80컬럼을 채워 다시 끊음")
+        if (
+            w < 20
+            and not SENT_END.search(line.rstrip())
+            and nxt.strip()
+            and not LAYOUT_EXEMPT.match(nxt)
+            and not nxt.startswith("[")  # an unbreakable link starts the next line
+        ):
+            issues.append(f"{i + 1}: 문장 중간의 짧은 조각 줄 — 절 경계에서 균형 있게 다시 끊음")
+
+
 def check_vocab_and_quotes(lines, in_fence, issues):
     for i, line in enumerate(lines):
         if in_fence[i]:
@@ -337,6 +398,12 @@ def check_vocab_and_quotes(lines, in_fence, issues):
         no_urls = re.sub(r"\]\([^)]*\)|<https?://[^>]*>|https?://\S+", "", outside)
         if TWITTER_AS_X.search(no_urls):
             issues.append(f"{i + 1}: Twitter 를 X 로 부름 — 산문에서는 항상 Twitter (X 금지)")
+        if TWITTER_GLOSS.search(no_urls) or re.search(
+            r"(?:Twitter|트위터)\s*\(\s*(?:도메인\s*)?x\.com", outside
+        ):
+            issues.append(
+                f"{i + 1}: Twitter 에 도메인·옛 이름 괄호 설명을 붙임 — Twitter 는 그냥 Twitter"
+            )
         if '"' in outside:
             issues.append(f"{i + 1}: 곧은 큰따옴표 — quotes-curly 미적용")
         inside = re.findall(r"`[^`\n]*`", line)
@@ -380,6 +447,8 @@ def check(path):
     check_tables(lines, in_fence, issues)
     check_footnotes(text, lines, in_fence, issues)
     check_prose(lines, in_fence, issues)
+    check_layout(lines, in_fence, issues)
+    check_list_width(lines, in_fence, issues)
     check_vocab_and_quotes(lines, in_fence, issues)
     check_process_disclaimers(lines, in_fence, issues)
 

@@ -25,6 +25,13 @@ though the H1 follows step 3a.
 
 ## 8b. Post-processing and the format gate — MANDATORY SEQUENCE
 
+**Layout first, always.** After the last edit of the file, and after every
+later change (a term replacement, a reaction woven in, a correction), run
+`rewrap_prose.py` and then `audit_layout.py` from the same scripts directory.
+Columns are display columns (Hangul = 2), never bytes. Do not hand-patch a
+single word and leave the lines as they are: rejoin the sentence and break it
+again at clause boundaries.
+
 **Run these four commands, in this order, every time, on every file this
 skill writes or enhances. The document is not written until they pass.**
 

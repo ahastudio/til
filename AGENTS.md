@@ -69,6 +69,13 @@ root cause; read it before acting in that area.
   comment exists. → `_agent/rules/no-process-reports.md`
 - The H1 of a document is a name (noun phrase), never a sentence or a claim.
   → `_agent/rules/document-titles.md`
+- The service is Twitter, never X, and never glossed: no `Twitter(도메인 x.com)`,
+  no `Twitter(현 X)`, no domain or former name beside the name.
+  → `_agent/guides/writing/twitter-and-argument.md`
+- Body text is at most 80 display columns (Hangul = 2, never bytes), one
+  sentence per line, broken at clause boundaries and never with an orphan
+  fragment line. Re-check the layout after every edit, including a term
+  replacement. → `_agent/guides/writing/markdown-format.md`
 - Look every term up in `_agent/rules/glossary.md` before writing; any doubt
   becomes a row in the same task. → `_agent/rules/glossary-policy.md`
 
