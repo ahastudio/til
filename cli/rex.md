@@ -2,11 +2,11 @@
 
 <https://www.superlogical.com/rex>
 
-HN 토론: <https://news.ycombinator.com/item?id=50749139> (791점, 269개 댓글)
+HN 토론: <https://news.ycombinator.com/item?id=50749139> (1103점, 373개 댓글)
 
-HN 토론: <https://news.ycombinator.com/item?id=50749455> (66점, 5개 댓글)
+HN 토론: <https://news.ycombinator.com/item?id=50749455> (73점, 5개 댓글)
 
-Lobste.rs 토론: <https://lobste.rs/s/hfgpx2/rex_is_now_available_everyone> (53점, 35개 댓글)
+Lobste.rs 토론: <https://lobste.rs/s/hfgpx2/rex_is_now_available_everyone> (94점, 114개 댓글)
 
 GN 토론: <https://news.hada.io/topic?id=38324>
 
@@ -98,7 +98,7 @@ REPL, 에이전트가 이전 자리에서 다시 시작된다.
 | 플랫폼       | 상태                                   |
 | ------------ | -------------------------------------- |
 | macOS        | 정식 공개, macOS 15 이상               |
-| iPhone, iPad | 정식 공개, iOS 18 이상                 |
+| iPhone, iPad | 정식 공개, iOS 26 이상                 |
 | Windows      | 클라이언트는 알파, 2027년 초 공개 예정 |
 | Linux        | 서버만 공개, 클라이언트는 개발 중      |
 | FreeBSD      | 서버만 공개                            |
@@ -106,6 +106,10 @@ REPL, 에이전트가 이전 자리에서 다시 시작된다.
 
 Rex Server는 Linux, FreeBSD,
 Windows용이 따로 내려받을 수 있게 올라와 있다.[^download]
+iPhone, iPhone Duo, iPad 앱은 장시간 작업을 확인하거나
+대기 중인 에이전트에 답하는 용도로 소개된다.
+macOS 앱에는 명령 팔레트, 사용자 지정 키 바인딩,
+내장 테마 41개가 있다.[^updates]
 공개 테스트는 10월 5일에 시작했고,
 그동안 14만 명에 가까운 사람에게 초대를 보냈다고 한다.
 그전에는 약 50명이 몇 달 동안 매일 비공개로 썼다고 한다.[^updates]

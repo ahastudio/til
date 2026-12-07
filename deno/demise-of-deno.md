@@ -2,9 +2,9 @@
 
 원문: [The Demise of Deno](https://kitsonkelly.com/posts/demise-of-deno)
 
-HN 토론: <https://news.ycombinator.com/item?id=50748207> (72점, 59개 댓글)
+HN 토론: <https://news.ycombinator.com/item?id=50748207> (73점, 63개 댓글)
 
-Lobste.rs 토론: <https://lobste.rs/s/ikt7eo/demise_deno> (33점, 13개 댓글)
+Lobste.rs 토론: <https://lobste.rs/s/ikt7eo/demise_deno> (34점, 14개 댓글)
 
 GN 토론: <https://news.hada.io/topic?id=38418>
 
@@ -26,14 +26,23 @@ TypeScript를 일급으로 다루는 런타임에 끌렸다.
 2018년 8월 아들이 태어난 육아 휴직 중에도 기여를 이어 갔다.
 Deno 전용 미들웨어 서버 프레임워크 oak를 만들었고,
 TypeScript 통합과 파이프라인에 많이 기여했다.
+Deno에 상위 프레임워크 생태계가 필요하다고 보고 oak를 만들었다는 설명이다.
+2019년 2월에는 Ryan을 설득해 시애틀 TSConf에서
+함께 발표했고 그때 처음 직접 만났다.
+Ryan과 Bert는 투자를 구하는 동안 Bartek과 Luca에게 사비로 급여를 주었다고 한다.
+당시 비전은 웹 표준에 집중한 배터리 포함 개발 플랫폼이었고, Ryan이 이를
+에지 컴퓨트로 넓혀 같은 코드를 클라우드에서도 돌리는 Deno Deploy가 나왔다.
 시드 투자가 들어온 뒤 Ryan의 권유로 직원 3번으로
 합류해 VSCode 확장과 런타임에 통합된 언어 서버를 맡았다.
+팀은 린터, 포매터, 문서 도구도 런타임에 넣어 코드에서 문서를 로컬에서 만들 수도,
+코드를 공개할 때 만들 수도 있는 생태계를 목표로 했다.
 
 그가 떠난 이유는 시간대다.
 호주에 있던 저자는 방향을 정하는 자리에 참여하려면 새벽 1시에 깨어 있어야 했고,
 크로아티아의 첫 전체 모임에서 같은 방에 모인 에너지를
 겪은 뒤 오히려 돌아가서 겪을 소외가 분명해졌다고 한다.
-미국이나 영국으로 옮기는 것은 가족에게 맞지 않았고 Ryan도 결국 이해했다.
+미국이나 영국으로 옮기는 것은 가족에게 맞지 않았다.
+Ryan은 두어 번 만류했지만 결국 이해했다고 한다.
 
 ### 종료로 가는 신호들
 
@@ -45,7 +54,10 @@ Node 호환성의 중력에 빨려 들어갔다고 말했다.
 
 3월 18일 저자의 소셜 피드에 퇴사 소식이 쏟아지면서
 상황이 심각하다는 것을 알았다고 한다.
+저자는 이 대규모 이탈을 3월의 대혼란(March-ageddon)이라 부르며
+세부는 모르지만 투자 문제처럼 보였다고 적는다.
 그 뒤 Fresh 2 개발이 멈추어 저자는 반려 프로젝트 프레임워크로 Astro를 택했다.
+Astro는 Deno에서 잘 돌고 Deno가 `.astro` 파일 포매팅도 해 준다고 한다.
 저자는 Bun이 Anthropic에 인수된 일도 큰 신호로 꼽는다.
 JavaScript와 TypeScript 런타임의 가치가 Node.js의 대안이 되는
 데 있지 않다는 뜻이며, Node.js는 Deno와 Bun에 자극받아 깨어났고
@@ -62,6 +74,9 @@ Deno는 더 나은 Node.js였으며 Deno Deploy, JSR, celld도 같은 계열이�
 Cloudflare는 어려운 문제를 풀면서 장기 부담을 질 수 있는
 조직이라 Ryan과 팀에게 가장 좋은 곳이라고 말한다.
 저자는 반려 프로젝트 대부분을 다시 다듬어진 Node.js 생태계로 옮겼다.
+완벽하지는 않아도 아는 사람이 쓰면 거의
+십 년 전 Deno로 떠날 때보다 훨씬 낫다고 한다.
+그래도 하나로 이루어진 잘 짜인 런타임이 그립다고 덧붙인다.
 
 글의 마지막 문단은 에이전트 시대의 교훈이다.
 DX에 집중하는 것은 agentic coding 시대에 이기는 방법이 아니고,
@@ -112,6 +127,12 @@ Johz는 호환성이 원인이 아니라 증상이고, 근본 문제는
 Deno가 Node보다 크게 낫지 않았다는 점이라고 썼다.[^Johz]
 .ts 실행은 tsx로, 권한 체계는 컨테이너로, 포매팅은 Prettier로 대체할 수 있어서
 Deno는 기능을 더 잘 포장한 것에 가깝다는 설명이다.
+pluie는 Deno가 릴리스마다 Node 호환성만 늘리다 npm을 다시 만들고
+`node_modules`와 `package.json`까지 되돌렸다며 아쉬워했고,
+Deno KV는 영문을 알 수 없는 사업 결정이었다고 썼다.[^pluie]
+같은 댓글은 한 번도 회복 불가능한 위기가 아니었는데
+스스로 무너졌다는 점이 답답하다고 한다.
+dz4k는 정적 사이트 생성기 Lume이 이미 Node로 옮겨 갔다고 알렸다.[^dz4k]
 
 ### 에이전트가 런타임의 가치 기준을 바꾼다
 
@@ -124,6 +145,8 @@ Deno는 기능을 더 잘 포장한 것에 가깝다는 설명이다.
 HN에서 simonw는 이 문장을 인용하며,
 개발자의 코드량과 인지 부담을 조금 줄이는 도구는 1년 전만큼 중요하지 않고
 그 결과를 아직 정리하지 못했다고 적었다.[^simonw]
+chaosprint는 LLM이 나오면 Deno의 문서화가 더 좋은 점이 힘이 되리라 기대했지만,
+그 역할을 LLM이 대신하게 되면서 오히려 전환점이 되었다고 썼다.[^chaosprint]
 perrygeo는 모범 사례가 개발자 경험에 과하게 맞춰 최적화되었으며,
 에이전트에게는 인체공학보다 견고한 의미 체계가 중요하다고 덧붙였다.[^perrygeo]
 반대로 kohukohunui는 사람에게 잘 맞는 것이 LLM에도 효율적이고,
@@ -171,6 +194,13 @@ kev009는 클라우드 사업이 개발 도구로 돈을
 개발 도구는 대개 기성 기업이나 컨소시엄에서 나오기 때문이다.
 저자도 Cloudflare가 장기 부담을 질 수 있는 조직이라고
 평가하는데, 두 의견은 도구 자체로 수익을 내는 길이 좁다는 점에서 만난다.
+WorldMaker는 Deno Deploy가 사이드 프로젝트 이상으로는
+잘 돌지 않았다는 말에 동의하면서도 그 용도에서는
+DX와 진짜 scale to zero가 뛰어났다고 했다.[^WorldMaker]
+취미 프로젝트 몇 개를 옮겨야 하는데
+같은 비용에 그만큼 쉬운 대안이 없다는 것이다.
+이 규모의 사용자는 무료로 쓰기 때문에 더 큰 고객이 필요했고,
+Cloudflare 인수는 그 관점에서 필연적이었을 수 있다고도 썼다.
 
 ## 인사이트
 
@@ -190,6 +220,8 @@ kev009는 클라우드 사업이 개발 도구로 돈을
 이 논리는 도전자의 가치가 사라진 것이
 아니라 생태계 전체로 옮겨 갔다는 해석도 가능하게 한다.
 이 해석은 [Thank you, Deno 정리](thank-you-deno.md)에서 볼 수 있다.
+Lobste.rs의 kj는 Deno가 느슨하게 io.js의
+두 번째 판이었는지도 모른다고 적었다.[^kj]
 
 ### 에이전트용 도구는 사람용 도구와 선택 기준이 다르다
 
@@ -224,3 +256,13 @@ kev009는 클라우드 사업이 개발 도구로 돈을
 [^kitsonk]: <https://news.ycombinator.com/item?id=50772174>
 
 [^kev009]: <https://lobste.rs/s/ikt7eo/demise_deno#c_nmxjbs>
+
+[^pluie]: <https://lobste.rs/s/ikt7eo/demise_deno#c_th9jpt>
+
+[^dz4k]: <https://lobste.rs/s/ikt7eo/demise_deno#c_ssqg4g>
+
+[^chaosprint]: <https://lobste.rs/s/ikt7eo/demise_deno#c_gigq9l>
+
+[^kj]: <https://lobste.rs/s/ikt7eo/demise_deno#c_banepx>
+
+[^WorldMaker]: <https://news.ycombinator.com/item?id=50778083>

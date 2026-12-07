@@ -2,7 +2,7 @@
 
 <https://github.com/datadog-labs/ephyra>
 
-Show HN: [Ephyra, a New Library for Agentic Property-Based Testing](https://news.ycombinator.com/item?id=50643333)
+Show HN: [Ephyra, a New Library for Agentic Property-Based Testing](https://news.ycombinator.com/item?id=50643333) (1점, 0개 댓글)
 
 GN 토론: <https://news.hada.io/topic?id=38271>
 
@@ -15,8 +15,8 @@ Rust용 property-based testing 라이브러리다.
 검증하는 일을 전제로 처음부터 설계했다고 README는 밝힌다.
 라이선스는 MIT이고 구현 언어는 Rust다.
 
-2026년 12월 4일 기준으로 저장소는 2026년 10월 16일에 만들어졌고
-별 650개, 포크 23개, 열린 이슈 63개를 가졌다.
+2026년 12월 7일 기준으로 저장소는 2026년 10월 16일에 만들어졌고
+별 747개, 포크 24개, 열린 이슈 63개를 가졌다.
 crates.io의 의존성 예시는 `ephyra = "0.0.1"`이고
 README는 저장소의 코드 대부분이 실험적이며 바뀔 수 있다고 적는다.
 저장소에는 홈페이지 주소가 지정돼 있지 않고

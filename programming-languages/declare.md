@@ -22,7 +22,8 @@ homepage로 등록되어 있고, 사이트 자체가 Declare로 쓰인 앱이다
 사이트는 Declare를 “you and your AI”를 위한 UI 언어라고 부르고,
 캘린더, 데스크톱, 트래커 같은 완결된 앱을 예시로 보여 준다.
 저장소는 MIT 라이선스이고 언어는 JavaScript로 분류되며, 2026-07-08에 만들어졌다.
-2026-12-04 기준 별 155개, 포크 11개, 열린 이슈 21개다.
+2026-12-07 기준 별 166개, 포크 14개, 열린 이슈 21개다.
+최신 릴리스는 같은 날 나온 v0.7.2이고 바로 앞은 11월 19일의 v0.7.1이다.
 
 전체 모델은 프로그램 하나로 보인다.
 
@@ -177,6 +178,9 @@ v, and three things that follow it” 같은 문장이 LLM 문체라서
 거슬린다고 적었다.[^abrookewood]
 그 아래 댓글들은 문단마다 극적인 한 줄로
 끝나는 이 구성을 두고 말을 보탰다.[^bensyverson]
+mtford는 첫인상을 주는 마케팅 페이지와 핵심 문서는 사람이 써야 한다며
+AI 냄새를 감지하자마자 눈이 흐려졌다고 썼고,[^mtford]
+skybrian도 사이트에 마케팅식 글이 많아 더 읽고 싶지 않다고 했다.[^skybrian]
 저자 davidtemkin은 같은 스레드에서 홍보성 문장과 일부 AI 문체가 있다는 지적을
 받아들이면서, 얇은 React 래퍼가 아니라 디자인 표현력과 자체 호스팅 컴포넌트
 라이브러리, 접근성, DOM 없이 실행되는 경로가 있다고 답했다.[^davidtemkin]
@@ -195,6 +199,12 @@ mapcars는 새 문법에 LLM 학습 데이터가 없고,
 saidinesh5는 예제를 Qt/QML로 쓴 것과 나란히 놓고,
 QML이 UI 기술에서 가장 마음에 든 지점이었다고 적었다.[^saidinesh5]
 mllev15는 이것을 REBOL의 웹 버전이라고 불렀다.[^mllev15]
+DeathArrow는 HTML이 이미 UI를 위한 DSL이 아니냐고 물었다.[^DeathArrow]
+cryptos는 아이디어는 마음에 들지만
+Vue.js나 Compose 같은 실제 UI 프레임워크보다 단순해 보이지 않으며,
+실제 프레임워크가 AI에게도 더 낫다고 짐작한다고 썼다.[^cryptos]
+silok은 Google의 A2UI Express와
+OpenUI의 언어 규격과 매우 닮았다고 짚었다.[^silok]
 
 ## 인사이트
 
@@ -240,3 +250,13 @@ LLM이 옛 컴파일러를 몇 주 만에 옮기고 언어 설계의 평가자�
 [^saidinesh5]: <https://news.ycombinator.com/item?id=50624498>
 
 [^mllev15]: <https://news.ycombinator.com/item?id=50624573>
+
+[^mtford]: <https://news.ycombinator.com/item?id=50624171>
+
+[^skybrian]: <https://news.ycombinator.com/item?id=50623917>
+
+[^DeathArrow]: <https://news.ycombinator.com/item?id=50624425>
+
+[^cryptos]: <https://news.ycombinator.com/item?id=50625166>
+
+[^silok]: <https://news.ycombinator.com/item?id=50625568>

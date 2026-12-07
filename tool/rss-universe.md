@@ -2,7 +2,7 @@
 
 <https://toolbox.rss.here.now/>
 
-HN 토론: <https://news.ycombinator.com/item?id=50778105> (294점, 100개 댓글)
+HN 토론: <https://news.ycombinator.com/item?id=50778105> (348점, 124개 댓글)
 
 GN 토론: <https://news.hada.io/topic?id=38438>
 
@@ -70,6 +70,17 @@ RSS와 Mastodon과 Bluesky 같은 여러 출처를 한 타임라인으로 묶는
 걸러 내고, 다른 곳으로 보내고, 다시 읽는 전체 흐름을 포괄한다.
 RSS가 서비스가 아니라 표준 위에 쌓인 생태계라는 사실이 분류 구조에서 드러난다.
 같은 표준 위에서 상용 SaaS와 한 파일짜리 PHP 도구가 나란히 있을 수 있는 이유다.
+HN의 rvz는 Reddit이 RSS를 없앴다고 짚었다.[^rvz]
+이 목록이 다루는 것은 피드를 내보내는 사이트가 있을 때의 도구이고,
+사이트가 피드를 닫으면 어떤 리더도 그 출처를 읽을 수 없다.
+GN의 codject도 광고 노출과 플랫폼 종속 때문인지 RSS를
+지원하지 않는 웹이 늘어 안타깝다고 썼다.[^codject]
+반대편의 사정은 GeekNews 운영자 xguru가 적었다.
+사용자로서는 RSS를 좋아하지만 서버 관리자로서는 그렇지 않다는 것이다.
+많은 리더가 서버 부하를 고려하지 않고 1분 단위로 크롤링하고,
+피드에 든 모든 링크를 거의 동시에 불러 초당 수십 회의 호출이 쏟아진다고 한다.
+GeekNews는 직접 호스팅을 포기하고 Google 피드버너로 우회하는데, 본문이 아닌
+일부만 주는데도 CDN 전송량에서 RSS 트래픽이 큰 비중을 차지한다고 했다.[^xguru]
 
 ### 최근 항목은 AI와 시간순 사이에서 갈린다
 
@@ -202,3 +213,9 @@ tjansen은 개인이 오래 쓰는 블로그가 많지 않아서라고 답했다
 [^tjansen]: <https://news.ycombinator.com/item?id=50779432>
 
 [^dieafterwork]: <https://news.hada.io/topic?id=38438#cid71188>
+
+[^rvz]: <https://news.ycombinator.com/item?id=50778281>
+
+[^codject]: <https://news.hada.io/topic?id=38438#cid71192>
+
+[^xguru]: <https://news.hada.io/topic?id=38438#cid71195>

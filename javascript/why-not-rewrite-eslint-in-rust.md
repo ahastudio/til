@@ -2,7 +2,7 @@
 
 원문: [Why not rewrite ESLint in Rust?](https://github.com/eslint/eslint/discussions/21626)
 
-HN 토론: <https://news.ycombinator.com/item?id=50773224> (251점, 224개 댓글)
+HN 토론: <https://news.ycombinator.com/item?id=50773224> (267점, 261개 댓글)
 
 GN 토론: <https://news.hada.io/topic?id=38435>
 
@@ -67,6 +67,8 @@ Node.js에서는 V8 컴파일 캐시도 켤 수 있다고 말한다.
 저자는 이를 해결하면 ESLint 성능이 크게 좋아진다고
 보고, 새 AST 순회 방식이 큰 코드베이스에서 실행 시간을 9~10% 줄였다고 밝힌다.
 앞으로 몇 달 안에 일련의 변경을 내놓겠다고 한다.
+AI 도구 덕에 병목을 찾고 여러 해법을 시제품으로
+만들어 최선의 길을 고르는 일이 어느 때보다 쉬워졌다고도 말한다.
 
 ### 그래도 ESLint인가
 
@@ -112,6 +114,14 @@ HN에서 JoshTriplett은 Rust 프로젝트 구성원으로서, 쓰는 프로젝�
 이 순서는 오픈소스 프로젝트의 언어 선택이 기술 판단이기 전에
 기여자 공동체의 판단이라는 점을 말해 준다.
 
+토론의 반응은 대부분 13년의 유지에 대한 감사와 건강을 비는 말이었다.
+SwordX-Khalid는 유행하는 Rust로 옮기지 않아 고맙다며
+JavaScript 린트를 다른 언어로 쓰는 자신을 상상할 수 없다고 썼다.[^SwordX-Khalid]
+schnoberts1은 왜 어떤 언어의 열성 지지자가 되느냐며
+언어는 문제와 맥락에 맞춘 공학적 선택일 뿐이라고 답했다.[^schnoberts1]
+팀의 즐거움과 정체성이 언어에 묶여 있다는 글의 논거와,
+언어는 도구일 뿐이라는 시각이 같은 자리에서 부딪힌다.
+
 ### 문을 닫지 않는 경계
 
 napi-rs로 파서에만 Rust를 쓰는 길은 재작성을
@@ -120,6 +130,15 @@ napi-rs로 파서에만 Rust를 쓰는 길은 재작성을
 Rust 이동을 전부 아니면 전무로 보는 논의에서 중간 지점을 제시한 것이다.
 관련 논의는
 [웹 개발 도구의 Rust 이동](../rust/everything-moving-to-rust.md)에도 있다.
+
+토론에서 conartist6는 과거의 의견 차이가 주로 생태계를 흔들 작업을
+시도할지에 관한 것이었다고 말하며 다른 길을 제안했다.
+4년 동안 무급으로 풀타임 작업을 해 온 결과, ESTree를 대체하고 ESLint와 Babel과
+Prettier의 코어 구조를 통합할 수 있는 성숙한 자료 표현이 있다는 것이다.
+JavaScript 안에서 통일된 자료 표현을 갖는 것이 Biome처럼 균일한 표현 위에
+도구 모음을 짓는 Rust 생태계 프로젝트와 겨루는 첫걸음이라며
+운영위원회에서 발표할 기회를 청했다.[^conartist6]
+Rust로 옮기지 않고 구조를 바꾸는 또 하나의 경계 사례다.
 
 ## 비평
 
@@ -135,6 +154,15 @@ HN의 manlymuppet은 빠르면 충분하다는 논리를 싫어한다며
 빠르게 하지 않는 것은 더 나쁜 상태를 선택하는 것이라고 썼다.[^manlymuppet]
 diegof79는 린터가 편집기, 에이전트 작업, CI에서 항상 도는 도구여서
 작은 속도 이득도 크게 작용한다고 적었다.[^diegof79]
+
+### 컴파일 캐시에 대한 설명이 정확하지 않다는 지적
+
+토론의 quininer는 Node.js에서 V8 컴파일 캐시를 켜면 다시
+컴파일하지 않아도 된다는 글의 문장이 맞지 않다고 짚었다.
+V8의 JavaScript에는 바이트코드 캐시만 있고
+JIT 캐시는 없으며, wasm에는 있다는 것이다.[^quininer]
+글이 JavaScript는 느리지 않다는 논거로 든 설명의 일부이므로,
+성능의 한계가 어디까지 구현의 문제인지에 대한 판단에 영향을 준다.
 
 ### 성능을 낮은 우선순위로 말한다
 
@@ -187,6 +215,10 @@ ESLint가 무엇을 지키려는지는 분명하지만
 
 토론 댓글에서 ChrisWiles는 2027년에 AI 모델이 1,000달러 미만으로 Rust 이전을
 한 번에 해낼 것이니 1년 기다려 에이전트가 맡게 하자고 적었다.[^ChrisWiles]
+hthmkhlf는 재작성이 끝나면 직접 유지할 생각이라면 포크해서
+해 보라고 답했다.[^hthmkhlf]
+글이 말한 기능과 플러그인과 수년의 시험, 유지자들이 가진 TypeScript와
+JavaScript의 깊은 지식이 사라진다는 점을 읽었느냐는 것이다.
 HN의 larodi도 사람 속도의 개발자는 표현력이 큰 언어로 쓰고
 때때로 Rust로 옮기는 분업을 말한다.[^larodi]
 두 의견은 재작성 비용이 낮아진다는 전제에 서 있고,
@@ -209,3 +241,13 @@ HN의 larodi도 사람 속도의 개발자는 표현력이 큰 언어로 쓰고
 [^ChrisWiles]: <https://github.com/eslint/eslint/discussions/21626#discussioncomment-20166385>
 
 [^larodi]: <https://news.ycombinator.com/item?id=50776145>
+
+[^quininer]: <https://github.com/eslint/eslint/discussions/21626#discussioncomment-20176906>
+
+[^conartist6]: <https://github.com/eslint/eslint/discussions/21626#discussioncomment-20165581>
+
+[^SwordX-Khalid]: <https://github.com/eslint/eslint/discussions/21626#discussioncomment-20168416>
+
+[^schnoberts1]: <https://github.com/eslint/eslint/discussions/21626#discussioncomment-20170084>
+
+[^hthmkhlf]: <https://github.com/eslint/eslint/discussions/21626#discussioncomment-20168495>
