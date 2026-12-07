@@ -2,7 +2,7 @@
 
 원문: [The Bitter Lesson Ate Your AI Factory - Stanislav Zmiev’s blog](https://zmievsa.org/posts/the-bitter-lesson-ate-your-ai-factory/)
 
-HN 토론: <https://news.ycombinator.com/item?id=50727922> (386점, 286개 댓글)
+HN 토론: <https://news.ycombinator.com/item?id=50727922> (450점, 306개 댓글)
 
 GN 토론: <https://news.hada.io/topic?id=38258>
 
@@ -127,6 +127,36 @@ user43928은 같은 모델이 아니라 다른 계열의 모델로 검토하는 
 try-working은 작업자와 검토자의 쌍이 재귀적 패턴이며,
 손실이 있고 비결정적인 과정에 유용하다고 설명했다.[^try-working]
 이 보고들이 맞다면 저자가 불필요해졌다고 한 항목 일부는 아직 이득이 있다.
+GN의 wingnut0310은 복잡한 규칙을 덕지덕지 붙이는 것은
+줄여도 안전 경계나 검증 스크립트처럼 기계적으로 막는 최소 가드레일은
+모델이 좋아져도 계속 필요하다고 했다.[^wingnut0310]
+반대쪽 경험으로 hmmhmmhm은 Claude 개발자의 말대로 `CLAUDE.md`를 지우고
+다시 썼더니 6개월 전 내용을 약 90% 줄이고 나눠도 잘 동작했다고 했다.[^hmmhmmhm]
+
+### 명세 주도 개발을 너무 좁게 본다는 반론
+
+글은 GPT-5.4 이후 명세 주도 개발이 쓸모없어졌고
+요구사항을 사용자에게서 받는 일만 남았다고 쓴다.
+HN의 lapestenoire는 이를 터무니없는 주장이라고 했다.
+CRUD 앱이나 게임을 바이브 코딩한다면 몰라도,
+복잡한 도메인 특화 문제는 모델이 필요를 짐작하는 것만으로 풀 수 없고
+사람이 맥락을 주고 해법에 합의해야 한다는 것이다.[^lapestenoire]
+Ciantic은 명세 주도 개발이 `docs/`에 문서를 쓰면 AI가
+구현한다는 특정 절차가 아니라, 애플리케이션을 사람이
+이해할 수 있는 명세로 보여 주는 일이라고 보았다.[^Ciantic]
+명세를 읽지 않고 AI에게 맡기는 것은 코딩의
+폭포수 모델이라는 shiandow의 지적도 있다.[^shiandow]
+이 논의에서 쓰인 명세라는 말이 각자 다른 것을 가리키므로,
+글의 사망 선고가 어느 쪽 명세에 해당하는지는 글에서 분명하지 않다.
+
+### 비유로 든 체스 사례가 장기적으로는 반대일 수 있다
+
+Garlef는 현재의 체스 엔진이 일부 수정만 하면 1997년의 소비자 하드웨어에서도
+돌아가 카스파로프뿐 아니라 Deep Blue도 이겼으리라는 연구를 들었다.
+이유는 체스 엔진의 논리 자체가 개선되었다는 것이고,
+그렇다면 bitter lesson은 중기에만 맞고
+장기적으로는 컨텍스트 안의 실제 노력이 이길 수 있다고 했다.[^Garlef]
+글이 든 사례가 정반대 방향으로 읽힐 수 있다는 지적이다.
 
 ## 인사이트
 
@@ -191,3 +221,15 @@ barrenko는 모델이 하네스를 계속 흡수하는 이유가 우리가 쓰�
 [^barrenko]: <https://news.ycombinator.com/item?id=50728475>
 
 [^5mv2]: <https://news.ycombinator.com/item?id=50728771>
+
+[^lapestenoire]: <https://news.ycombinator.com/item?id=50729048>
+
+[^Ciantic]: <https://news.ycombinator.com/item?id=50729246>
+
+[^shiandow]: <https://news.ycombinator.com/item?id=50729243>
+
+[^Garlef]: <https://news.ycombinator.com/item?id=50729010>
+
+[^wingnut0310]: <https://news.hada.io/topic?id=38258#cid71104>
+
+[^hmmhmmhm]: <https://news.hada.io/topic?id=38258#cid71105>

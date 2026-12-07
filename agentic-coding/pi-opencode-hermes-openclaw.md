@@ -2,9 +2,9 @@
 
 원문: [A Visual Guide to Agent Harnesses - by Maarten Grootendorst](https://newsletter.maartengrootendorst.com/p/a-visual-guide-to-agent-harnesses)
 
-HN 토론: <https://news.ycombinator.com/item?id=50702171> (181점, 25개 댓글)
+HN 토론: <https://news.ycombinator.com/item?id=50702171> (459점, 81개 댓글)
 
-Lobste.rs 토론: <https://lobste.rs/s/3pbdks/visual_guide_agent_harnesses> (1점, 0개 댓글)
+Lobste.rs 토론: <https://lobste.rs/s/3pbdks/visual_guide_agent_harnesses> (-1점, 0개 댓글)
 
 GN 토론: <https://news.hada.io/topic?id=38162>
 
@@ -51,8 +51,9 @@ bash 네 개다.
 터미널을 닫아도 세션이 남고 git처럼 가지를 칠 수 있다.
 edit 도구는 파일 전체가 아니라 한 줄만 고치고, pytest 로그처럼 큰 출력은
 디스크에 저장한 뒤 마지막 2,000줄과 파일 경로만 모델에 돌려준다.
-실행 중 사용자가 끼어드는 조종(steering)에서는 조종(steer) 메시지가 병렬 도구 호출 뒤 다음
-LLM 호출에 주입되고, follow-up 메시지는 모델이 끝날 때까지 기다린다.
+실행 중 사용자가 끼어드는 조종(steering)에서는
+조종(steer) 메시지가 병렬 도구 호출 뒤 다음 LLM 호출에 주입되고,
+follow-up 메시지는 모델이 끝날 때까지 기다린다.
 
 ### OpenCode
 
@@ -135,9 +136,9 @@ Pi의 터미널은 닫으면 루프가 멈추지만 OpenCode는 서버가 이력
 ### 컨텍스트 창 관리가 공통 과제다
 
 글에서 가장 자주 나오는 문제는 컨텍스트 창을 어떻게 비우느냐다.
-Pi는 184k 토큰에서 요약하는 compaction과 큰 출력의 잘라내기를, OpenCode는 읽기
-작업을 서브에이전트에게 넘겨 요약만 받는 방식을, OpenClaw는 compaction 직전의 memory
-flush와 밤의 정리를 쓴다.
+Pi는 184k 토큰에서 요약하는 compaction과 큰 출력의 잘라내기를,
+OpenCode는 읽기 작업을 서브에이전트에게 넘겨 요약만 받는 방식을,
+OpenClaw는 compaction 직전의 memory flush와 밤의 정리를 쓴다.
 각 방식이 개입하는 시점이 다르다.
 Pi의 잘라내기는 도구 출력이 만들어지는 순간, compaction은 창이 찬 순간,
 OpenCode의 서브에이전트는 작업을 맡기는 순간, dreaming은 사용자가 자는 시간이다.
@@ -182,8 +183,9 @@ HN의 PaulKeeble은 하네스 선택이 시스템 프롬프트에 드는 컨텍�
 ### Pi를 최소라고 부르는 설명과 코드 규모가 어긋난다
 
 글은 Pi를 최소 하네스로 소개하면서 코드가 10만 줄을 넘는다고 쓴다.
-HN의 slopinthebag은 이 둘이 맞지 않는다고 물었고, Pi에 서브에이전트 같은 기본 기능이
-없는데 그보다 열 배 작은 하네스도 그것을 갖췄다고 지적했다.[^slopinthebag]
+HN의 slopinthebag은 이 둘이 맞지 않는다고 물었고,
+Pi에 서브에이전트 같은 기본 기능이 없는데
+그보다 열 배 작은 하네스도 그것을 갖췄다고 지적했다.[^slopinthebag]
 1broseidon은 Pi의 방침이 핵심 에이전트 루프는 두고 나머지는 사용자가 직접 만들게
 하는 것이어서 서브에이전트와 MCP가 늦게 들어왔고, OpenClaw는 그 작은 핵심 위에
 지어졌다고 답했다.[^1broseidon]
@@ -226,9 +228,9 @@ Hermes의 review agent는 세션 끝에서 스스로 skill을 만들거나 고�
 heartbeat는 30분마다 사용자 없이 에이전트를 깨우며, Scheduled Dreaming은 밤에
 장기 기억을 다시 쓴다.
 세 기능은 모두 사용자가 지켜보지 않는 시간에 지속되는 상태를 바꾼다.
-글은 이들을 영리한 디자인으로 소개하는데, 잘못 만들어진 skill이나 기억이 쌓일
-때의
-비용, 개인 채팅과 그룹 채팅 경계가 뚫릴 때의 영향은 다루지 않는다.
+글은 이들을 영리한 디자인으로 소개하는데,
+잘못 만들어진 skill이나 기억이 쌓일 때의 비용,
+개인 채팅과 그룹 채팅 경계가 뚫릴 때의 영향은 다루지 않는다.
 세션을 둘로 나눈다는 설명은 경계를 만든다는 말에 그치고, 경계가 무엇으로
 강제되는지는 나오지 않는다.
 HN의 AyishikD는 모델이 쓰는 메모리가 경험을 잘못 해석할 수 있고, 자신의
@@ -283,8 +285,8 @@ dreaming은 같은 문제를 다른 시점에 푼다.
 글에서도 OpenClaw는 compaction과 memory flush와 dreaming을 모두 갖는다.
 
 선택의 기준은 무엇을 버려도 되는지가 된다.
-서브에이전트의 탐색 흔적은 통째로 버려지고, compaction은 요약으로 남기며, 잘라내기는
-앞부분을 디스크로 보내 검색 대상으로 남긴다.
+서브에이전트의 탐색 흔적은 통째로 버려지고, compaction은 요약으로 남기며,
+잘라내기는 앞부분을 디스크로 보내 검색 대상으로 남긴다.
 버린 정보를 나중에 다시 꺼낼 수 있는 경로가 있는지는 방식마다 다르고, 이 차이가
 앞서 비평에서 말한 오류 단서의 손실과 이어진다.
 

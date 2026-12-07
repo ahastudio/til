@@ -2,7 +2,7 @@
 
 원문: [Agent Harnesses Need Their eBPF](https://ut-infraai.github.io/2026/12/01/agent-harnesses-need-their-ebpf/)
 
-HN 토론: <https://news.ycombinator.com/item?id=50740535> (283점, 83개 댓글)
+HN 토론: <https://news.ycombinator.com/item?id=50740535> (299점, 98개 댓글)
 
 ## 요약
 
