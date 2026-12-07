@@ -2,7 +2,7 @@
 
 원문: [AI and me - MarcArea](https://marcarea.com/weblog/2026/11/04/ai-and-me)
 
-HN 토론: <https://news.ycombinator.com/item?id=50732864> (542점, 456개 댓글)
+HN 토론: <https://news.ycombinator.com/item?id=50732864> (629점, 526개 댓글)
 
 GN 토론: <https://news.hada.io/topic?id=38272>
 

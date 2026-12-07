@@ -2,7 +2,7 @@
 
 원문: [Introducing FLUX 3.1 Image | Black Forest Labs](https://bfl.ai/blog/flux-3-1)
 
-HN 토론: <https://news.ycombinator.com/item?id=50750293> (186점, 77개 댓글)
+HN 토론: <https://news.ycombinator.com/item?id=50750293> (188점, 77개 댓글)
 
 GN 토론: <https://news.hada.io/topic?id=38391>
 
@@ -178,6 +178,8 @@ razorbeamz는 제품 사진, 특히 음식 사진을 AI로
 만드는 것은 허위 광고라고 반대했다.[^razorbeamz]
 usaphp는 소규모 쇼핑몰을 운영하며 기존 도구가 제품 촬영 장면에서
 얼마나 형편없는지 겪었다고 답했다.[^usaphp]
+어떤 점이 나쁘냐는 물음에는 정확도가 낮고 없는 것을 계속 만들어 내며
+반복할수록 더 나빠진다고 덧붙였다.[^usaphp-accuracy]
 volkk는 맥도날드 버거 사진도 이미 많이 손질된 것이라고 반문했다.[^volkk]
 논쟁의 핵심은 생성이냐 아니냐가
 아니라 사진이 실제 상품과 얼마나 같아야 하느냐다.
@@ -209,3 +211,5 @@ volkk는 맥도날드 버거 사진도 이미 많이 손질된 것이라고 반�
 [^usaphp]: <https://news.ycombinator.com/item?id=50754961>
 
 [^volkk]: <https://news.ycombinator.com/item?id=50754877>
+
+[^usaphp-accuracy]: <https://news.ycombinator.com/item?id=50775998>

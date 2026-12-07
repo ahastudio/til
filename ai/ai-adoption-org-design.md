@@ -2,7 +2,7 @@
 
 원문: [AI Adoption is an Org Design Problem](https://cottageindustry.ai/p/ai-adoption-is-an-org-design-problem)
 
-HN 토론: <https://news.ycombinator.com/item?id=50733215> (189점, 171개 댓글)
+HN 토론: <https://news.ycombinator.com/item?id=50733215> (199점, 182개 댓글)
 
 ## 요약
 

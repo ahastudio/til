@@ -2,7 +2,7 @@
 
 원문: [How Far Behind Are Open-Weight Models? | Sebastian Raschka, PhD](https://sebastianraschka.com/blog/2026/how-far-behind-are-open-weight-models.html)
 
-HN 토론: <https://news.ycombinator.com/item?id=50748168> (665점, 527개 댓글)
+HN 토론: <https://news.ycombinator.com/item?id=50748168> (824점, 624개 댓글)
 
 GN 토론: <https://news.hada.io/topic?id=38323>
 
@@ -202,6 +202,20 @@ shermantanktop은 경주 심리가 벤치마크 점수 비교를 낳지만
 격차가 3개월인지 6개월인지보다 내 작업에 필요한 수준을 넘는
 모델이 이미 공개되어 있는지가 현실의 질문이다.
 
+### 가중치를 고정할 수 있고 거부 정책을 따르지 않는다
+
+지연일수는 성능만 비교하지만 댓글에는 성능 밖의 이유가 나온다.
+stego-tech는 이 정도 지연이면 가격 차이를 생각할 때 받아들일 만하다고 했다.
+내려받아 소유한 가중치는 상용 연구소에서 있었던 것처럼
+뒤에서 조용히 성능이 깎이는 일이 없어서, 워크플로가 Qwen 3.8:27B에서
+돌아가면 그 버전에 계속 머물러도 된다는 것이다.[^stego-tech]
+unitedfirmware는 Anthropic과 OpenAI가 계속 검열하면 성능이 낮은 오픈 모델이라도
+상용 모델이 막는 일을 하게 해 주어 앞서게 될 것이라고 보았다.[^unitedfirmware]
+erelong은 open-weight와 open source를 구분했다.
+가중치를 받아 돌리고 미세 조정할 수 있는 것이 open weight이고,
+학습 코드와 데이터까지 공개하는 것이 open source라는 지적이다.[^erelong]
+세 댓글은 모두 점수 격차가 아니라 통제권과 정책에서 선택의 이유를 찾는다.
+
 ### 같은 주의 발표들과 이어 읽기
 
 글이 쓰인 계기는 “오늘의 암호 발표”다.
@@ -248,3 +262,9 @@ quicklywilliam이 경고했듯 격차의 숫자가 곧 오픈 모델의
 [^0xbadcafebee]: <https://news.ycombinator.com/item?id=50755846>
 
 [^shermantanktop]: <https://news.ycombinator.com/item?id=50749359>
+
+[^stego-tech]: <https://news.ycombinator.com/item?id=50749515>
+
+[^unitedfirmware]: <https://news.ycombinator.com/item?id=50748964>
+
+[^erelong]: <https://news.ycombinator.com/item?id=50749581>
