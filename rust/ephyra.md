@@ -118,8 +118,8 @@ NoREC 등)과 SQLite C 소스 위의 커버리지 기반 러너가 있다.
 Turso는 SQLite와 비교하는 차분(differential)
 테스트와 문장 API를 통한 테스트를 받았다.
 PostgreSQL, Ada URL 파서, Cedar, sqlparser-rs 같은 프로젝트와,
-Ephyra의 자율 에이전트가 하네스를 직접 쓴 대상(coreutils, DuckDB,
-DataFusion, gitoxide, Binaryen, OCaml, rustc, LiteLLM)도 있다.
+Ephyra의 자율 에이전트가 하네스(harness)를 직접 쓴 대상(coreutils,
+DuckDB, DataFusion, gitoxide, Binaryen, OCaml, rustc, LiteLLM)도 있다.
 
 | 프로젝트         | 보고한 버그 | 수정 |
 | ---------------- | ----------- | ---- |
