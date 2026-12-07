@@ -2,7 +2,7 @@
 
 원문: [Does Behavior Emerge From Beyond the Physical World? | Quanta Magazine](https://www.quantamagazine.org/does-behavior-emerge-from-beyond-the-physical-world-20261130/)
 
-HN 토론: <https://news.ycombinator.com/item?id=50718594> (265점, 230개 댓글)
+HN 토론: <https://news.ycombinator.com/item?id=50718594> (272점, 236개 댓글)
 
 GN 토론: <https://news.hada.io/topic?id=38252>
 
