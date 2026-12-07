@@ -2,9 +2,9 @@
 
 원문: [NSA Advises Immediate Transition to Post-Quantum Cryptography to Protect National Security Systems](https://www.nsa.gov/Press-Room/Press-Releases-Statements/Press-Release-View/Article/4662430/nsa-advises-immediate-transition-to-post-quantum-cryptography-to-protect-nation/)
 
-HN 토론: <https://news.ycombinator.com/item?id=50730738> (2393점, 1175개 댓글)
+HN 토론: <https://news.ycombinator.com/item?id=50730738> (2777점, 1269개 댓글)
 
-Lobste.rs 토론: <https://lobste.rs/s/ysw16u/nsa_advises_immediate_transition_post> (140점, 76개 댓글)
+Lobste.rs 토론: <https://lobste.rs/s/ysw16u/nsa_advises_immediate_transition_post> (191점, 150개 댓글)
 
 GN 토론: <https://news.hada.io/topic?id=38259>
 
