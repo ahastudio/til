@@ -5,7 +5,15 @@
       "Read"
     ],
     "deny": [
-      "Read(.env)"
+      "Read(.env)",
+      "Agent",
+      "Task",
+      "Workflow",
+      "SendMessage",
+      "mcp__ccd_session__start_session",
+      "mcp__ccd_session__hand_off_to_session",
+      "mcp__ccd_session__move_to_cloud",
+      "mcp__ccd_session_mgmt__send_message"
     ]
   }
 }
