@@ -2,6 +2,8 @@
 
 원문: [\[AI 코딩\] 안티그래비티 오류 7가지, 로그인 안됨과 권한 거부 해결](https://blog.wonizz.com/2026/10/03/antigravity-cli-errors/)
 
+GN 토론: <https://news.hada.io/topic?id=38498>
+
 ## 요약
 
 인프라와 DevOps를 다루는 개발자 워니즈가
@@ -83,6 +85,8 @@ zsh를 쓰는 macOS에서는 `export PATH="$HOME/.local/bin:$PATH"`를
 
 503은 모델에 요청이 간 실행 12번 중 2번이 `UNAVAILABLE (code 503)`으로 끝났고
 20~30초 뒤 같은 명령을 다시 돌리자 지나갔다.
+두 번은 17시 38분경과 40분경에 한 번씩 나왔고, 문구는 둘 다
+`Eligibility check failed`로 시작해 `UNAVAILABLE (code 503)`을 담고 있었다.
 서비스 쪽 일시 응답 중단이어서 사용자가 고칠 설정이 없고
 기다렸다 다시 돌리는 것이 전부다.
 스크립트는 출력에 `code 503`이 있을 때만 짧게 몇 번 다시 시도하고

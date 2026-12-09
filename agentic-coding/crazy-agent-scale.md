@@ -2,6 +2,8 @@
 
 원문: [LukeW | Crazy Agent Scale: Companies All-in on AI](https://www.lukew.com/ff/2173/crazy-agent-scale-companies-all-in-on-ai)
 
+GN 토론: <https://news.hada.io/topic?id=38506>
+
 ## 요약
 
 Luke Wroblewski가 2026년 11월 20일 자기 사이트에 올린 행사 노트다.

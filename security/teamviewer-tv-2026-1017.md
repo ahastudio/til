@@ -2,7 +2,7 @@
 
 원문: [Critical Vulnerability Chain in TeamViewer Clients](https://www.teamviewer.com/en/resources/trust-center/security-bulletins/tv-2026-1017/)
 
-HN 토론: <https://news.ycombinator.com/item?id=50793983> (522점, 144개 댓글)
+HN 토론: <https://news.ycombinator.com/item?id=50793983> (536점, 146개 댓글)
 
 GN 토론: <https://news.hada.io/topic?id=38542>
 
@@ -31,12 +31,23 @@ TeamViewer는 이 취약점이 자사 bug bounty 프로그램으로
 수정 버전은 데스크톱 클라이언트(Windows, Linux, macOS)에서 15.84.7이다.
 Full Client, Host, Quick Support, Portable(Windows),
 Windows ARM Client가 여기에 포함된다.
-모바일 클라이언트와 Android SDK도 각각 15.84.3xx 또는
-15.84.4xx 계열 수정 버전이 있다.
+모바일 클라이언트와 Android SDK의 수정 버전은 제품과 플랫폼별로 다르다.
+
+| 제품                              | 플랫폼  | 수정 버전 | 배포 경로         |
+| --------------------------------- | ------- | --------- | ----------------- |
+| TeamViewer Quick Support          | Android | 15.84.325 | Google Play Store |
+| TeamViewer Quick Support          | iOS     | 15.84.419 | Apple App Store   |
+| TeamViewer Host                   | Android | 15.84.326 | Google Play Store |
+| TeamViewer Assist AR (Pilot)      | Android | 15.84.322 | Google Play Store |
+| TeamViewer Assist AR (Pilot)      | iOS     | 15.84.425 | Apple App Store   |
+| TeamViewer Assist AR Smartglasses | Android | 15.84.317 | 다운로드          |
+| Android TeamViewerSDK             | Android | 15.84.316 | Maven-Feed        |
+
 구버전 계열에도 별도 수정 버전이 있다.
 Windows 7과 8용 15.64는 15.64.12, 14.7은 14.7.48883이고,
 13.2는 Windows 13.2.36233, Linux 13.2.154025, macOS 13.2.154024다.
-일부 구버전 Full Client는 제품 안에서만 업데이트할 수 있다.
+14.7과 13.2 계열 Full Client는 제품 안에서만 업데이트할 수 있다.
+같은 계열의 Quick Support와 Host는 다운로드로 제공된다.
 
 해결책은 업데이트다.
 관리형 기기에는 업데이트 정책을 설정해 매일 갱신하라고 권한다.
@@ -95,6 +106,9 @@ perlgeek은 정황이 없다는 발표를 볼 때마다 정말 살펴보기는
 했느냐는 생각이 먼저 든다고 썼다.[^perlgeek]
 이 반응은 TeamViewer를 지목한
 것이라기보다 이런 문구 전반에 대한 독자의 불신이다.
+반면 ostif-derek은 이번 공지가 침해 사고보다 사전 점검의 결과로 보이며,
+취약점 수정과 공개 자체는 보안 측면에서 긍정적으로 평가했다.[^ostif-derek]
+취약점의 심각도와 공급자의 발견·대응 과정은 구분해서 평가할 문제다.
 부정 진술은 근거 없이는 검증할 수 없으므로, 공지가 이 문구를
 쓰려면 판단의 근거 범위를 한 줄이라도 함께 적는 편이 독자에게 더 도움이 된다.
 
@@ -115,8 +129,9 @@ megous는 TeamViewer가 이전 버전을 내려받게 해 주기 때문에
 서버 측 보호 장치는 연결 이력이 없는 상대를 막는다.
 공지는 이 조치가 어떤 공격자를 상정하는지 설명하지 않는다.
 이미 연결 이력이 있는 파트너는 이 조치의 대상이 아니므로,
-그 경로를 통한 공격은 업데이트 전까지 남는다고 읽힌다.
-이것은 공지의 문장에서 이끌어 낸 해석이다.
+그 상대와의 연결 자체는 업데이트 전에도 계속 허용된다.
+다만 기술 세부 사항이 비공개이므로, 그 경로에서 실제로
+공격이 가능한지는 연결 제한의 설명만으로 단정할 수 없다.
 비용도 있다.
 새로운 연결이 막히므로 처음 지원받는 고객이나 새 관리자를
 연결해야 하는 현장은 업데이트가 끝날 때까지 TeamViewer를 쓸 수 없다.
@@ -205,3 +220,5 @@ HN에서 bariumbitmap은 SSH가 client와 server를 분리하듯,
 [^bariumbitmap]: <https://news.ycombinator.com/item?id=50794885>
 
 [^esikich-client]: <https://news.ycombinator.com/item?id=50795345>
+
+[^ostif-derek]: <https://news.ycombinator.com/item?id=50797366>
