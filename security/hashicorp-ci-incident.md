@@ -1,15 +1,17 @@
 # HashiCorp CI 시스템 보안 사고
 
-원문: [HCSEC-2026-64 - Security Update Regarding HashiCorp CI Systems (Updated: December 8, 2026)](https://discuss.hashicorp.com/t/hcsec-2026-64-security-update-regarding-hashicorp-ci-systems/78844)
+원문: [HCSEC-2026-64 - Security Update Regarding HashiCorp CI Systems (Updated: December 9, 2026)](https://discuss.hashicorp.com/t/hcsec-2026-64-security-update-regarding-hashicorp-ci-systems-updated-december-9-2026/78844)
 
-HN 토론: <https://news.ycombinator.com/item?id=50807594> (776점, 332개 댓글)
+HN 토론: <https://news.ycombinator.com/item?id=50807594> (798점, 346개 댓글)
 
 GN 토론: <https://news.hada.io/topic?id=38611>
 
+GN 토론: <https://news.hada.io/topic?id=38691>
+
 ## 요약
 
-HashiCorp가 보안 공지 HCSEC-2026-64를
-2026년 12월 7일에 내고 12월 8일에 갱신했다.
+HashiCorp가 보안 공지 HCSEC-2026-64를 2026년 12월 7일에 내고
+12월 8일과 9일에 갱신했다.
 12월 5일에 CI 시스템에서 악성 활동을 확인했고,
 그 뒤 조사에 들어가 확인된 활동을 차단하는 조치를 했다는 내용이다.
 조사 대상은 소프트웨어 빌드와 서명과 배포에 쓰이는 자격 증명에 무단 접근이
@@ -30,6 +32,21 @@ HashiCorp가 보안 공지 HCSEC-2026-64를
 릴리스가 침해되었다는 증거는 없었다.
 넷째, 검토 범위에 든 Vault Enterprise와 Vault Community
 Edition 릴리스 바이너리의 무결성 검증에서 문제가 없었다.
+
+12월 9일 갱신(UTC 16시 13분)은 범위를 넓혀 말한다.
+HashiCorp는 HCP Terraform 환경(예전의
+Terraform Cloud)에서 무단 접근을 확인했고, 조사를 진행하며
+활동을 차단하는 조치로 HCP Terraform 서비스를 중단했다고 밝힌다.
+Vault, Terraform, Packer, Boundary, Consul, Nomad 같은 자체 호스팅과
+온프레미스 제품은 이 무단 접근의 영향을 받지 않고 범위 밖이며,
+Vault Self Hosted와 Terraform Self Hosted 고객도 영향이 없다고 한다.
+releases.hashicorp.com과 IBM Passport Advantage로 배포된 릴리스는
+진본으로 검증되었고, HashiCorp가 관리하고 배포하는 Terraform provider(AWS,
+Azure, GCP용 포함)와 Vault 플러그인도 릴리스 무결성이 검증되었다고 한다.
+HashiCorp가 관리하거나 릴리스하지 않는 서드파티와 커뮤니티, 파트너 provider는
+HashiCorp의 CI와 서명 절차에 참여하지 않으므로 범위 밖으로 본다.
+서비스 재개에 관한 상태 갱신을 정기적으로 내고,
+영향이 확인되는 고객에게는 알리겠다고 한다.
 
 공지는 이 결과가 조사한 특정 시스템과 자격 증명과 산출물에 대한 것이며,
 다른 자격 증명과 릴리스와 배포 절차의 평가는 계속 진행 중이라고 한정한다.
@@ -59,6 +76,22 @@ provider와 다른 HashiCorp 소프트웨어의 자동 업그레이드를 피하
 공지가 키, 서명 활동, 저장소, 바이너리 네 층을 따로 검증하고
 결과를 각각 적은 것은 이 점을 의식한 구조다.
 
+### 12월 9일 갱신이 바꾼 범위
+
+앞의 두 공지는 CI 시스템과 서명 자격 증명을 다룬다.
+12월 9일 갱신의 첫 문장은 HCP Terraform 환경이라는
+호스팅 서비스에서의 무단 접근이다.
+공지는 두 사건의 관계, 곧 CI 침해가
+서비스 환경 침해로 이어진 것인지는 설명하지 않는다.
+대신 무엇이 영향 밖인지를 목록으로 정리해, 자체 호스팅 제품과 공식 릴리스,
+HashiCorp가 관리하는 provider와 플러그인을 먼저 안심시키는 순서로 쓴다.
+
+이 구성에서 영향의 중심은 소프트웨어 배포에서 서비스 운영으로 옮겨 간다.
+소프트웨어 릴리스의 진본성은 검증되었다고 하지만, 서비스를 중단했다는
+사실은 서비스 환경 쪽의 피해 범위가 아직 확정되지 않았음을 뜻한다.
+공지는 영향이 확인되는 고객에게만 알리겠다고 하므로,
+영향이 없다는 말은 확인된 범위에 한정된 서술이다.
+
 ### CI가 가진 권한의 크기
 
 문제의 시스템은 CI다.
@@ -85,6 +118,17 @@ Terraform과 Vault는 인프라와 비밀 값을 다루는 소프트웨어라서
 기록 자체가 조작되었을 가능성은 이 서술로 배제되지 않는다.
 HN의 ijustlovemath는 로그와 모니터링 시스템이 함께 침해되면 어떻게 방어하느냐고
 물었는데,[^ijustlovemath] 이 공지가 다루지 않는 지점과 정확히 맞닿는다.
+
+### 서비스 침해의 범위와 고객 데이터가 설명되지 않는다
+
+12월 9일 갱신은 HCP Terraform에서 무단 접근이 있었다고 하지만,
+무엇에 접근했는지와 고객 데이터가 포함되는지를 말하지 않는다.
+HCP Terraform은 인프라 상태와 변수와 자격 증명을 다루는 서비스라서,
+이 환경의 침해는 소프트웨어 릴리스의 진본성과는 별개의 위험이다.
+공지는 영향이 확인되는 고객에게 알리겠다고 약속할 뿐 영향 여부를
+고객이 스스로 알아볼 방법이나 점검 지표를 제시하지 않는다.
+서드파티 provider를 범위 밖으로 둔 문장도 책임의 경계를 긋는 서술이며,
+해당 provider를 쓰는 고객의 위험 평가를 대신해 주지 않는다.
 
 ### 알림이 늦었다는 지적
 
@@ -134,6 +178,16 @@ pushgate.dev를 운영한다고 이해 관계를 밝혔다.
 출처와 정책 준수를 검증 가능한 증거로 남기자는 것이다.
 이번 공지가 서명 키와 서명 기록과 바이너리 무결성을 따로
 검증한 것도 그 방향의 사후 버전이다.
+
+### 서비스 중단이 사고의 영향을 사용자에게 옮긴다
+
+소프트웨어 릴리스가 침해되면 사용자는 받지 않는 것으로 피할 수 있다.
+호스팅 서비스는 사용자가 선택하기 전에 회사가
+서비스를 멈추면 그 영향이 바로 전달된다.
+HCP Terraform을 중단한다는 결정은 안전을 위한 조치이면서,
+그 서비스로 상태를 관리하던 조직의 배포를 멈추는 비용이기도 하다.
+같은 사고가 릴리스에서는 지연을, 서비스에서는 중단을 낳는다는
+차이를 도입 전에 가늠해 두는 쪽이 대응 계획에 도움이 된다.
 
 ### 의존 관계의 신뢰는 사용자 쪽에서 낮출 수 있다
 
