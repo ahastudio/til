@@ -123,7 +123,7 @@ Zig의 `unsafe` 없는 설계와 Rust의 pervasive unsafe를 대비하는 글의
 두 언어 모두 컴파일러 구현에서 실용적 안전성 수준에 도달할 수 있다는 것이다.
 Zig에서 발생한 두 건의 use-after-free가 오류 보고 경로에만 있었다는 사실은,
 일상적 실행 경로에서는 발견되지 않았다는 의미다.
-Rust의 빌림 검사기가 없었지만 신중한 설계와 리뷰로 보완할 수 있었다는 시사점이다.
+Rust의 빌림 검사기(borrow checker)가 없었지만 신중한 설계와 리뷰로 보완할 수 있었다는 시사점이다.
 
 그러나 landr0id는 글이 Zig의 `ReleaseSafe` 모드가 use-after-free를 탐지한다고 암시하는
 부분에 의문을 제기했다.[^landr0id]

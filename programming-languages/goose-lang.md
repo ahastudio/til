@@ -189,7 +189,8 @@ pradn은 가비지 컬렉션이 없으니 오래된 데이터가 쓸모없어져
 받지 않았다는 말이다.
 weinzierl이 Rust의 매력을 안전, 성능, 개발자 경험 순으로 꼽으며 Goose의 위치를
 물은 것도 같은 맥락이다.[^weinzierl]
-작성자의 답은 borrow checker와 싸울 일이 없고, Rust에서 인덱스를 써야 하던
+작성자의 답은 빌림 검사기(borrow checker)와 싸울 일이 없고,
+Rust에서 인덱스를 써야 하던
 알고리즘이 Goose에서는 강하게 타입 지정된 참조가 된다는
 것이었다.[^Aardappel-unsafe]
 

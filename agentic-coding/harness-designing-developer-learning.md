@@ -27,7 +27,7 @@ GitHub Octoverse 2025에서 TypeScript가 Python과 JavaScript를 제치고
 기능하기 때문이라는 것이 GitHub의 해석이다.
 OpenAI가 Codex CLI를 TypeScript에서 1년도 안 돼 95% Rust로 재작성한
 것도 같은 문법으로 읽힌다.
-borrow checker가 제공하는 촘촘한 컴파일 타임 피드백이 지치지 않고
+빌림 검사기(borrow checker)가 제공하는 촘촘한 컴파일 타임 피드백이 지치지 않고
 무한 재시도하는 에이전트에게는 밀리초 단위의 무료 검증 오라클이라는
 것이다.
 저자는 이를 에이전트의 “학습 환경”이 아니라 “피드백 환경”이라 부르는데,

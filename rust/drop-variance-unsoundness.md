@@ -1,4 +1,4 @@
-# Rust 빌림 검사기가 11년 동안 놓친 수명 구멍: Drop과 공변 필드 대입
+# Rust 빌림 검사기(borrow checker)가 11년 동안 놓친 수명 구멍: Drop과 공변 필드 대입
 
 원문: [struct's lifetime requirements can be bypassed via covariant field assignment · Issue #164250 · rust-lang/rust](https://github.com/rust-lang/rust/issues/164250)
 

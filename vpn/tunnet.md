@@ -21,7 +21,10 @@ README 첫머리에 “개발 중(In development)” 배지가 붙어 있다.
 출발점이 되는 문제 인식은 두 가지다.
 하나는 상용 메시 제품이 훌륭하지만 대부분 조정 서버를 닫아 둔다는 것이다.
 Tunnet은 에이전트, 컨트롤 플레인, 관리 API, 대시보드, 릴레이를 모두 이 저장소에 넣어, 모든 줄을 읽고 전부 자체 호스팅할 수 있게 하며 독점 조정 서비스나 뒤처지는 제3자 재구현에 기대지 않게 하겠다고 말한다.
-다른 하나는 Tailscale, ngrok, scp, 배스천 서버를 이어 붙이는 대신, 메시와 공개 터널과 내부 서비스와 파일 전송과 신원 기반 SSH와 기기 상태 점검과 Kubernetes를 하나의 신원과 하나의 ACL 체계 아래 두겠다는 것이다.
+다른 하나는 Tailscale, ngrok, scp, 배스천 호스트(bastion host)를
+이어 붙이는 대신, 메시와 공개 터널과 내부 서비스와 파일 전송과
+신원 기반 SSH와 기기 상태 점검과 Kubernetes를
+하나의 신원과 하나의 ACL 체계 아래 두겠다는 것이다.
 
 ## 주요 기능
 
@@ -33,7 +36,7 @@ README가 나열한 기능과 각 기능이 대신하려는 제품은 다음과 
 | Serve                 | Cloudflare Access, Tailscale Serve  |
 | Tunnel                | ngrok, Cloudflare Tunnel            |
 | Send                  | Taildrop, 임시 파일 전달            |
-| SSH                   | 키 배포와 배스천                    |
+| SSH                   | 키 배포와 배스천 호스트             |
 | Device posture        | MDM, EDR 정책 관문                  |
 | 자체 호스팅 릴레이    | 벤더의 엣지 네트워크                |
 | Kubernetes 오퍼레이터 | 직접 만든 VPN과 Ingress 연결        |
@@ -211,7 +214,8 @@ AGPL 구성 요소의 대안으로 상업 라이선스를 판다고 README에 �
 
 ### 연결 계층의 통합은 인증 계층의 통합을 따라온다
 
-Tunnet이 한 스택으로 묶으려는 제품들, 곧 메시 VPN, 공개 터널, 제로 트러스트 접근, SSH 배스천은 원래 서로 다른 문제를 풀었다.
+Tunnet이 한 스택으로 묶으려는 제품들, 곧 메시 VPN, 공개 터널,
+제로 트러스트 접근, SSH 배스천 호스트는 원래 서로 다른 문제를 풀었다.
 그런데 지난 몇 년 동안 이 제품들은 모두 같은 방향으로 수렴했다.
 Tailscale은 Serve와 Funnel로 터널을 더했고, Cloudflare는 Tunnel과 Access에 Mesh를 더했다.
 이 수렴의 이유는 기술이 아니라 신원이다.

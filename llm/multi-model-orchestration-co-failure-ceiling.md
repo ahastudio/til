@@ -10,7 +10,7 @@ HN 토론: <https://news.ycombinator.com/item?id=48708558> (2점, 0개 댓글)
 
 Josef Chen(카이카쿠 소속)이 arXiv에 공개한 논문
 “When Does Combining Language Models Help? A Co-Failure Ceiling on
-Routing, Voting, and Mixture-of-Agents Across 67 Frontier Models”는
+Routing, Voting, and Mixture-of-Agents Across 67 프런티어 모델”는
 라우팅·투표·캐스케이드·에이전트 혼합(Mixture-of-Agents) 같은 멀티
 모델 기법들을 서로 비교하는 연구가 아니다.
 논문 스스로 이 문제를 “상관되고 가격이 매겨져 있으며 계속 물갈이되는
@@ -19,7 +19,7 @@ Routing, Voting, and Mixture-of-Agents Across 67 Frontier Models”는
 서로 얼마나 겹치는지를 나타내는 공동 실패율(co-failure rate,
 β)이라는 통계적 구조 자체가 성능 향상의 상한을 결정한다는 것이
 핵심 주장이다.
-21개 제공자의 67개 프론티어 모델(GPT-5.5, Claude Opus 4.8, Gemini
+21개 제공자의 67개 프런티어 모델(GPT-5.5, Claude Opus 4.8, Gemini
 3.1 Pro, Grok-4.3 등)을 대상으로 이 상한을 실증했다.
 
 핵심 개념인 β는 “모든 모델이 동일한 질문에서 동시에 틀릴 확률”이다.

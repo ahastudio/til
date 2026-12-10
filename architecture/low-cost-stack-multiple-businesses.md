@@ -13,7 +13,7 @@ Steve Hanov는 단일 VPS, Go, SQLite라는 최소 스택으로
 - **서버**: Linode/DigitalOcean 단일 VPS ($5~10/월), 1GB RAM + swapfile
 - **백엔드**: Go — 정적 바이너리, `scp` 한 번으로 배포, 수만 RPS 처리 가능
 - **데이터베이스**: SQLite WAL 모드 — 원격 PostgreSQL TCP보다 로컬 파일 접근이 빠름
-- **AI**: 개인 RTX 3090으로 VLLM 로컬 실행, 프론티어 모델은 OpenRouter 경유
+- **AI**: 개인 RTX 3090으로 VLLM 로컬 실행, 프런티어 모델은 OpenRouter 경유
 - **개발 도구**: GitHub Copilot (~$60/월)
 
 운영 중인 제품으로 websequencediagrams.com, zwibbler.com, eh-trade.ca,

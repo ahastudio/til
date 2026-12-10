@@ -180,7 +180,8 @@ HN의 MycroftJones는 변경 로그를 읽다가 만우절인지 확인해야 �
 HN에서는
 7.6부터 모든 릴리스를 `sysupgrade`로 따라온 노트북이
 8.0에서도 잘 돈다는 사례가 줄을 이었다.[^idatum]
-volkadav는 배스천 호스트를 10분 만에 7.9에서 8.0으로 올렸다고 했다.[^volkadav]
+volkadav는 배스천 호스트(bastion host)를
+10분 만에 7.9에서 8.0으로 올렸다고 했다.[^volkadav]
 반면 stackghost는 이것이 기본 요건이며
 Debian이 1999년부터 해 온 일이라고 했고,[^stackghost]
 prmoustache도 지난 20여 년 동안 어느 OS든 릴리스 사이 업그레이드가 안전했다고

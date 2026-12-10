@@ -8,7 +8,7 @@ Amazon Web Services(AWS)가 2026년 12월 3일에 한국 블로그에 올린 글
 저자는 Dr. Matt Wood다.
 AWS re:Invent에서 발표한 새 모델과 거버넌스 기능,
 인프라를 한 흐름으로 묶어 소개한다.
-핵심 발표는 Amazon Bedrock의 새 프론티어 open-weight 모델 Amazon Ergo와,
+핵심 발표는 Amazon Bedrock의 새 프런티어 open-weight 모델 Amazon Ergo와,
 고객이 에이전트가 할 수 있는 작업을 정의하고 강제하게 하는 AWS Greenlight다.
 
 글은 AI 사용 방식이 질문에서 작업 할당으로 옮겨 갔다는 진단에서 시작한다.

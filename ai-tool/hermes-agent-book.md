@@ -443,7 +443,7 @@ OpenClaw 384k, Hermes 219k, OpenCode 188k, Gemini CLI 106k, OpenHands 82k, Aider
 4-4절의 Codex App-Server 런타임은 도구 루프 전체를 OpenAI의 런타임에 넘긴다.
 그 순간 Hermes는 터미널 실행도 파일 편집도 샌드박싱도 하지 않는다 —
 세션 관리, 메모리, 스킬 리뷰, 게이트웨이, 크론이라는 외곽만 남는다.
-프론티어 랩이 자기 CLI를 앱 서버로 노출하기 시작하면
+프런티어 랩이 자기 CLI를 앱 서버로 노출하기 시작하면
 하네스의 안쪽 절반은 모델 제공자에게 흡수된다.
 `hermes proxy`가 OAuth 프로바이더를 외부 도구에 중계하는 얇은 층인 것도 같은 방향의 신호다.
 

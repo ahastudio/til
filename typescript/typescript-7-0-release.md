@@ -141,7 +141,8 @@ HN에서 dimitropoulos는 이 프로젝트의 진짜 이야기는 두 개의 코
 동시에 살려 둔 팀에 있다고 평가했다.[^dimitropoulos]
 Rust가 아니라 Go를 고른 이유는 afdbcreid가 정리했다.
 팀이 원한 것은 재작성이 아니라 버그까지 그대로 옮기는 파일 단위 번역이었고,
-빌림 검사기와 GC 부재 때문에 순환 구조가 많은 컴파일러를 Rust로 옮기면
+빌림 검사기(borrow checker)와 GC 부재 때문에
+순환 구조가 많은 컴파일러를 Rust로 옮기면
 구조를 바꿔야 했을 것이라는 설명이다.[^afdbcreid]
 
 Lobste.rs에서는 bakkot이 이득의 대부분이 멀티스레딩에서 나온다고 보면서도,

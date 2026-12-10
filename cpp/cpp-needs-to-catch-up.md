@@ -31,7 +31,7 @@ Boost 심사 같은 일정과 겹쳐 C++로는 물리적으로 불가능했다�
 
 MCP의 공식 SDK 열 개 언어(Python, TypeScript, Go, C#, Rust, Java, PHP, Swift, Kotlin,
 Ruby)에 C++이 없고, OpenAI와 Anthropic의 SDK 목록에도 없다고 한다.
-글은 이 언어들이 속도나 빌림 검사기가 아니라 표준 패키지 관리자, 비동기 HTTP/2와 SSE,
+글은 이 언어들이 속도나 빌림 검사기(borrow checker)가 아니라 표준 패키지 관리자, 비동기 HTTP/2와 SSE,
 라우터, JSON 직렬화, JSON Schema 검증을 이미 갖고 있어서 공식 SDK를 얻었다고 본다.
 가장 별이 많은 독립 C++ MCP 라이브러리(`hkr04/cpp-mcp`)가 `httplib.h`와 `json.hpp`
 1.27MB를 복사해 넣고, 블로킹 소켓 스레드와 꺼진 TLS와 10ms 폴링을 쓰고, 프로토콜

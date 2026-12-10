@@ -1,4 +1,4 @@
-# VibeVoice — Microsoft의 오픈소스 프론티어 음성 AI 모델
+# VibeVoice — Microsoft의 오픈소스 프런티어 음성 AI 모델
 
 <https://microsoft.github.io/VibeVoice/>
 
@@ -9,7 +9,7 @@ HN 토론: <https://news.ycombinator.com/item?id=47933236> (377점, 174개 댓�
 ## 소개
 
 VibeVoice는 Microsoft가 공개한 오픈소스 음성 AI 연구 프레임워크로,
-자동 음성 인식(ASR)과 텍스트 음성 변환(TTS)을 위한 프론티어급 모델을 제공한다.
+자동 음성 인식(ASR)과 텍스트 음성 변환(TTS)을 위한 프런티어급 모델을 제공한다.
 “음성 합성 커뮤니티에서의 협업을 발전시키기 위한” 연구 목적으로 공개됐으며,
 세 가지 모델 변형(ASR, TTS, Realtime)으로 구성된다.
 

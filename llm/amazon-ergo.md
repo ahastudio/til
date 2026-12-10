@@ -78,8 +78,8 @@ Bedrock에서는 무보관(zero data retention)이고 프롬프트와 출력을 
 안전은 유해 콘텐츠, 에이전트 행동, 프라이버시 세 영역에서 출시 전에 평가했다고 한다.
 역할극이나 허구, 권위 주장으로 위장한 요청에도 거절하고, 위험한 행동 전에는 멈춰서
 묻고, 읽는 내용에 심은 악의적 지시에 저항하도록 학습했다고 한다.
-특화 업체와 함께 Amazon의 Frontier Model Safety Framework에 따라 공격적 사이버 작전,
-CBRN, 통제 상실, 유해한 조작을 평가했고 AI Service Card와 곧 나올 Frontier Model
+특화 업체와 함께 Amazon의 프런티어 모델 Safety Framework에 따라 공격적 사이버 작전,
+CBRN, 통제 상실, 유해한 조작을 평가했고 AI Service Card와 곧 나올 프런티어 모델
 Safety Report에서 자세히 읽을 수 있다고 한다.
 자체 호스팅하는 고객은 자기 배포의 평가와 보호를 스스로 책임진다고 적는다.
 라이선스는 Amazon Ergo Open-Weights License이고, 무료이며 실행, 미세 조정, 수정,
