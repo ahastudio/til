@@ -12,3 +12,6 @@ __pycache__/
 
 # Mutagen
 mutagen.yml*
+
+# Glossary edit lock
+_agent/rules/glossary.md.lock

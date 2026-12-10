@@ -15,5 +15,18 @@
       "mcp__ccd_session__move_to_cloud",
       "mcp__ccd_session_mgmt__send_message"
     ]
+  },
+  "hooks": {
+    "PostToolUse": [
+      {
+        "matcher": "Edit|Write|MultiEdit",
+        "hooks": [
+          {
+            "type": "command",
+            "command": "python3 \"$CLAUDE_PROJECT_DIR/_agent/scripts/glossary.py\" hook"
+          }
+        ]
+      }
+    ]
   }
 }
