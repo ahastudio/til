@@ -88,7 +88,7 @@ README도 기존 도구와 완전한 기능 동등성이 “시간이 지나면�
 ### 생태계의 불확실성
 
 GPUI는 Zed 팀의 크레이트 갱신이 1년 넘게 멈춰 있어 사람들이 각자 배포판(gpui-ce, gpui-pre, gpui-kit 등)을 낸다고 만든 사람이 답했고, 이에 한 댓글은 모두가 자기만의 GPUI 변종을 갖고 있어 “모래 위에 짓는” 느낌이라고 했다.[^edstarch]
-이 저장소의 `rust/gpui.md`가 GPUI를 다룬다.
+이 저장소의 `gpui/gpui.md`가 GPUI를 다룬다.
 유지 비용에 대한 질문에는 만든 사람이 자발적 후원을 계획이라고 답했다.[^mikenikles]
 한 댓글은 비슷한 GPUI 기반 오픈 소스 클라이언트(dbflux)가 이미 있다고 지적했다.[^waterTanuki]
 다른 댓글은 dbx(Tauri 기반)와의 차이를 물었다.[^exaroth]

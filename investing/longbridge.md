@@ -51,7 +51,7 @@ ChatGPT에서는 `@longbridge`로, Claude에서는 커넥터로 직접 설치할
 CLI에는 터미널 화면에서 LongbridgeAI와 대화하는 `longbridge ai` 명령,
 ACP 에이전트, JSON-RPC 서버가 있다.[^cli]
 같은 회사가 Rust UI 컴포넌트를 만든다는 점은
-[GPUI Kit](../rust/gpui-kit.md)에서 다룬다.
+[GPUI Kit](../gpui/gpui-kit.md)에서 다룬다.
 
 ## 비평
 
