@@ -2,7 +2,9 @@
 
 원문: [.NET Framework flaw lets unauthenticated attackers run code through ASP.NET applications](https://radar.cloudflare.com/zero-wire/dotnet-framework-aspnet-iis-rce)
 
-HN 토론: <https://news.ycombinator.com/item?id=50828804> (247점, 99개 댓글)
+HN 토론: <https://news.ycombinator.com/item?id=50828804> (336점, 135개 댓글)
+
+Lobste.rs 토론: <https://lobste.rs/s/dqqbh4/nemesiis_path_rce_microsoft_iis> (17점, 6개 댓글)
 
 GN 토론: <https://news.hada.io/topic?id=38721>
 
@@ -20,6 +22,9 @@ Microsoft는 2026년 12월 8일 보안 업데이트로 이를 고쳤고,
 앱만이 아니라 이 파이프라인을 쓰는 서드파티 앱과 프레임워크도 영향을 받는다.
 Microsoft는 공지 시점에 실제 악용이나 사전 공개가 없었다고
 밝혔고, 완화책이나 우회 방법은 제시하지 않았다.
+페이지는 마지막 검토일이 12월 8일이라고 적는다.
+12월 9일에는 Cloudflare가 Free와 Managed Ruleset에 두 번째 WAF 규칙을 더하고
+첫 규칙의 이름에 CVE 번호를 넣었다고 갱신 기록에 남아 있다.
 
 ### 영향 범위
 
@@ -44,6 +49,18 @@ Exchange Server와 SharePoint Server처럼 ASP.NET 위에 만든 온프레미스
 포함되며, 인터넷에서 접근 가능한 서버부터 시작하라고 권한다.
 Windows Server 2025의 업데이트는 KB5137282다.
 
+서버마다 설치할 업데이트는 다음과 같다.
+
+| Windows Server와 .NET Framework 버전                  | 업데이트  |
+| ----------------------------------------------------- | --------- |
+| Windows Server 2025                                   | KB5137282 |
+| Windows Server 2022, .NET Framework 3.5와 4.8.1       | KB5137284 |
+| Windows Server 2022, .NET Framework 3.5와 4.8         | KB5137287 |
+| Windows Server 2019, .NET Framework 3.5와 4.8         | KB5137289 |
+| Windows Server 2019, .NET Framework 3.5와 4.7.2       | KB5137290 |
+| Windows Server 2016, .NET Framework 4.8               | KB5137295 |
+| Windows Server 2016, .NET Framework 3.5와 4.6.2~4.7.2 | KB5134786 |
+
 Cloudflare는 Free와 Managed Ruleset에 이 CVE를 막는
 WAF 규칙 두 개를 기본 차단으로 넣었다.
 다만 이 규칙은 보완 통제일 뿐 취약한 .NET Framework를
@@ -52,6 +69,48 @@ WAF 규칙 두 개를 기본 차단으로 넣었다.
 점검하게 하는 에이전트용 프롬프트도 함께 실려 있다.
 
 ## 분석
+
+### 발견 경위와 공격 조건
+
+이 취약점을 찾은 쪽은 Searchlight Cyber의
+연구자 Adam Kues이고 이름은 NemesIIS다.
+연구팀은 OpenAI의 Daybreak 모델의 도움을 받아 한 달 동안 IIS를 검토했다고 한다.
+Searchlight Cyber와 OpenAI가 12월 2일 Microsoft에 함께 신고했고
+Microsoft는 12월 8일 패치를 냈다.[^nemesiis]
+연구팀은 특정 앱이나 비기본 설정이나 사전 접근에 의존하지 않고, 기본 웹 사이트
+설정을 바꾸지 않은 새 Windows에 IIS와 ASP.NET을 켠 상태에서도 확인했다고 밝힌다.
+메모리 손상이 아닌 논리 결함이며 요청 한 번으로 악용할 수 있고, 이 연구가
+확인한 영향 범위에는 Windows Server 2012부터 2025까지가 들어간다.[^nemesiis]
+Microsoft 공지가 Windows Server 2012와
+2012 R2를 목록에 넣지 않은 것과는 범위가 다르다.
+
+연구팀이 나중에 공개한 기술 글은 세 개의 결함을
+연결한 체인이라고 설명한다.[^nemesiis-writeup]
+첫째는 ASP.NET의 경로 처리다.
+`targetFramework`이 4.6.2 미만이거나 지정되지 않은 설정에서는 옛 경로
+정규화가 켜지고, 글은 대부분의 앱이 이 조건에 해당한다고 본다.
+둘째는 IIS의 cookieless 세션 토큰을 벗겨 내는 네이티브 필터가 `?` 위치를
+기억하는 포인터를 `..` 처리 뒤에 되돌리지 않아 경로와 쿼리가 뒤섞이는 결함이다.
+이 필터는 ASP.NET 4가 설치되면 켜지고,
+앱이 cookieless 세션을 쓰지 않아도 동작한다.
+셋째는 VB.NET 컴파일러가 디버그용 파일명을
+소스에 끼워 넣는 방식에서 생기는 코드 주입이다.
+`<%@ Page Language %>`를 적지 않은 페이지는 기본적으로
+VB.NET으로 컴파일된다고 한다.[^nemesiis-writeup]
+
+글은 이 연구에서 기술 내용이 처음에는 비공개였다고 밝힌다.
+다른 곳에서 PoC가 담긴 연구 글이 먼저 나왔고, GreyNoise가 실제 악용을
+기록해서 전체 기술 글을 공개했다는 것이다.[^nemesiis-writeup]
+Microsoft가 공지 시점에 악용이 없다고 한 것과 시차가 생기는 대목이다.
+
+노출 규모에 대한 질문도 나왔다.
+Lobste.rs에서 hoistbypetard는 요즘 열린 인터넷에서 IIS를 보는 일이 드물고 통제된
+환경에서만 본다며 얼마나 흔한지 물었고,[^hoistbypetard] bedrovelsen은 Shodan에서
+“Microsoft IIS httpd” 제품이 3,660,883건 검색된다고 답했다.[^bedrovelsen]
+whjms는 Citrix 환경(Storefront)이 IIS를 쓴다고 보탰다.[^whjms]
+Shodan 건수는 이 취약점에 영향을 받는 서버의 수가
+아니라 IIS 배너가 보이는 호스트의 수이므로, 그중 ASP.NET을
+.NET Framework로 돌리는 서버가 얼마인지는 이 숫자로 알 수 없다.
 
 ### 레거시 런타임이 남아 있는 이유
 
@@ -84,6 +143,31 @@ coolguysailer는 같은 날 영국 NCSC가 실제 악용을 인지했다고
 복구 중이라는 증언이 이어졌다.[^DrudgeCorporate][^plzrun]
 원문에 마지막 검토일이 적혀 있긴 하지만,
 위험 단락의 악용 없음은 패치를 미뤄도 된다는 신호로 읽히기 쉽다.
+
+### 후속 IIS 긴급 업데이트가 이어졌다
+
+2026년 12월 10일 Microsoft는 별도의 IIS 취약점
+CVE-2026-105519에 대한 긴급(out-of-band) 업데이트를 냈다.
+Microsoft는 이 취약점을 critical로 평가하고 이미 악용이 확인되었다고 밝히며,
+인증 없는 공격자가 애플리케이션의 접근 제한을 우회해 설정에 따라 정보 노출,
+보호된 기능 접근, 서비스 거부, 원격 코드 실행에 이를 수 있다고 설명한다.
+인터넷에 노출된 IIS 서버와 민감한 앱을
+호스팅하는 서버부터 설치하라고 권한다.[^msrc]
+이 취약점은 CVE-2026-142748과 번호가 다르며,
+MSRC 글은 두 CVE를 관련 정보로 함께 링크한다.
+Windows와 .NET Framework 업데이트를 모두 적용하고
+재시작하라는 지침도 같다.[^msrc]
+
+MSRC 글은 침해가 의심되면 ASP.NET machine key가 노출되었는지 조사하고
+필요하면 회전하라고 따로 안내한다.
+공격자가 훔친 machine key로 업데이트 설치 뒤에도 접근을 유지할 수 있고,
+key를 돌려도 공격자의 접근이 없어지거나 업데이트가
+대신되지는 않는다는 설명이다.[^msrc]
+Radar 페이지의 권장 조치에는 이 단계가 없다.
+Microsoft는 임시 완화로 Azure Front Door의 WAF 보호를 쓸 수 있다고
+하면서도, 보호막은 업데이트를 대신하지 못하고
+Front Door 뒤의 서버도 설치해야 한다고 쓴다.[^msrc]
+Cloudflare가 WAF 규칙을 “보완 통제일 뿐”이라고 한 것과 같은 입장이다.
 
 ### 관리형 서비스도 안전지대는 아니다
 
@@ -139,3 +223,15 @@ AI로 이전이 더 쉬워졌으니 Framework를 떠나라고 했다.[^Izikiel43
 [^cube00]: <https://news.ycombinator.com/item?id=50831162>
 
 [^Izikiel43]: <https://news.ycombinator.com/item?id=50832377>
+
+[^nemesiis]: Searchlight Cyber, [NemesIIS: Pre-Authentication Remote Code Execution in Microsoft IIS and ASP.NET Framework](https://www.slcyber.io/research/nemesiis), 2026-12-08
+
+[^nemesiis-writeup]: Searchlight Cyber, [NemesIIS: The Path to RCE in Microsoft IIS](https://www.slcyber.io/research/nemesiis-writeup), 2026-12-09
+
+[^msrc]: Microsoft Security Response Center, [Customer guidance for the out-of-band IIS security update CVE-2026-105519](https://www.microsoft.com/en-us/msrc/blog/2026/12/customer-guidance-for-the-out-of-band-iis-security-update-cve-2026-105519), 2026-12-10
+
+[^hoistbypetard]: <https://lobste.rs/c/06pbxw>
+
+[^bedrovelsen]: <https://lobste.rs/c/x5ztll>
+
+[^whjms]: <https://lobste.rs/c/dcwrvp>

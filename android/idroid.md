@@ -4,7 +4,7 @@
 
 <https://github.com/tiann/iDroid>
 
-HN 토론: <https://news.ycombinator.com/item?id=50833569> (284점, 104개 댓글)
+HN 토론: <https://news.ycombinator.com/item?id=50833569> (504점, 174개 댓글)
 
 ## 소개
 

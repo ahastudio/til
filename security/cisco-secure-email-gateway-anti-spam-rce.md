@@ -2,7 +2,7 @@
 
 원문: [Cisco Secure Email Gateway Code Injection Vulnerability](https://sec.cloudapps.cisco.com/security/center/content/CiscoSecurityAdvisory/cisco-sa-esa-code-inj-8zUTerfW)
 
-HN 토론: <https://news.ycombinator.com/item?id=50831338> (181점, 76개 댓글)
+HN 토론: <https://news.ycombinator.com/item?id=50831338> (219점, 99개 댓글)
 
 ## 요약
 
