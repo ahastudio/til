@@ -2,7 +2,7 @@
 
 원문: [GPUI Has Its Own Repository](https://zed.dev/blog/gpui-own-repository)
 
-HN 토론: <https://news.ycombinator.com/item?id=50827147> (225점, 65개 댓글)
+HN 토론: <https://news.ycombinator.com/item?id=50827147> (294점, 98개 댓글)
 
 GN 토론: <https://news.hada.io/topic?id=38715>
 
@@ -50,10 +50,34 @@ WebAssembly로 컴파일되어 브라우저 탭에서도 그린다.
 각자의 저장소에서 내고 gpui.rs에 소개한다.
 Sobo는 Zed가 영원히 유일한 관리자이길 원하지 않으며,
 GPUI를 쓰는 회사들과 책임을 나누는 논의를 시작했다고 밝힌다.
+글의 마지막 절 「Building in the open」은
+GPUI와는 따로 Zed 팀의 작업 방식을 말한다.
+Zed 팀은 GPUI를 Delta 안에서 에이전트와 함께, 서로와 함께 만든다고 한다.
+지금은 이 협업이 팀 안에서만 일어나므로, 그 뒤의 인프라를 공개 프로젝트를
+호스팅할 수 있는 곳으로 바꾸는 작업을 하고 있고 그 곳이 delta.dev라고 밝힌다.
 글은 에이전트와 GPUI 같은 프레임워크가 있으면
 데스크톱 소프트웨어를 웹 기술로 만들 이유가 거의 남지 않는다는 말로 끝난다.
 
 ## 분석
+
+### 오래된 요청에 대한 답이다
+
+독립 저장소를 달라는 요청은 이 글이 처음이 아니다.
+글 자신이 링크하는 Zed 저장소의 토론은 2025년 5월 11일에 열렸고,
+GPUI를 따로 떼면 이슈가 Zed 저장소를 어지럽히지 않고 별을 받으며
+초기 버전도 크레이트로 낼 수 있다고 제안했다.[^discussion]
+2026년 3월에는 팀에 GPUI를 Zed의 목적 밖에서 유지할 자원이 없을
+것이라는 추측과 함께 커뮤니티 포크 gpui-ce가 소개되었다.[^discussion]
+새 저장소는 2026년 11월 23일 HN에 “GPUI is getting its own repository”로
+먼저 올라 391점을 받았고, 이 글이 나오기 두 주 전이었다.[^hn-repo]
+그 스레드에서 TheCoreh는 이번 조치가 몇 달 전 GPUI를 별도 구성 요소로
+두지 않기로 한 결정을 되돌리는 것이라고 답했다.[^thecoreh]
+
+새 저장소의 README는 Apache-2.0 라이선스,
+1.0 이전의 호환 변경, 기여 규칙을 안내한다.
+글이 말한 “버그 수정, 문서, 예제는 언제든, 새 핵심 기능은 토론부터”가 README에는
+이슈와 풀 리퀘스트, GitHub Discussions라는 구체적인 절차로 적혀 있다.[^repo]
+저장소와 문서, 생태계 전반은 [GPUI](gpui.md)에 정리했다.
 
 ### 두 번째 앱이 프레임워크를 만든다
 
@@ -129,6 +153,18 @@ Sobo의 비교 대상은 Electron이다.
 하지만 많은 팀이 실제로 고르는 대안은
 Electron이 아니라 각 플랫폼의 네이티브 툴킷이다.
 
+### 글의 끝이 GPUI에서 Delta로 옮겨 간다
+
+글의 마지막 절은 GPUI의 독립과는 다른 주제를 꺼낸다.
+공개 프로젝트를 호스팅할 장소로 delta.dev를 소개하는 대목이다.
+HN에서 xixixao는 Delta의 소개가 혼란스럽다며,
+코딩 에이전트 개발 환경인지 GitHub나 GitLab 같은 코드 호스팅인지 둘 다인지 묻고,
+주된 홍보 문구가 대화 기록을 잃지 않는다는
+것인데 자신은 대화 기록에 크게 관심이 없다고 했다.[^xixixao]
+독립 저장소 발표가 제품 소개의 통로를 겸한다는 점은 독자가 알아 둘 만하다.
+다만 글이 Delta에 대해 약속하는 것은 공개 프로젝트를
+호스팅하는 방향 정도이고, 시기와 조건은 밝히지 않는다.
+
 ### 에이전트가 줄이는 것은 작성 비용이지 유지 비용이 아니다
 
 jmartinez_dev는 더 흥미로운 질문은 AI가
@@ -179,6 +215,10 @@ Jean-Papoulos는 GPUI는 컴포넌트 라이브러리가 아니라 프레임워�
 모양은 전적으로 쓰는 사람에게 달렸다며, 밀을 팔면서
 빵 사진을 보여 달라는 것과 같다고 반박했다.[^Jean-Papoulos]
 
+xixixao는 웹에서 돌아가는 프레임워크인데 gpui.rs에는
+왜 호스팅된 예제가 없느냐고 물었다.[^xixixao-demo]
+지금의 gpui.rs 첫 화면에는 WebAssembly 데모를 실행하는 버튼이 있고,
+저장소 문서에는 50여 개의 예제를 분류한 갤러리가 있다.[^gpuirs]
 이 짧은 논쟁은 GPUI의 위치를 잘 보여 준다.
 기본 컴포넌트가 적은 저수준 프레임워크는 성능과 자유를 주지만,
 처음 오는 사람에게는 무엇을 만들 수 있는지가 보이지 않는다.
@@ -208,3 +248,17 @@ gpui.rs의 쇼케이스와 외부 컴포넌트 킷이 그 빈자리를
 [^wewewedxfgdf]: <https://news.ycombinator.com/item?id=50833117>
 
 [^Jean-Papoulos]: <https://news.ycombinator.com/item?id=50835100>
+
+[^discussion]: GitHub, [Please extract GPUI (zed-industries/zed Discussion #30515)](https://github.com/zed-industries/zed/discussions/30515), 2025-05-11
+
+[^repo]: GitHub, [zed-industries/gpui](https://github.com/zed-industries/gpui), 2026-12-11
+
+[^gpuirs]: GPUI, [GPUI](https://www.gpui.rs/), 2026-12-11
+
+[^hn-repo]: <https://news.ycombinator.com/item?id=50619103>
+
+[^thecoreh]: <https://news.ycombinator.com/item?id=50637020>
+
+[^xixixao]: <https://news.ycombinator.com/item?id=50828558>
+
+[^xixixao-demo]: <https://news.ycombinator.com/item?id=50828600>
