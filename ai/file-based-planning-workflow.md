@@ -1,292 +1,403 @@
 # File-based Planning Workflow
 
-파일 시스템을 AI 에이전트의 영구 메모리로 활용하는 워크플로우입니다.
+File-based Planning Workflow(FBPW)는 기능 하나마다 마크다운 파일 여섯 개를 두고,
+사람과 코딩 에이전트가 그 파일을 기준으로 함께 일하는 방식입니다.
+파일에는 무엇을 만들지, 어떻게 만들지,
+무엇을 알게 되었고 어디까지 왔는지가 남습니다.
+
+## 목차
+
+- [해결하는 문제](#해결하는-문제)
+- [핵심 생각](#핵심-생각)
+- [여섯 파일](#여섯-파일)
+- [쓰는 법](#쓰는-법)
+- [불일치를 발견하고 조정하기](#불일치를-발견하고-조정하기)
+- [비용과 트레이드오프](#비용과-트레이드오프)
+- [사례: 달력 예제](#사례-달력-예제)
+- [주의할 점](#주의할-점)
+- [잘 돌고 있는지 보는 지표](#잘-돌고-있는지-보는-지표)
+- [SDD와의 관계](#sdd와의-관계)
+- [관련 문서](#관련-문서)
 
 ## 해결하는 문제
 
-AI 에이전트는 다음과 같은 한계가 있습니다:
+코딩 에이전트와 일할 때 두 가지 문제가 반복됩니다.
 
-- 컨텍스트가 리셋되면 작업 내용을 잊어버림
-- 긴 작업 중에는 원래 목표를 잃어버림
-- 실패한 시도가 추적되지 않아 같은 실수를 반복함
+첫째, 에이전트는 정해지지 않은 것을 추측해서 만듭니다.
+“로그인 기능 만들어 주세요”라고만 하면 인증 방식,
+세션과 토큰, 계정 잠금, 비밀번호 재설정 같은 결정을
+에이전트가 스스로 내리고, 그 결과는 의도와 다르기 쉽습니다.
+“우리가 정하지 않은 것을 AI가 정합니다.”[^wild-1]
 
-## 해법: 3-File Pattern
+둘째, 맥락이 대화 안에 묻혀 사라집니다.
+컨텍스트가 리셋되면 작업 순서, 선택의 이유, 실패와 수정,
+다음 시작점이 사라지고, 에이전트는 같은 실수를 되풀이합니다.[^wild-2]
+며칠 지나면 사람도 왜 그렇게 했는지 잊습니다.[^dallab]
+이것은 AI의 한계라기보다 기록하지 않은 결과입니다.[^wild-2]
 
-세 개의 전용 파일(`tasks.md`, `findings.md`, `progress.md`)로 분리하여 계획,
-발견사항, 진행상황을 각각 관리합니다. AI가 작업 전후로 이 파일들을 읽고
-업데이트하여 영구 메모리로 활용합니다.
+## 핵심 생각
 
-### 파일 구조
+FBPW의 생각은 세 문장으로 요약됩니다.
 
-| 파일            | 역할                    | 업데이트 시점        |
-| --------------- | ----------------------- | -------------------- |
-| **tasks.md**    | 작업 계획 및 추적       | 새로운 단계 시작 시  |
-| **findings.md** | 기술적 발견사항 및 결정 | 탐색 및 조사 후 즉시 |
-| **progress.md** | 세션별 작업 내역        | 각 작업 세션마다     |
+1. 기억은 AI가 아니라 파일이 맡습니다.
+   사람과 AI는 같은 기록을 기준으로 다시 출발합니다.[^dallab]
+2. 정해야 할 것은 사람이 먼저 파일에 적습니다.
+   무엇을 만들지는 스펙에, 어떻게 만들지는 계획에 둡니다.[^wild-1]
+3. 파일은 코드와 계속 맞춥니다.
+   기록은 코드와 어긋나는 순간 거짓 정보가 되기 때문입니다.
 
-### tasks.md
+세 번째가 FBPW를 다른 방법과 가르는 지점입니다.
+
+| 방법                                                    | 문서의 단위                | 문서의 수명          | 문서가 하는 일                                 |
+| ------------------------------------------------------- | -------------------------- | -------------------- | ---------------------------------------------- |
+| Spec Kit                                                | 변경 하나(스펙마다 브랜치) | 변경이 끝날 때까지   | 에이전트가 따를 구현 지시[^bockeler]           |
+| Kiro                                                    | 기능 하나의 파일 세트      | 작업 기간            | 요구, 설계, 작업을 사람이 승인하며 진행[^kiro] |
+| [Planning with Files](../claude/planning-with-files.md) | 작업과 세션                | 작업 중              | 컨텍스트가 리셋돼도 이어 가는 에이전트의 기억  |
+| FBPW                                                    | 기능 하나의 폴더           | 기능이 존재하는 동안 | 기능의 의도와 결정의 이유를 코드 곁에 남김     |
+
+다른 방법들의 문서는 지금 하려는 일을 돕고, 일이 끝나면 버려도 됩니다.
+FBPW의 문서는 일이 끝난 뒤에도 남는 기록입니다.
+결정의 이유와 실패가 남아 같은 실수를 막고,
+나중에 설명 자료와 팀의 학습 자료와 판단 근거가 됩니다.[^dallab]
+그 대신 문서를 코드와 맞추는 일을 기능이 존재하는 동안 계속해야 합니다.
+FBPW를 쓰는 동안 가장 자주 하는 일도 문서의 업데이트와 동기화와 검토입니다.
+
+마크다운 파일을 쓰는 이유는 네 가지입니다.[^wild-1]
+에이전트가 추가 도구 없이 읽고 쓸 수 있고, Git으로 변경 이력을 추적할 수 있으며,
+사람이 IDE에서 바로 고칠 수 있고, 인프라가 필요 없습니다.
+
+## 여섯 파일
+
+템플릿은 템플릿 저장소의 `templates` 디렉터리에 있습니다.[^fbpw-repo]
+기능 하나마다 여섯 파일을 한 폴더에 둡니다.
+작업 기억을 맡는 세 파일은
+[Planning with Files](../claude/planning-with-files.md)의 `task_plan.md`,
+`findings.md`, `progress.md` 구성을 많이 참고했고,
+여기에 기능 기록을 맡는 README와 스펙과 계획을 더했습니다.
+
+| 층        | 파일          | 담는 것                                                    | 바뀌는 속도         |
+| --------- | ------------- | ---------------------------------------------------------- | ------------------- |
+| 기능 기록 | `README.md`   | 배경, 목표, 동작 방식                                      | 드묾                |
+|           | `spec.md`     | 사용자 스토리, 인수 시나리오, 요구사항, 제약, 성공 기준    | 드묾                |
+|           | `findings.md` | 조사 결과, 기술 결정과 이유, 문제와 해결, 배운 것          | 가끔                |
+|           | `plan.md`     | 바꿀 파일, 흐름, 바깥에서 안쪽으로 가는 구현 단계          | 구현과 리팩터링마다 |
+| 작업 기억 | `tasks.md`    | 목표, 현재 단계, 단계별 체크박스                           | 작업할 때마다       |
+|           | `progress.md` | 세션별 작업 내역, 테스트 결과, 오류 요약, 재개용 다섯 질문 | 작업할 때마다       |
+
+`README.md`는 기능이 왜 필요하고
+무엇을 얻는지를 짧게 적어 전체 그림을 줍니다.[^wild-1]
+
+`spec.md`는 가장 중요한 파일입니다.[^wild-1]
+사용자 스토리를 As, I, So로 쓰고, 인수 시나리오를 Given, When, Then으로 씁니다.
+기능 요구사항은 `FR-`, 제약은 `CON-`, 성공 기준은 `SC-` 번호를 붙이고,
+요구사항에는 MUST와 SHOULD를 붙입니다.[^fbpw-spec]
+도메인 모델, 코드 예시, 기술 세부는 스펙에 넣지 않고
+`plan.md`와 `findings.md`에 둡니다.[^fbpw-spec]
 
 ```markdown
-# Project: [프로젝트명]
-
-## Goal
-
-명확한 최종 목표 (북극성 역할)
-
-## Current Phase
-
-🔄 Phase 2: Planning & Structure
-
-## Phases
-
-### Phase 1: Requirements & Discovery ✅
-
-- [x] 사용자 요구사항 확인
-- [x] 기존 코드베이스 탐색
-- [x] 제약사항 문서화
-
-### Phase 2: Planning & Structure 🔄
-
-- [x] 아키텍처 설계
-- [ ] 디렉토리 구조 생성
-- [ ] 인터페이스 정의
-
-### Phase 3: Implementation ⏸️
-
-- [ ] 핵심 기능 구현
-- [ ] 단위 테스트 작성
-- [ ] 통합
-
-### Phase 4: Testing & Verification ⏸️
-
-- [ ] 요구사항 검증
-- [ ] 테스트 실행 및 결과 로깅
-
-### Phase 5: Delivery ⏸️
-
-- [ ] 최종 리뷰
-- [ ] 사용자 전달
-
-## Key Questions
-
-1. 어떤 DB를 사용하나?
-2. 인증 방식은?
-
-## Decisions Made
-
-| Decision         | Rationale                     |
-| ---------------- | ----------------------------- |
-| TypeScript 사용  | 타입 안전성, 팀 표준          |
-| PostgreSQL 14    | 인증 데이터의 정합성과 신뢰성 |
-| JWT + Redis 세션 | 확장성 + 빠른 만료 처리       |
-
-## Errors Encountered
-
-| Error                  | Attempt | Resolution                         |
-| ---------------------- | ------- | ---------------------------------- |
-| npm install 실패       | 1       | package-lock.json 삭제 후 재설치   |
-| TypeScript 컴파일 에러 | 3       | tsconfig strictNullChecks 비활성화 |
-
-## Notes
-
-- 진행할 때마다 Phase 상태를 업데이트하세요: 대기 중 → 진행 중 → 완료
-- 중요한 결정을 내리기 전에 이 계획을 다시 읽어보세요. (attention manipulation)
-- 모든 오류를 기록하세요. 삽질을 반복하는 걸 막을 수 있습니다.
+- FR-1: MUST 이메일과 비밀번호로 로그인한다
+- FR-3: MUST 로그인에 5회 실패하면 계정을 10분 동안 잠근다
+- CON-1: MUST 비밀번호는 Argon2로 해싱한다
 ```
 
-### findings.md
+`plan.md`는 스펙을 바탕으로 구현 방식을 정합니다.
+새로 만들 파일과 고칠 파일과 참고할 파일, 요청과 상태의 흐름, 그리고
+Outside-In TDD의 단계(Red, Green, Refactoring)를 적습니다.[^fbpw-plan][^wild-1]
+빌드와 테스트와 인수 테스트로 어떻게 검증할지도 여기에 둡니다.[^fbpw-plan]
 
-````markdown
-# Findings & Decisions
+`tasks.md`는 지금 실행할 작업 목록입니다.
+큰 구현을 작고 검증 가능한 단위로 나누고, 현재 단계를 표시합니다.[^wild-2]
 
-> **기술적 발견, 중요한 결정이 있을 때마다 이 파일을 즉시 업데이트하세요.**
+`findings.md`는 조사 결과, 기술 결정과 그 이유,
+겪은 문제와 해결, 배운 것을 적습니다.
+회고 문서가 아니라 작업 중에 바로 적는 운영 문서입니다.[^wild-2]
+오류의 자세한 기록은 이 파일 한 곳에 모읍니다.[^c-consolidate]
 
-## Requirements
+`progress.md`는 세션별 작업 내역과 테스트 결과를 적습니다.
+테스트 결과 표는 이력을 쌓지 않고 종류별 최신 결과만 유지합니다.[^c-inplace]
+끝에는 다섯 질문(현재 단계, 다음 할 일, 목표, 배운 것, 완료한 일)을 두어,
+새 세션이 이 다섯 답만 읽고도 작업을 이어 가게 합니다.[^wild-2]
 
-- [ ] 사용자 등록 (이메일 + 비밀번호)
-- [ ] 로그인 및 세션 관리
-- [ ] 비밀번호 재설정 기능
-- [ ] 관리자 대시보드
+## 쓰는 법
 
-## Research Findings
+### 1. 기능 폴더 만들기
 
-### 코드베이스 구조
+기능 하나에 폴더 하나를 만들고 템플릿 여섯 개를 복사합니다.
+예를 들어 달력 기능이면 `specs/calendar/`에 둡니다.[^cal-specs]
 
-- 백엔드: Express.js + TypeScript
-- 프론트엔드: React 18 + Vite
-- DB: PostgreSQL (모델: Sequelize)
-- 인증: 현재 없음 → 새로 구축
+### 2. README와 스펙 쓰기
 
-### 기존 패턴
+README로 배경과 목표를 잡고, 스펙으로 요구사항을 정합니다.
+스펙은 AI로 초안을 만들고, 사람이 검토하고,
+고칠 점을 다시 요청하는 과정을 되풀이해 완성합니다.[^wild-1]
+이 단계에서 정해지지 않은 결정을 모두 드러내는 것이 목표입니다.
 
-- API 라우트: `src/routes/` 디렉토리
-- 미들웨어: `src/middleware/`
-- 에러 처리: 중앙화된 에러 핸들러 (`src/utils/errors.ts`)
+### 3. 계획 세우기
 
-## Technical Decisions
+스펙만으로도 구현을 맡길 수 있지만,
+구현 전에 기술적으로 검토하려면 계획을 세웁니다.[^wild-1]
+계획의 코드 블록에는 실제 코드가 아니라 무엇을 검증하고
+무엇을 만들지를 주석으로 적습니다.
+코드는 구현할 때 소스에 쓰고, 계획은 의도와 순서만 남깁니다.
 
-| Decision          | Rationale                  |
-| ----------------- | -------------------------- |
-| Passport.js 사용  | 검증된 인증 라이브러리     |
-| JWT 토큰 (24시간) | Stateless, 확장성          |
-| Redis 세션 저장소 | 빠른 조회, 자동 만료       |
-| Argon2            | 최신 보안 표준, OWASP 권장 |
+### 4. 실행 고리 돌리기
 
-## Issues Encountered
+구현 중에는 다음 순서를 되풀이합니다.[^wild-2]
 
-### 1. Argon2 설치 실패
+1. `tasks.md`에서 다음 작업을 고릅니다.
+2. 조사와 판단을 `findings.md`에 바로 적습니다.
+3. 작업을 마치면 `tasks.md`의 상태를 갱신합니다.
+4. 세션을 끝내기 전에 `progress.md`에 현재 상태와 다음 행동을 남깁니다.
 
-**문제**: node-gyp 컴파일 에러
+에이전트에게 구현을 맡길 때는 단계를 마칠 때마다 `tasks.md`,
+`findings.md`, `progress.md`를 갱신하라고 함께 지시합니다.[^wild-2]
+폴더에 스펙과 계획과 작업 목록이 있으므로 에이전트가 맥락을 스스로 잡습니다.
 
-**해결**:
+### 5. 다시 시작하기
 
-```bash
-npm install -g node-gyp
-node-gyp rebuild
-```bash
+새 세션에서는 `progress.md`의 다섯 질문부터 읽게 합니다.
+여섯 파일을 매번 모두 읽히면 컨텍스트에 관련 없는 글이 쌓이므로,
+다섯 질문으로 시작점을 잡고 필요한 파일만 더 읽게 하는 편이 낫습니다.
+긴 작업 중에는 중요한 결정 전에 `tasks.md`를
+다시 읽게 해 목표를 컨텍스트의 끝으로 가져옵니다.
+Manus가 `todo.md`를 계속 다시 써 목표를
+컨텍스트 끝에 두는 것과 같은 기법입니다.[^manus]
 
-**결과**: 성공
+## 불일치를 발견하고 조정하기
 
-### 2. Redis 연결 타임아웃
+FBPW에서 가장 자주 하는 일은 문서를 처음 쓰는 일이 아니라,
+문서와 코드와 테스트가 서로 어긋난 곳을 찾아 맞추는 일입니다.
+업데이트와 동기화와 검토가 모두 이 일입니다.
 
-**문제**: localhost:6379 연결 안 됨
+어긋남은 세 관계에서 생깁니다.
 
-**원인**: Redis 서버 미실행
+| 관계          | 어긋남의 모양                                 | 어긋남을 부르는 변화           |
+| ------------- | --------------------------------------------- | ------------------------------ |
+| 문서와 코드   | 문서가 없는 파일, 이름, 동작을 적고 있음      | 리팩터링, 이름 변경, 동작 변경 |
+| 문서와 문서   | 같은 사실이 파일마다 다르게 적혀 있음         | 요구 변경, 단계 진행           |
+| 문서와 테스트 | 요구가 있는데 검사하는 테스트가 없거나 반대임 | 요구 추가, 테스트 삭제         |
 
-**해결**: `docker-compose up redis`
+어긋남은 세 단계로 다룹니다.
 
-**결과**: 해결됨
+1. 발견: 문서와 코드를 나란히 읽어 어긋난 곳을 찾습니다.
+2. 판정: 어느 쪽이 맞는지 정합니다.
+   문서가 맞으면 코드를, 코드가 맞으면 문서를 고치고,
+   둘 다 틀렸으면 새 결정을 `findings.md`에 적습니다.
+3. 조정: 판정대로 문서나 코드를 고칩니다.
 
-## Resources
+업데이트는 조정의 결과이고, 동기화는 조정할 곳을 찾는 일이며,
+검토는 사람이 판정을 확인하는 일입니다.
+방향은 정해져 있지 않습니다.
+문서가 코드를 끌고 가기도 하고, 코드가 문서를 고치게 하기도 합니다.
+스펙은 한 번 쓰고 믿는 진실이 아니라 코드와 맞대어 계속 고쳐 가는 가설이고,
+그래서 스펙과 코드의 차이가 한꺼번에 쌓이지 않습니다.
 
-### 문서
+발견과 조정은 에이전트에게 맡기고, 의도가 걸린 판정은 사람이 내립니다.
+단계를 마칠 때 에이전트에게 다음과 같이 지시할 수 있습니다.
 
-- [Passport.js JWT Strategy](https://www.passportjs.org/packages/passport-jwt/)
-- [Argon2 보안 가이드](https://github.com/ranisalt/node-argon2)
-
-### 코드 참조
-
-- 에러 핸들러: `src/utils/errors.ts:45`
-- DB 설정: `src/config/database.ts:12`
-- 환경 변수: `.env.example:8-15`
-
-### API 엔드포인트
-
-- POST `/api/auth/register`
-- POST `/api/auth/login`
-- POST `/api/auth/logout`
-- GET `/api/auth/me`
-
-## Learnings
-
-### 데이터베이스 스키마 (2026-01-21 10:30)
-
-ERD 다이어그램 확인:
-
-- `users` 테이블: `id`, `email`, `password_hash`, `created_at`
-- `sessions` 테이블: 없음 (Redis 사용)
-- Foreign keys: `posts.user_id` → `users.id`
-
-### UI 목업 (2026-01-21 11:00)
-
-Figma에서 확인한 로그인 화면:
-
-- 이메일/비밀번호 입력
-- "Remember me" 체크박스
-- Google OAuth 버튼 (Phase 2에서 구현)
-````
-
-### progress.md
-
-날짜순(오름차순)으로 기록합니다. 가장 최근 세션이 맨 아래에 위치합니다.
-
-```markdown
-# Progress Log
-
-> **각 단계를 완료하거나 문제가 발생하면 업데이트하세요.**
-
-## Session 2026-01-20
-
-### Phase 1: Requirements & Discovery ✅
-
-**작업 내역**:
-
-1. 사용자 요구사항 문서화
-2. 코드베이스 탐색 완료
-3. 기술 스택 조사 및 결정
-
-**생성/수정 파일**:
-
-- `docs/auth-requirements.md` (새로 생성)
-
-## Session 2026-01-21
-
-### Phase 2: Planning & Structure 🔄
-
-**작업 내역**:
-
-1. 프로젝트 구조 설계 완료
-2. 의존성 패키지 설치
-   - passport
-   - passport-jwt
-   - argon2
-   - jsonwebtoken
-   - redis
-3. 환경 변수 설정 (.env.example 업데이트)
-
-**생성/수정 파일**:
-
-- `src/auth/passport-config.ts` (새로 생성)
-- `src/middleware/auth.ts` (새로 생성)
-- `src/types/user.ts` (새로 생성)
-- `.env.example` (수정)
-
-### Phase 3: Implementation ⏸️
-
-아직 시작 안 함
-
-## Test Results
-
-| Test             | Input                | Expected         | Actual       | Status |
-| ---------------- | -------------------- | ---------------- | ------------ | ------ |
-| 사용자 등록      | valid email/password | 201 Created      | 201 Created  | ✅     |
-| 중복 이메일 등록 | existing email       | 409 Conflict     | 409 Conflict | ✅     |
-| 잘못된 로그인    | wrong password       | 401 Unauthorized | 500 Error    | ❌     |
-| JWT 검증         | valid token          | user object      | user object  | ✅     |
-
-## Error Log
-
-| Timestamp        | Error                  | Attempt | Resolution                  |
-| ---------------- | ---------------------- | ------- | --------------------------- |
-| 2026-01-21 09:15 | Argon2 설치 실패       | 1       | node-gyp 재빌드             |
-| 2026-01-21 10:30 | Redis 연결 실패        | 1       | Docker 컨테이너 시작        |
-| 2026-01-21 11:45 | 비밀번호 검증 500 에러 | 2       | argon2.verify await 추가    |
-| 2026-01-21 14:20 | JWT 만료 시간 에러     | 1       | expiresIn 형식 수정 ('24h') |
-
-## 5-Question Reboot Check
-
-작업 재개 시 이 질문들로 컨텍스트 복구:
-
-| Question               | Answer                                            |
-| ---------------------- | ------------------------------------------------- |
-| 1. 현재 어느 단계인가? | Phase 2: Planning & Structure (90% 완료)          |
-| 2. 다음에 할 일은?     | Remaining phases                                  |
-| 3. 목표는?             | 세션 관리를 포함한 안전한 사용자 인증 시스템 구축 |
-| 4. 지금까지 배운 것?   | See findings.md                                   |
-| 5. 완료한 작업은?      | See above                                         |
+```text
+이 기능 폴더의 문서와 코드를 대조해 줘.
+- spec.md의 요구 번호마다 그것을 검사하는 테스트가 있는지
+- plan.md와 findings.md가 가리키는 파일과 이름이 코드에 실제로 있는지
+- 같은 사실(요구사항, 현재 단계, 오류 기록)이 파일끼리 다르게 적힌 곳이 있는지
+어긋난 곳마다 어느 쪽을 고칠지 제안하고, 판단이 필요한 것은 따로 모아 줘.
 ```
 
-## 비교: Spec-Driven Development
+요구 번호가 테스트 이름에 나타나게 하면 요구와 테스트의 대응을 검색만으로
+확인할 수 있고, 문서가 적은 파일 경로도 같은 방식으로 검사할 수 있습니다.
+발견을 기계에 맡길수록 사람의 시간은 판정에만 쓰입니다.
 
-**Spec-Driven Development**: “무엇을” 만들지 사전에 명확히 정의 (Top-down, 계획
-중심)
+## 비용과 트레이드오프
 
-**File-based Planning**: “어떻게” 진행되는지 과정을 추적 (Bottom-up, 탐색 중심)
+동기화에 드는 일의 양은 많습니다.
+변경마다 문서를 고치고, 파일끼리와 코드와
+테스트를 대조하고, 바뀐 것을 확인해야 합니다.
+그러나 실제로 해 보면 비용은 꽤 저렴합니다.
+발견과 조정은 읽고 비교하고 고쳐 쓰는 일이어서
+AI가 잘하고, 한 번의 어긋남이 건드리는 범위도 대개 작습니다.
+남는 비용은 사람의 판정과, 기능이 늘수록 넓어지는 대조 범위입니다.
 
-함께 사용하면: Spec으로 방향을 정하고, Planning으로 과정을 추적
+설계 선택마다 얻는 것과 내주는 것이 있습니다.
 
-[Spec-Driven Development](../agentic-coding/spec-driven-development.md)
+| 선택                              | 얻는 것                                    | 내주는 것                                                    |
+| --------------------------------- | ------------------------------------------ | ------------------------------------------------------------ |
+| 기록을 버리지 않고 살려 둠        | 기능의 의도와 결정의 이유가 계속 남음      | 기능이 사는 동안 불일치를 찾아 맞추는 고리를 돌려야 함       |
+| 발견과 조정을 AI에게 맡김         | 고리를 돌리는 비용이 크게 내려감           | 판정이 사람에게 몰리고, AI가 고친 결과를 확인해야 함         |
+| 역할과 독자를 여섯 파일로 나눔    | 사람과 에이전트가 필요한 파일만 읽음       | 같은 사실이 여러 곳에 적혀 어긋날 자리가 늘어남              |
+| 작업 기억을 기능 폴더에 함께 둠   | 컨텍스트가 리셋돼도 바로 이어 갈 수 있음   | 빨리 바뀌는 문서가 오래 살 기록 곁에 남아 대조 범위가 넓어짐 |
+| 번호, 표, 시나리오 같은 형식을 씀 | 어긋남을 가리키고 기계로 검사하기 쉬움     | 모든 기능이 같은 형식과 단계를 거쳐야 함                     |
+| 계획을 테스트부터 시작하게 함     | 진행이 통과하는 테스트로 확인됨            | 계획이 코드 가까이 내려가 구현이 바뀔 때마다 함께 바뀜       |
+| AI가 문서를 쓰게 함               | 분량이 사람의 쓰기 부담이 되지 않음        | 문서가 코드보다 길어지고 읽을 양이 늘어남                    |
+| 도구 없이 마크다운 템플릿만 씀    | 어떤 에이전트와 저장소에도 바로 쓸 수 있음 | 고리를 돌리는 방법을 쓰는 사람이 따로 갖춰야 함              |
 
-## 구현 사례
+한 줄로 줄이면 FBPW는 사람의 쓰기와 대조 노동을 AI의 반복 작업으로 바꾸고,
+그 대가로 사람의 판정 시간과 구조의 규율을 요구합니다.
+AI의 반복 작업이 싸므로 이 거래는 대개 이득입니다.
 
-[Planning with Files](../claude/planning-with-files.md) - Claude Code 플러그인
+잘 맞는 일은 하루 이상 걸리는 작업,
+나중에 설명해야 하는 작업, 팀이 공유해야 하는 작업입니다.[^dallab]
+개발뿐 아니라 기획, 설계,
+연구처럼 생각이 쌓여야 하는 일에도 쓸 수 있습니다.[^dallab]
+반대로 버릴 시제품, 한 번 쓰고 끝나는 스크립트,
+판정을 맡을 사람이 없는 일에는 기록을 살려 두는 값이 남지 않습니다.
+
+## 사례: 달력 예제
+
+월별 달력을 React, TypeScript, Tailwind CSS로 만든 공개 예제가 있습니다.
+2026년 2월 13일 Claude Code 세션의 한 커밋에서
+문서와 코드가 함께 만들어졌습니다.[^cal-commit]
+
+| 구분                       | 줄 수 |
+| -------------------------- | ----- |
+| FBPW 문서 여섯 파일        | 738   |
+| 제품 코드(컴포넌트와 함수) | 192   |
+| 테스트 코드(27개 테스트)   | 262   |
+
+문서가 제품 코드의 약 네 배,
+코드와 테스트를 합친 것의 약 1.6배입니다.[^cal-commit]
+현재 날짜를 보여 주는 정도의 기능에 Spec Kit이 파일 8개, 약 1,300줄의
+문서를 만들었다는 보고와 비교하면 분량은 비슷한 규모입니다.[^marmelab]
+다른 점은 이 분량을 AI가 썼고,
+사람은 스펙과 계획을 검토하고 승인했다는 것입니다.
+`tasks.md`에는 스펙 리뷰와 계획 리뷰가 완료로 표시되어 있습니다.[^cal-specs]
+
+예제에는 고리가 왜 필요한지도 드러납니다.
+같은 커밋 안에서 이미 문서끼리 어긋난 곳이 있습니다.[^cal-specs]
+
+- 오류 기록이 세 파일에 따로 있고 내용이 다릅니다.
+  `tasks.md`에는 세 건, `findings.md`와 `progress.md`에는 두 건이 적혀 있습니다.
+- 요구사항 `FR-1`부터 `FR-7`까지가 `spec.md`,
+  `plan.md`, `findings.md`에 각각 적혀 있습니다.
+- `tasks.md`는 수동 테스트를 자동 테스트로 바꿨다고 적었지만,
+  `plan.md`의 검증 절에는 수동 테스트 항목이 그대로 남아 있습니다.
+
+반대로 걱정할 만한 것이 생기지 않은 곳도 있습니다.
+템플릿의 `plan.md`는 단계마다 테스트와
+구현 코드를 적을 코드 블록을 두는데,[^fbpw-plan]
+예제의 코드 블록에는 무엇을 검증할지 적은 주석만 있습니다.[^cal-specs]
+계획이 코드를 복제하지 않으니 코드와 어긋날 자리도 그만큼 줄어듭니다.
+
+예제의 경험은 템플릿으로 돌아갔습니다.
+2월 16일의 템플릿 커밋은 오류 기록을
+`findings.md` 한 곳으로 모았습니다.[^c-consolidate]
+예제의 `findings.md`는 브라우저가 없는 환경에서 수동 테스트를 자동 테스트로 바꾼
+경험을 적었고,[^cal-specs] 11월 4일의 템플릿 커밋은 수동 테스트를 인수 테스트로
+바꾸며 Playwright, Maestro, Claude Code 같은 수단을 적었습니다.[^c-rename]
+다만 예제는 한 커밋이어서, 기능이 오래 살며
+문서와 코드가 함께 바뀌는 모습까지 보여 주지는 않습니다.
+
+## 주의할 점
+
+템플릿에는 어긋날 자리를 스스로 만드는 곳이 있습니다.
+
+| 주의할 곳                    | 생기는 일                                       | 줄이는 방법                                       |
+| ---------------------------- | ----------------------------------------------- | ------------------------------------------------- |
+| 요구사항을 세 파일에 적음    | 요구 하나가 바뀌면 세 곳을 고쳐야 함            | `spec.md`만 원본으로 두고 다른 파일은 번호로 참조 |
+| 단계 상태를 여러 곳에 적음   | 세션이 끊기면 파일끼리 다른 단계를 말함         | 현재 단계는 `tasks.md` 한 곳에만 적음             |
+| 계획에 코드 블록 자리가 있음 | 실제 코드를 채우면 코드와 함께 낡음             | 무엇을 검증할지만 적고 코드는 넣지 않음           |
+| 작업 기억과 기록이 한 폴더   | 빨리 바뀌는 문서가 대조 범위를 넓힘             | 작업이 끝난 뒤 남길 것과 정리할 것을 정함         |
+| 운영 방법이 템플릿 밖에 있음 | 템플릿만 받은 사람은 빈칸만 채우고 고리는 안 돎 | 동기화 지시와 판정 주체를 템플릿 곁에 적음        |
+
+요구사항의 중복은 템플릿에서 바로 보입니다.
+`plan.md`와 `findings.md`의 `Requirements` 절은 스펙의 요구사항을
+정리해 적으라고 안내합니다.[^fbpw-plan][^fbpw-findings]
+현재 단계도 `tasks.md`의 “Current Phase”와 단계별 표시, `progress.md`의
+단계 제목, 재개용 질문의 첫 답에 나뉘어 적힙니다.[^fbpw-tasks][^fbpw-progress]
+
+가장 큰 약점은 마지막 줄입니다.
+템플릿 저장소에는 템플릿만 있고, 언제 어긋남을
+찾는지와 누가 판정하는지는 없습니다.[^fbpw-repo]
+실행 순서와 에이전트 지시는 블로그 글이 설명하지만,[^wild-2]
+불일치를 찾고 판정하는 방법은 거기에도 없습니다.
+FBPW의 가치가 이 고리에 있으므로, 고리를 돌리는
+방법이 함께 전해져야 템플릿만 받은 사람도 같은 방식으로 쓸 수 있습니다.
+
+## 잘 돌고 있는지 보는 지표
+
+FBPW가 잘 돌고 있는지는 유지에 드는 양으로 봅니다.
+
+- 요구 하나를 바꿀 때 고쳐야 하는 파일의 수
+- 어긋남이 생겨서 발견되기까지 걸리는 시간
+- 판정을 기다리는 어긋남의 수가 기능 수와 함께 늘어나는 정도
+- 컨텍스트가 리셋된 뒤 재개에 성공하는 비율과 재개에 읽는 토큰 수
+
+## SDD와의 관계
+
+FBPW도 스펙을 먼저 쓴다는 점에서
+[Spec-Driven Development](../agentic-coding/spec-driven-development.md)의
+한 갈래입니다.
+[SDD 회의론 스레드](../agentic-coding/sdd-skeptic-thread.md)가
+든 일곱 가지 비판에 FBPW를 대면 세 갈래로 나뉩니다.
+
+| 갈래              | 비판                 | FBPW의 모습                                                         |
+| ----------------- | -------------------- | ------------------------------------------------------------------- |
+| 줄이거나 피함     | 컨텍스트 검색의 한계 | 참고 파일 목록과 코드베이스 구조를 미리 적어 둠                     |
+|                   | 구현의 구멍          | 테스트 결과 표와 인수 테스트가 완료의 근거를 남김                   |
+|                   | 규모가 커지면 둔화   | 어긋남을 생길 때마다 조정해 한꺼번에 쌓이지 않게 함                 |
+|                   | 억지 애자일          | 사용자 스토리 서식을 표기로만 쓰고 애자일 용어를 앞세우지 않음      |
+| 그대로 해당       | 중복                 | 요구사항과 단계 상태와 오류 기록이 여러 곳에 적힘                   |
+|                   | 관료주의             | 모든 기능이 같은 단계를 거침                                        |
+| 비용으로 받아들임 | 방대한 문서          | 문서가 코드보다 길지만 AI가 쓰고 고치므로 사람의 부담은 판정에 남음 |
+
+SDD 회의론은 스펙과 코드를 맞춰 두는 비용을 AI가
+해결해 줄 것이라는 기대가 SDD를 유행시켰고 현실은 달랐다고 봅니다.
+FBPW는 그 기대가 불일치를 찾아 맞추는 일에서는 이루어진다는 쪽의 사례입니다.
+보고된 SDD의 실패는 에이전트가 기존 노트를 무시하고 같은 클래스를 새로 만들거나,
+테스트 없이 검증을 완료로 표시한 경우처럼 어긋남을
+만들고도 알아채지 못한 경우였습니다.[^bockeler][^marmelab]
+FBPW는 어긋남이 생긴다는 것을 전제로 두고 그것을 찾는 일을 방법에 넣었습니다.
+
+스펙의 수명에 대해서는 두 가지 답이 있습니다.
+하나는 스펙을 만료시키고 지속할 사실을 스키마와 테스트로
+옮기는 퇴장이고,[^eisele-exit] 다른 하나는 기록을 살려 두고
+코드와 계속 맞추는 동기화입니다.
+퇴장은 유지 비용을 없애는 대신 이후의 의도를 잃고,
+동기화는 의도를 남기는 대신 고리를 계속 돌려야 합니다.
+FBPW는 동기화를 고른 방법입니다.
+
+## 관련 문서
+
+- [Planning with Files](../claude/planning-with-files.md):
+  FBPW가 많이 참고한 Claude Code 플러그인
+- [Spec-Driven Development](../agentic-coding/spec-driven-development.md)
+- [SDD 회의론 스레드](../agentic-coding/sdd-skeptic-thread.md)
+
+---
+
+[^wild-1]: 와일드 코딩, [File-based Planning Workflow 파트 1: 스펙과 계획으로 코딩 에이전트와 협업하기](https://wild-coding.com/blog/2026/02/20/file-based-planning-workflow-part-1), 2026-02-20
+
+[^wild-2]: 와일드 코딩, [File-based Planning Workflow 파트 2: 실행 기록으로 코딩 에이전트의 맥락을 유지하기](https://wild-coding.com/blog/2026/02/23/file-based-planning-workflow-part-2), 2026-02-23
+
+[^dallab]: 달랩, [기록이 남는 방식으로 AI와 함께 일하기](https://dal-lab.com/2026/01/23/file-based-planning-workflow/), 2026-01-23
+
+[^fbpw-repo]: GitHub, [ahastudio/file-based-planning-workflow](https://github.com/ahastudio/file-based-planning-workflow), 2026-12-11
+
+[^fbpw-spec]: GitHub, [templates/spec.md](https://github.com/ahastudio/file-based-planning-workflow/blob/main/templates/spec.md), 2026-12-11
+
+[^fbpw-plan]: GitHub, [templates/plan.md](https://github.com/ahastudio/file-based-planning-workflow/blob/main/templates/plan.md), 2026-12-11
+
+[^fbpw-tasks]: GitHub, [templates/tasks.md](https://github.com/ahastudio/file-based-planning-workflow/blob/main/templates/tasks.md), 2026-12-11
+
+[^fbpw-findings]: GitHub, [templates/findings.md](https://github.com/ahastudio/file-based-planning-workflow/blob/main/templates/findings.md), 2026-12-11
+
+[^fbpw-progress]: GitHub, [templates/progress.md](https://github.com/ahastudio/file-based-planning-workflow/blob/main/templates/progress.md), 2026-12-11
+
+[^c-consolidate]: GitHub, [Consolidate error logs into `findings.md` and simplify templates](https://github.com/ahastudio/file-based-planning-workflow/commit/b484d253f6561a1226b756f873186c045b54a5b4), 2026-02-16
+
+[^c-rename]: GitHub, [Rename manual test to acceptance test](https://github.com/ahastudio/file-based-planning-workflow/commit/3978e836196bca52095017606eea3a6d612a6824), 2026-11-04
+
+[^c-inplace]: GitHub, [Update test results in place](https://github.com/ahastudio/file-based-planning-workflow/commit/bc9d5698e14a17b6699906c8ab8573737cf1e3bc), 2026-11-30
+
+[^cal-commit]: GitHub, [Implement calendar app with React, TypeScript, and Tailwind CSS](https://github.com/ahastudio/CodingLife/commit/137ed1b8ebb8b92e2518a695d9818ff195a3327c), 2026-02-13
+
+[^cal-specs]: GitHub, [20260213/react/specs/calendar](https://github.com/ahastudio/CodingLife/tree/main/20260213/react/specs/calendar), 2026-12-11
+
+[^manus]: Manus, [Context Engineering for AI Agents: Lessons from Building Manus](https://manus.im/blog/Context-Engineering-for-AI-Agents-Lessons-from-Building-Manus), 2025-07-18
+
+[^bockeler]: Martin Fowler, [Understanding Spec-Driven-Development: Kiro, spec-kit, and Tessl](https://www.martinfowler.com/articles/exploring-gen-ai/sdd-3-tools.html), 2025-10-15
+
+[^kiro]: Kiro Docs, [Specs](https://kiro.dev/docs/specs/), 2026-12-11
+
+[^marmelab]: Marmelab, [Spec-Driven Development: The Waterfall Strikes Back](https://marmelab.com/blog/2025/11/12/spec-driven-development-waterfall-strikes-back.html), 2025-11-12
+
+[^eisele-exit]: O'Reilly Radar, [When AI Writes the Code, Specifications Need an Exit Strategy](https://www.oreilly.com/radar/when-ai-writes-the-code-specifications-need-an-exit-strategy/), 2026-08-17
