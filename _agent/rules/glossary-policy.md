@@ -15,6 +15,9 @@ them, and the same corrections had to be made again.
 
 - Before writing any document, heading, table cell, footnote or Korean chat
   message, look up every technical term and product vocabulary in the glossary. A listed row is binding.
+- A Korean form that carries bilingual notation (`한국어(English)` at first use)
+  keeps it in every document; the rule is `Bilingual Notation (병기)` in the
+  glossary. Never drop it and always add it where it is missing.
 - Any doubt, however small, becomes a row, in the same task and without asking:
   an unsettled English-or-Korean choice, a Korean word that could be read
   another way, a clipped or coined word, a
