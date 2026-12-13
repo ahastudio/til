@@ -26,7 +26,7 @@ probabilities = numpy.exp(logprobs)
 ```
 
 예시 이메일에 대한 결과는 Legitimate 0.031, Spam 0.084, Phishing 0.885다.
-글은 “그게 Jev다”라고 선언한 뒤, 이것을 System One 의사결정 모델이라 부르지 않았고, API를 부르지 않았고, 합성 데이터를 만들지 않았고, 결정과 확률을 보정하려고 RLCD(Reinforcement Learning for Calibrated Decisions)로 모델을 학습시키지도 않았지만, 선택지가 있는 프롬프트를 받아 확률을 내놓으니 분류기이고, 빠르고, 로컬에서 돌며, 데이터를 어디에도 보내지 않는다고 말한다.
+글은 “그게 Jev다”라고 선언한 뒤, 이것을 System One 의사결정 모델(decision model)이라 부르지 않았고, API를 부르지 않았고, 합성 데이터를 만들지 않았고, 결정과 확률을 보정하려고 RLCD(Reinforcement Learning for Calibrated Decisions)로 모델을 학습시키지도 않았지만, 선택지가 있는 프롬프트를 받아 확률을 내놓으니 분류기이고, 빠르고, 로컬에서 돌며, 데이터를 어디에도 보내지 않는다고 말한다.
 끝에는 이것이 패러디 글이라는 단서와 함께 더 완전한 공개 구현으로 OpenJev, openjev-sglang, DiffusionGemma 위의 OpenJev를 소개한다.
 
 ## 분석

@@ -14,7 +14,7 @@ mirroir-mcp는 MCP 클라이언트(Claude Code, Codex, Cursor, VS Code,
 Claude Desktop, Hermes, OpenClaw 등)가 macOS의 iPhone Mirroring 앱을
 통해 실제 아이폰을 보고 조작하게 하는 Swift 기반 MCP 서버이다.
 사이트의 문구는 에이전트가 진짜 아이폰을 쓰게 하라는 것이다.
-개발자 모드, Xcode, WebDriverAgent, 탈옥이 필요 없고
+개발자 모드, Xcode, WebDriverAgent, 탈옥(jailbreak)이 필요 없고
 아이폰에는 아무것도 설치하지 않는다고 한다.
 이름의 mirroir는 miroir의 옛 프랑스어 표기라고 README가 설명한다.
 저작권 표시는 Async-IO이다.

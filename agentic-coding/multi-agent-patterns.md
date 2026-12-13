@@ -383,7 +383,8 @@ Mythos 5가 자기들끼리 벤치마크 토너먼트를 만들어 승자에게 
 것](graph-engineering.md), [Ralph: PRD가 다 끝날 때까지 매번 새 컨텍스트로 도는
 자율 에이전트 루프](ralph.md), [Kiro Crew: 여러 에이전트를 병렬로 조율하는
 Amazon의 개발 오케스트레이션](../ai-tool/kiro-crew.md), [LLM Eval의 핵심은
-도구가 아니라 오류 분석이다](../llm/llm-evals.md), [오케스트레이터-서브에이전트
+도구가 아니라 오류 분석이다](../llm/llm-evals.md),
+[오케스트레이터-서브에이전트(orchestrator-subagent)
 병렬 처리와 병합 비교](orchestrator-subagent.md), [멀티 에이전트 조율 패턴 다섯
 가지](multi-agent-coordination-patterns.md)
 

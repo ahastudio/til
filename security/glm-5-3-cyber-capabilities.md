@@ -85,7 +85,7 @@ CharlieDigital은 Anthropic이 상장을 앞두고 중국 모델에 대한 규�
 ### 의도와 달리 GLM-5.3의 추천서로 읽힌다
 
 HN에서 가장 많이 반복된 반응은 이 글이 GLM-5.3의 무료 광고라는 것이었다.
-wg0은 악성코드에 감염된 노트북을 두고 Claude에 도움을 청했다가 첫 요청부터 거절당했고, 다급히 opencode에서 DeepSeek V4 Flash를 돌렸더니 역공학과 포렌식과 흔적 제거까지 다 해 줬다며, 이 글 덕분에 GLM 5.3도 괜찮다는 것을 알았다고 썼다[^wg0].
+wg0은 악성코드에 감염된 노트북을 두고 Claude에 도움을 청했다가 첫 요청부터 거절당했고, 다급히 opencode에서 DeepSeek V4 Flash를 돌렸더니 역공학(reverse engineering)과 포렌식과 흔적 제거까지 다 해 줬다며, 이 글 덕분에 GLM 5.3도 괜찮다는 것을 알았다고 썼다[^wg0].
 gravypod은 CAISI 대목을 이렇게 번역했다.
 직접 호스팅할 수 있는 무료 모델이 Anthropic보다 최대 4개월 뒤처질 뿐이고, Anthropic과 미국 정부가 그것을 확인했다는 것이다[^gravypod].
 

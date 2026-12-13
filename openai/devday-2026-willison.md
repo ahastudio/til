@@ -26,7 +26,7 @@ Altman은 Astra를 “가장 정렬된 모델”이라고 부르며 사용자가
 Dot에 맡길 수 있다고 했다.
 
 팀이 Dot과 협업하는 공간으로 ChatGPT Space가 소개되었다.
-Willison은 이것을 공유 아티팩트,
+Willison은 이것을 공유 아티팩트(artifact),
 혹은 Google Docs와 아티팩트 패턴의 결합처럼 보인다고 묘사했고,
 Notion 스타일의 슬래시 메뉴가 있다고 적었다.
 Holly Li의 라이브 데모에서는 “Dottie”라는 Dot이 응답하지 않아 “still checking”

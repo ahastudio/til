@@ -17,8 +17,8 @@ Cloud Manager는 EBS 고객이 Oracle Cloud로 옮겨 갈 때 쓰는 주된 도�
 Oracle의 EBS 제품 이사 Terri Noyes는 블로그에서
 Cloud Manager 24.1.1.1 업데이트를 알리며 “곧 있을
 Terraform 라이선스 변경 때문에” Terraform에서 OpenTofu로 바꿨다고 적었다.
-고객은 2024년 6월 30일까지 반드시 이 버전으로 올려야 하고,
-같은 릴리스에서 보안 수준과 지원 가능성을 위해 다른 구성 요소도 갱신했다고 한다.
+고객은 2024년 6월 30일까지 반드시 이 버전으로 올려야 하고, 같은 릴리스에서
+보안 수준(security level)과 지원 가능성을 위해 다른 구성 요소도 갱신했다고 한다.
 기사는 Cloud Manager가 Terraform 엔진 위에
 Oracle 이름을 씌운 도구로 보인다고 덧붙인다.
 

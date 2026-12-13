@@ -33,7 +33,7 @@ Microsoft AI(MAI)가 2026년 11월 17일 Ignite 2026에 맞춰 낸 발표 글이
 - 사이버 방어: 보안, 정렬, 격납이 2027년 이후 에이전트 개발의 최우선이라고 하고, 감시와 제어 에이전트가 살아 있는 시스템을 24시간 고쳐야 한다고 한다. MAI Cyber가 MDASH 스캔의 약 40%를 차지하고 MAI로 시작한 스캔의 90%가 계속 MAI를 쓴다. MAI Cyber 2 Flash의 출력 토큰 가격은 MAI Cyber 1.1 Flash보다 86% 낮다.
 - 코딩: MAI Code 2는 일상적 기업 코딩용이다. 네 벤치마크(DeepSWE 1.1, Terminal Bench 2.1, SWE-Atlas, FrontierCode v1.1)의 평균으로 위 수치를 냈고 기초 과학 연구나 매우 긴 에이전트 작업에는 아직 맞춰지지 않았다. 대시보드와 시각화에 맞춰졌고 프런트엔드 맹검 비교에서 개발자가 GPT-6 Sol보다 64% 선호했다. GitHub Copilot에서 쓸 수 있다. Flash는 설명, 국소 수정, 반복 같은 대량 작업용으로 GitHub Copilot과 Microsoft Foundry의 제한된 미리 보기에 있다.
 - 이미지와 전사: MAI Image 2.7은 텍스트 투 이미지에서 4위이고 Flash는 이미지 1,000장에 약 10달러이며 둘 다 Foundry에 있다. MAI Realtime 1은 첫 실시간 음성 대 음성 모델이라고 하며 MAI Labs에서 시험할 수 있다. Dragon Copilot Transcribe는 의사와 환자 대화의 100%를 전사하고 미국 의사의 3분의 1이 쓴다고 한다.
-- 의사결정 모델: 더 크고 비싼 모델이 필요할 때만 돌리게 하는 라우팅이다. Artificial Analysis 의사결정 지수에서 「Jev, Google, OpenAI」보다 앞서고 더 빠르고 싸다고 한다(글에 적힌 대로). 고객 4,000곳이 쓴다.
+- 의사결정 모델(decision model): 더 크고 비싼 모델이 필요할 때만 돌리게 하는 라우팅이다. Artificial Analysis 의사결정 지수에서 「Jev, Google, OpenAI」보다 앞서고 더 빠르고 싸다고 한다(글에 적힌 대로). 고객 4,000곳이 쓴다.
 - 맞춤: 고객이 자기 IP를 남의 모델에 넣기를 꺼리고 오픈 가중치는 신뢰 문제를 낳는다고 한다. AT&T가 5G 네트워크 운영 분석용 MAI 맞춤 모델을 만들어 GPT-6.1 Sol보다 50분의 1 비용으로 앞섰다고 한다. 새로 나온 MAI Licensed Weights는 고객이 프런티어 MAI 모델을 받아 선택적으로 자기 데이터로 맞춤하고 자기 Azure 환경에서 돌리며 접근과 데이터와 조정 결과를 통제하는 방식이다.
 
 마무리 문구는 「당신의 IQ. 당신의 에이전트. 당신의 가중치」이다. 글에 가용 시점, 별도 가격표, 벤치마크 점수표, 이름이 붙은 인용은 없다.
