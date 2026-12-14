@@ -20,7 +20,7 @@ README 맨 위가 가리키는 모델 페이지(Hugging Face와 ModelScope), 블
 마지막 푸시는 10월 14일이다.
 Hugging Face 모델은 다운로드 약 28만 회와 좋아요 3,714개를 보인다.
 블로그 발표문은
-[Qwen-Image 2.1 발표문](../llm/qwen-image-2-1.md)에 따로 정리했다.
+[Qwen-Image 2.1 발표문](qwen-image-2-1.md)에 따로 정리했다.
 
 ## 주요 기능
 

@@ -220,10 +220,10 @@ Unsloth의 다섯 하드웨어 단계는 정확도-메모리 절충을 제공하
 
 ## 참고
 
-- 관련 문서: [Qwen 3.8: 2.4조 파라미터 오픈웨이트 모델 출시 예고](../ai/qwen-3-8-2-4t-parameters.md), [Needle 2](needle.md)
+- 관련 문서: [Qwen 3.8: 2.4조 파라미터 오픈웨이트 모델 출시 예고](qwen-3-8-2-4t-parameters.md), [Needle 2](../llm/needle.md)
 
 ---
 
-[^ref-needle]: 14MB 바이너리로 작은 모델의 실행 하한을 내린 사례는 이 저장소의 [Needle 문서](needle.md)에 정리해 두었다.
+[^ref-needle]: 14MB 바이너리로 작은 모델의 실행 하한을 내린 사례는 이 저장소의 [Needle 문서](../llm/needle.md)에 정리해 두었다.
 [^ref-cactus]: 계층형 모델 배분과 조용한 실패, 굿하트의 법칙에 대한 논의는 이 저장소의 [관련 문서](../ai-tool/rtk.md)에 정리해 두었다.
 [^ref-xberg]: 코어에 여러 셸이 붙어 권력이 집중되는 구조에 대한 논의는 이 저장소의 [xberg 문서](../ai/xberg.md)에 정리해 두었다.

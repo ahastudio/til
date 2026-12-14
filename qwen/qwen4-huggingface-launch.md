@@ -4,6 +4,8 @@
 
 HN 토론: <https://news.ycombinator.com/item?id=50761391> (9점, 0개 댓글)
 
+GN 토론: <https://news.hada.io/topic?id=38356>
+
 ## 요약
 
 Hugging Face가 2026년 12월 4일에 블로그에 올린 글이다.
