@@ -2,6 +2,10 @@
 
 원문: [Radius](https://earendil.com/posts/radius/)
 
+HN 토론: <https://news.ycombinator.com/item?id=50853931> (321점, 226개 댓글)
+
+GN 토론: <https://news.hada.io/topic?id=38830>
+
 ## 요약
 
 Earendil이 2026년 12월 10일, 알파를 거친 Radius를 정식으로 내놓고
@@ -102,6 +106,29 @@ default라는 이름 뒤에서 모델을 바꾸면 사용자는 설정을 건드
 제공자 선정 기준과 데이터 취급, 장애 때의 동작은 다루지 않는다.
 엄선했다는 말만 있고 기준이 없어 조직이 도입을 판단하기 어렵다.
 
+### 무료 도구에 들어간 유료 서비스 홍보에 대한 반응
+
+HN에서 가장 큰 논점은 글의 내용보다 Pi 안에 들어간 Radius 홍보였다.
+akazantsev는 pi.dev 하네스에 이 서비스의 전체 화면 광고가 들어갔다고
+알리고,[^akazantsev] dnoberon은 터미널에 주입된 광고가
+서비스에 대한 호감을 키웠다고 비꼰다.[^dnoberon]
+반대로 perks_12는 무료로 유지보수되는 도구가 새 서비스를 짧게 알렸다는
+이유로 쏟아지는 비난이 과한 요구라고 본다.[^perks_12]
+Pi를 쓰는 eur0pa는 Pi가 작고 빠르며 로컬 모델을 쉽게 쓰게 해 주는 점이 좋아
+쓰는데, 실행하자마자 이 서비스 광고를 보고 복잡한 심정이 들었다고 한다.[^eur0pa]
+
+Earendil의 Armin(the_mitsuhiko)은 같은 스레드에서
+Radius가 자신들이 수익을 내기 위한 서비스이며
+지금은 토큰을 파는 것이 중심이고 더 늘릴 계획이라고 답한다.[^the_mitsuhiko]
+질문도 이어졌다.
+lemontheme은 Claude Max만큼 가치가 있고 외부 하네스를 허용하며
+요청이 중국 서버로 가지 않는다는 보장까지 있는 토큰 구독이
+마땅치 않다고 말한다.[^lemontheme]
+aktenlage는 Radius와 OpenRouter의 약관을 읽어 보니 건강, 가족, 금융처럼 민감한
+일에는 데이터 보존 없음을 보장하는 선택지가 필요하다고 요청한다.[^aktenlage]
+andrewmutz는 Claude Code, OpenCode,
+Codex 같은 기존 도구보다 Pi를 택할 이유를 묻는다.[^andrewmutz]
+
 ## 인사이트
 
 ### 하네스 제작사가 추론 중개자가 되는 흐름이다
@@ -123,3 +150,19 @@ Triagent 사례에서 에이전트 하나에 서비스 계정과 일일 예산�
 뒤의 모델을 바꿔 끼울 수 있으면 팀은 모델 교체를 쉽게 하지만,
 같은 default가 시점마다 다른 모델이 되어 결과를 비교하거나 재현하기 어려워진다.
 이는 글에 없는 해석이다.
+
+[^akazantsev]: <https://news.ycombinator.com/item?id=50854211>
+
+[^dnoberon]: <https://news.ycombinator.com/item?id=50854163>
+
+[^perks_12]: <https://news.ycombinator.com/item?id=50854343>
+
+[^eur0pa]: <https://news.ycombinator.com/item?id=50864112>
+
+[^the_mitsuhiko]: <https://news.ycombinator.com/item?id=50855598>
+
+[^lemontheme]: <https://news.ycombinator.com/item?id=50865094>
+
+[^aktenlage]: <https://news.ycombinator.com/item?id=50865409>
+
+[^andrewmutz]: <https://news.ycombinator.com/item?id=50854446>

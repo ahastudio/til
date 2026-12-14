@@ -2,7 +2,7 @@
 
 원문: [Local models are good enough now — alec potluri](https://www.potluria.com/blog/local-models-are-good-enough-now)
 
-HN 토론: <https://news.ycombinator.com/item?id=50783316> (516점, 406개 댓글)
+HN 토론: <https://news.ycombinator.com/item?id=50783316> (647점, 510개 댓글)
 
 GN 토론: <https://news.hada.io/topic?id=38472>
 
@@ -61,6 +61,15 @@ scheduler이며, 그는 vibe coding으로 직접 만들었다고 한다.
 때 퇴직 계좌 인출 벌금까지 감수하며 계약금을 마련하겠느냐고 묻는다.
 추가 설명에서 그는 자신의 작업 영역이 인프라 배포와 구성이 대부분이라고
 밝히고, 작업 영역은 사람마다 다르다고 덧붙인다.
+
+저자는 속도를 포기하는 대가도 분명히 적는다.
+호스팅 제공자 수준의 실시간 응답이나 수십 개의 병렬 세션은 기대하지 말아야 하며,
+병렬 에이전트 워크플로는 호스팅 제공자에게 유리한 방식이라고 지적한다.
+GPU 한 장으로 여러 세션을 동시에 돌릴 수 없으므로
+에이전트가 줄을 서서 GPU를 차례로 쓰게 하는 스케줄러가 필수이고,
+본인은 자신의 필요에 맞춰 직접 만들었다고 한다.
+글 끝의 덧붙임에서는 자신의 문제 영역이 인프라의 배포와
+구성이 대부분이며 사람마다 다를 수 있다고 밝힌다.
 
 ## 분석
 
@@ -191,6 +200,24 @@ enraged_camel은 HN에서 팀원 누구도
 병렬 실행이 불가능한 로컬 모델은 실제 업무에는
 만족스럽지 않을 것이라는 것이다.[^enraged_camel]
 
+### 임대와 구독 대비 경제성에 대한 반응
+
+HN에서 vb-8448은 GPU를 클라우드에서 빌리면 선불 비용 없이 더 빠르고
+제약도 적은데 왜 로컬 실행에 집착하느냐고 묻는다.[^vb-8448]
+zaptheimpaler는 로컬 모델을 쓸 이유가 프라이버시뿐이라고 본다.
+비용은 매일 토큰을 대량으로 태워야 맞고 하드웨어는 빠르게 감가되며,
+GLM-5.3이나 DS 4에 익숙하면 로컬 모델은 기대에 못 미쳐서
+신뢰하는 TEE 제공자를 통해 오픈 웨이트 모델을 쓴다고 한다.[^zaptheimpaler]
+PaulKeeble도 하드웨어 시장이 과열된 동안은 로컬의 경제성이 맞지 않고
+GPU 값을 갚으려면 수년간 상당한 사용량이 필요하다고 말한다.[^PaulKeeble]
+jasonpeacock은 쓸 만한 로컬 모델용 하드웨어가 3천 달러이고
+월 100달러 구독이면 회수에 2.5년이 걸리는데, 그사이 모델과 하드웨어가
+크게 바뀌므로 구독은 약정 없이 업그레이드를 받는 길이라고 본다.[^jasonpeacock]
+andai는 반년 전에 비슷한 “로컬 모델이 이제 쓸 만하다” 글이 올라왔고
+그때 전환점으로 꼽힌 모델이 Gemma 4 26B A4B였다는 점을 상기시킨다.[^andai]
+이 응답들은 저자가 말하는 헤지의 값을 로컬 하드웨어 구입이
+아니라 임대나 프라이버시 중심 제공자로도 얻을 수 있는지로 옮겨 놓는다.
+
 ## 인사이트
 
 ### 하드웨어 용량 단계와 모델 크기
@@ -251,3 +278,13 @@ piaste는 같은 댓글에서 컴퓨터를 켜면 LLM 도구가
 [^enraged_camel]: <https://news.ycombinator.com/item?id=50785451>
 
 [^codazoda]: <https://news.ycombinator.com/item?id=50786379>
+
+[^vb-8448]: <https://news.ycombinator.com/item?id=50784458>
+
+[^zaptheimpaler]: <https://news.ycombinator.com/item?id=50784134>
+
+[^PaulKeeble]: <https://news.ycombinator.com/item?id=50784695>
+
+[^jasonpeacock]: <https://news.ycombinator.com/item?id=50785070>
+
+[^andai]: <https://news.ycombinator.com/item?id=50784896>

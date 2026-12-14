@@ -61,7 +61,7 @@ Navier-Stokes를 풀고 Riemann 가설의 더 나은 경계를 찾는다는 기�
 움직이지 않는다고 답한다.
 
 이 글은 [Simon Willison이 로컬 모델로 같은 게임 알아맞히기 실험을 따라 한
-글](qwen-interpret-model-weights.md)에서도 인용된다.
+글](../qwen/qwen-interpret-model-weights.md)에서도 인용된다.
 Willison은 그 글에서 Goedecke가 Qwen 수정 사례를 사람 연구자의 절차로 풀어
 보였다는 점을 짚는다.
 이 문서는 그 글과 달리 Goedecke의 논거 자체를 따져 보는 데 초점을 둔다.
@@ -266,7 +266,7 @@ solyin이 지적한 오픈 웨이트와 오픈 소스의 구분은 여기서 더
 수준으로 나오면 위험은 줄어든다.
 반대로 Astra 같은 모델이 도구 없이도 대형 모델의 가중치를 수정할 수 있다는 것이
 보이면 위험은 커진다.
-앞의 [Qwen 문서](qwen-interpret-model-weights.md)가 다룬 로컬 모델 실험은 읽기
+앞의 [Qwen 문서](../qwen/qwen-interpret-model-weights.md)가 다룬 로컬 모델 실험은 읽기
 쪽 신호를 주지만 쓰기 쪽은 시험하지 않았다.
 
 ### 자명하다는 것과 초인적이라는 것은 같은 사전 지식을 두고 갈린다

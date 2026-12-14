@@ -244,6 +244,6 @@ Dogwood가 자신을 “런타임 검증”으로 표방한 것은 정확하지�
 
 [^ref-grok]: 에이전트를 자연어로 제약하는 마찰과 별도 모니터 에이전트 제안에 대한 논의는 이 저장소의 [Grok 4.6 문서](../llm/grok-4-6.md)에 정리해 두었다.
 [^ref-deepseek]: 에이전트 도구가 마크다운으로 모델에게 비는 것으로 결정론을 잃는다는 논의는 이 저장소의 [관련 문서](../ai-tool/deepseek-harness.md)에 정리해 두었다.
-[^ref-qwen]: 조용한 실패가 요란한 실패보다 위험하다는 논의는 이 저장소의 [관련 문서](../llm/qwen3-8-unsloth-1bit.md)에 정리해 두었다.
+[^ref-qwen]: 조용한 실패가 요란한 실패보다 위험하다는 논의는 이 저장소의 [관련 문서](../qwen/qwen3-8-unsloth-1bit.md)에 정리해 두었다.
 [^ref-ddb]: 에이전트의 반복 도구 호출에서 각 연산 지연이 누적된다는 논의는 이 저장소의 [관련 문서](../database/dynamodb-vector-search.md)에 정리해 두었다.
 [^ref-synergy]: 서로 다른 실패 유형을 내는 검증 수단의 조합이 필요하다는 논의는 이 저장소의 [관련 문서](../code-review/human-ai-synergy-code-review.md)에 정리해 두었다.

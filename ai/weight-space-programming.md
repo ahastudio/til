@@ -150,7 +150,7 @@ HN의 GuB-42는 Astra가 거부 응답을 지우는 abliteration과 같은 과�
 Sean Goedecke가 이 과정을 사람 연구자의 절차로 풀어 보인 내용은 [앞선
 문서](llms-not-superhuman-at-weights.md)에서 다루었고,
 같은 게임 맞히기 실험을 로컬 모델로 재현한 기록은 [다른
-문서](qwen-interpret-model-weights.md)에 있으므로 여기서는 반복하지 않는다.
+문서](../qwen/qwen-interpret-model-weights.md)에 있으므로 여기서는 반복하지 않는다.
 
 그렇다면 글의 새로움은 기법이 아니라 누가 그 기법에 도달했느냐에 있다.
 글은 Astra에게 방법을 알려 주지 않았는데도 Astra가 그 방법을 골랐다고 보고한다.

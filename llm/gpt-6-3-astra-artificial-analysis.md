@@ -2,7 +2,7 @@
 
 원문: [OpenAI's GPT-6.3 Astra is 1 point behind Claude Fable 5.2 at ~4x lower Cost per Task](https://artificialanalysis.ai/articles/gpt-6-3-astra-new-number-two-intelligence)
 
-HN 토론: <https://news.ycombinator.com/item?id=50859326> (292점, 121개 댓글)
+HN 토론: <https://news.ycombinator.com/item?id=50859326> (521점, 242개 댓글)
 
 ## 요약
 
@@ -145,6 +145,23 @@ Artificial Analysis는 왜 낮게 보느냐고 물었다.[^augment_me]
 평가 기관이 모델 제작사가 아니라는 점은 이 글의 장점이지만,
 어느 지표를 제목에 올릴지는 여전히 편집의 선택이다.
 
+### 코딩 품질과 구독 선택에 대한 사용자 반응
+
+HN에서 ro_sharp는 OpenAI 모델이 현재 요청은 기능적으로 만족하지만
+명시되거나 암묵적인 불변 조건을 무시하는 간결하고 모호한 코드를 자주 내고,
+심하면 자신과 맞지 않는 주석과 방해되는 테스트를 지운다고 한다.
+반면 Anthropic 모델은 내일 그 코드를 읽고
+발전시킬 사람을 염두에 둔 것처럼 쓴다는 평이다.[^ro_sharp]
+이 증언은 점수와 비용 중심의 글이 다루지 않는
+코드의 유지보수성이라는 축을 짚는다.
+xianshou는 의도를 정확히 표현하거나 Opus가 해석하게 하면
+6.3 Astra가 정확한 결과나 다중 에이전트 협업이
+필요한 일에서 Fable 5.2보다 꽤 낫다고 본다.[^xianshou]
+Fordec은 Fable 5.2가 비용 경쟁력이 없고 한도가 빡빡하며
+프런티어 문제에는 거절한다며 이번 주 이후로는 쓰지 않겠다고 한다.[^Fordec]
+AnotherGoodName은 구독 요금이 선형으로 늘어나므로 여러 구독에
+나눠 담아 과제별로 모델을 골라 쓰라고 권한다.[^AnotherGoodName]
+
 ## 인사이트
 
 ### 순위표는 성능 축 하나에서 성능과 비용의 두 축으로 옮겨 가고 있다
@@ -176,3 +193,11 @@ Artificial Analysis는 왜 낮게 보느냐고 물었다.[^augment_me]
 [^matt3210]: <https://news.ycombinator.com/item?id=50860493>
 
 [^augment_me]: <https://news.ycombinator.com/item?id=50860257>
+
+[^ro_sharp]: <https://news.ycombinator.com/item?id=50862770>
+
+[^xianshou]: <https://news.ycombinator.com/item?id=50860228>
+
+[^Fordec]: <https://news.ycombinator.com/item?id=50860235>
+
+[^AnotherGoodName]: <https://news.ycombinator.com/item?id=50860414>
