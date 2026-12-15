@@ -11,7 +11,7 @@ GN 토론: <https://news.hada.io/topic?id=35633>
 이 페이지는 Artificial Analysis(AA)의 모델 페이지로,
 2026년 10월에 출시된 오픈 웨이트 모델 DeepSeek V4.1 Flash
 1017의 최대 추론(Max) 판을 지능과 성능과 가격으로 분석한다.
-같은 모델의 모델 카드는 이 저장소의 `llm/deepseek-v4-1-flash-1017.md`가 다루고,
+같은 모델의 모델 카드는 이 저장소의 `deepseek/deepseek-v4-1-flash-1017.md`가 다루고,
 이 문서는 AA가 이 모델에 매긴 순위와 수치를 다룬다.
 
 페이지의 요약 카드는 네 가지 축을 보여 준다.

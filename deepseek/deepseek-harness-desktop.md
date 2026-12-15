@@ -19,7 +19,7 @@ DeepSeek Harness(`dsh`)는 DeepSeek AI가 만든 오픈소스 에이전트 하�
 2026년 10월 4일 기준 GitHub 스타는 약 24만 3천 개다.
 
 하네스 자체와 그 바탕인 Cordis의 “모든 것이 플러그인” 설계는 8월 개발자
-프리뷰 때 이 저장소의 `ai-tool/deepseek-harness.md`에 정리했다.
+프리뷰 때 이 저장소의 `deepseek/deepseek-harness.md`에 정리했다.
 이 문서는 그 위에 새로 얹힌 데스크톱 앱만 다룬다.
 나는 앱을 설치해 실행하지 않았다.
 아래 내용은 제품 페이지, 다운로드 페이지,
