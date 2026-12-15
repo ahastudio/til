@@ -1,8 +1,10 @@
 # HashiCorp CI 시스템 보안 사고
 
-원문: [HCSEC-2026-64 - Security Update Regarding HashiCorp CI Systems (Updated: December 9, 2026)](https://discuss.hashicorp.com/t/hcsec-2026-64-security-update-regarding-hashicorp-ci-systems-updated-december-9-2026/78844)
+원문: [HCSEC-2026-64 - Security Update Regarding HashiCorp CI Systems (Updated: December 15, 2026)](https://discuss.hashicorp.com/t/hcsec-2026-64-security-update-regarding-hashicorp-ci-systems-updated-december-14-2026/78844)
 
-HN 토론: <https://news.ycombinator.com/item?id=50807594> (798점, 346개 댓글)
+HN 토론: <https://news.ycombinator.com/item?id=50807594> (802점, 350개 댓글)
+
+HN 토론: <https://news.ycombinator.com/item?id=50825254> (509점, 198개 댓글)
 
 GN 토론: <https://news.hada.io/topic?id=38611>
 
@@ -11,7 +13,7 @@ GN 토론: <https://news.hada.io/topic?id=38691>
 ## 요약
 
 HashiCorp가 보안 공지 HCSEC-2026-64를 2026년 12월 7일에 내고
-12월 8일과 9일에 갱신했다.
+12월 8일, 9일, 11일, 14일, 15일에 갱신했다.
 12월 5일에 CI 시스템에서 악성 활동을 확인했고,
 그 뒤 조사에 들어가 확인된 활동을 차단하는 조치를 했다는 내용이다.
 조사 대상은 소프트웨어 빌드와 서명과 배포에 쓰이는 자격 증명에 무단 접근이
@@ -61,6 +63,45 @@ Terraform Registry 같은 공식 배포 경로에서 받고, 조사가 끝날 �
 provider와 다른 HashiCorp 소프트웨어의 자동 업그레이드를 피하라는 것이다.
 침해 지표는 IP 주소 세 개와 도메인 두 개가 12월 7일 공지에 올라 있다.
 
+12월 11일 갱신(UTC 18시 25분)은 12월 9일 공지가 알린 HCP Terraform 무단 접근에서
+소수의 고객이 영향을 받았고 해당 고객에게 직접 알렸다고 밝힌다.
+서비스는 보안 강화 작업을 하는 동안 계속 중단된 상태이며,
+조사는 진행 중이라고 한다.
+
+12월 14일 갱신(UTC 19시 31분)은 서비스 복구를 준비 중이며
+미국 동부 시각 12월 14일 월요일 오후 8시까지 재개를 예상한다고 알린다.
+중단 이후에는 고객이 자기 테넌트의 작업을 다시 켜야 하는 기능을 도입해,
+고객이 스스로 판단해 재개하게 한다고 한다.
+
+12월 15일 갱신(UTC 5시 33분)은 HCP Terraform 서비스를 완전히 복구했고
+고객이 작업을 재개할 수 있다고 알린다.
+통제된 재개를 위해 모든 실행과 워크스페이스의 `auto-apply`를 꺼 두었고,
+고객은 로그인해서 자동 승인을 직접 다시 켜야 한다.
+조사를 위해 Standard와 Premium 등급 고객의
+감사 로그 보존 기간을 2026년 11월 26일분부터 포함하도록
+늘렸고, 이 연장은 12월 28일에 끝나 평소의 14일 보존으로 돌아간다.
+감사 로그는 감사 추적 API로 볼 수 있고, 문의는 IBM Support가 받는다.
+
+회사가 한 조치로는 HCP Terraform 환경의 모든 클라우드 접근 자격 증명과
+서비스 간 자격 증명, 소스 제어 관련 자격 증명, 내부 암호 키의 교체가 있다.
+HCP Terraform 서비스 사이의 네트워크 분리와 서비스 접근 정책과 신뢰 정책을
+고쳤고, 호스팅 인프라와 배포 인프라를 다시 구축했다.
+HashiCorp GitHub 조직의 모든 봇도 제거했다.
+
+12월 15일 갱신의 검증 결과는 12월 8일의 것을 넓힌다.
+서명 키 조사가 끝났고 키가 침해되었거나 유출된 증거는 없었다.
+릴리스 서명 활동은 12월 4일부터 12월 12일까지 검토했고
+무단으로 성공한 서명은 없었다.
+저장소 검토에서도 공개된 릴리스가 침해되었다는 증거는 없었다.
+Vault, Terraform, Packer, Boundary, Consul, Nomad, Vagrant, Terraform provider,
+Vault 자격 증명 엔진과 플러그인, 컨테이너 이미지, 배포 패키지를
+포함한 HashiCorp 공식 릴리스의 무결성 검증도 끝났고 진본으로 확인되었다.
+서드파티와 커뮤니티, 파트너 provider는
+CI와 서명 절차에 참여하지 않아 범위 밖이다.
+공식 배포 채널로는 releases.hashicorp.com과 Terraform Registry, Helm과
+이미지와 RPM과 APT 저장소, Homebrew tap, ECR Public Gallery, Red Hat 카탈로그,
+RubyGems와 NuGet 프로필 등을 점검했고 변조의 증거는 없었다고 한다.
+
 ## 분석
 
 ### 이 공지가 말하는 것과 말하지 않는 것
@@ -91,6 +132,16 @@ HashiCorp가 관리하는 provider와 플러그인을 먼저 안심시키는 순
 사실은 서비스 환경 쪽의 피해 범위가 아직 확정되지 않았음을 뜻한다.
 공지는 영향이 확인되는 고객에게만 알리겠다고 하므로,
 영향이 없다는 말은 확인된 범위에 한정된 서술이다.
+
+### 복구 뒤의 재개를 고객에게 맡기는 설계
+
+12월 14일과 15일 갱신은 복구를 서비스 재개로 끝내지 않는다.
+모든 `auto-apply`를 꺼 둔 채로 돌려주는 것은 복구 직후 자동으로
+돌아갈 실행이 의도하지 않은 변경을 만들 가능성을 막는 장치다.
+고객은 자신의 상태를 확인한 뒤에 자동 승인을 켜므로,
+서비스가 돌아온 시점과 고객의 작업이 다시 돌아가는 시점이 분리된다.
+감사 로그 보존 기간을 11월 26일분부터 늘린 것은 고객이 이번 사고와
+겹치는 기간의 활동을 스스로 살필 수 있게 하는 조치다.
 
 ### CI가 가진 권한의 크기
 
@@ -125,8 +176,22 @@ HN의 ijustlovemath는 로그와 모니터링 시스템이 함께 침해되면 �
 무엇에 접근했는지와 고객 데이터가 포함되는지를 말하지 않는다.
 HCP Terraform은 인프라 상태와 변수와 자격 증명을 다루는 서비스라서,
 이 환경의 침해는 소프트웨어 릴리스의 진본성과는 별개의 위험이다.
-공지는 영향이 확인되는 고객에게 알리겠다고 약속할 뿐 영향 여부를
-고객이 스스로 알아볼 방법이나 점검 지표를 제시하지 않는다.
+12월 11일 갱신은 소수의 고객이 영향을 받았다고만 밝히고
+어떤 종류의 접근이었는지는 적지 않는다.
+12월 15일 갱신이 감사 로그 보존 연장을 안내하면서
+고객이 점검할 수단은 생겼지만, 무엇을 찾아야 하는지를
+알려 주는 침해 지표는 HCP Terraform 쪽에 제시되지 않는다.
+복구 갱신은 모든 자격 증명을 교체했다고 하면서도 어느 자격 증명이 노출되었는지,
+공격자가 환경 안에서 무엇을 했는지를 설명하지 않는다.
+HN의 mnahkies는 공지가 게시된 산출물의 공급망 위험에
+집중할 뿐 Terraform 변수에 저장한 비밀 값이나 OIDC 신뢰 연결이
+위험한지는 분명히 하지 않는다고 지적했다.[^mnahkies]
+Jn2G3Np8은 사고가 분명해질 때까지 HCP Terraform의 모든 OIDC 요청을
+거부하는 정책을 걸었고,[^Jn2G3Np8] pkaeding은 TFC가 간접적으로
+접근하던 대상의 권한을 회수하고 감사 로그를 훑었다고 했다.[^pkaeding]
+restlessmodem0은 Azure 환경의 높은 권한 비밀 값이 HCP에 있었다가 이제 교체했다고
+했고, 동적 공급자 자격 증명도 인프라 자체가
+침해되면 도움이 되지 않을 것이라고 보았다.[^restlessmodem0]
 서드파티 provider를 범위 밖으로 둔 문장도 책임의 경계를 긋는 서술이며,
 해당 provider를 쓰는 고객의 위험 평가를 대신해 주지 않는다.
 
@@ -138,10 +203,23 @@ AaronM은 대기업이 3일 만에 공개했고 일부는 다른 보안 업체�
 조사 중 정보를 얼마나 일찍 공개해야 하는지는 각 조직의 판단이 갈리는 문제이지만,
 그 사이 사용자는 위험 여부를 모른 채 자동 업그레이드를 계속 돌렸을 수 있다.
 
+### 사고 기간의 소통이 비어 있었다는 반응
+
+12월 9일 이후 사용자의 눈에는 서비스가 닫혀 있고 설명이 없는 상태가 이어졌다.
+gp는 소통이 없었고 서비스가 완전히 침해된 것으로
+짐작해 Terraform Cloud에서 떠나는 작업으로 하루를 썼다고 했다.[^gp]
+_rwo는 12월 7일에는 침해된 것이 없다고 했다가 9일에 앱이 닫혔고 10일에는
+침묵이어서 자격 증명을 모두 교체하며 상태 복구를 걱정한다고 적었다.[^rwo]
+rzz3은 공지의 표현이 책임을 피하려는 듯 돌려 말하는 것 같다고
+느꼈고, chippiewill은 변호사와 포렌식 업체가 말을
+제한하는 것일 것이라고 답했다.[^rzz3][^chippiewill]
+12월 11일 갱신이 소수 고객의 영향을 알리기까지 이틀이
+걸렸다는 점은 이 반응의 배경으로 읽을 수 있다.
+
 ### 사고 배경에 대한 설명이 없다
 
-공지는 어떻게 CI에 침입했는지,
-어느 시점에서 악성 활동이 시작되었는지를 밝히지 않는다.
+공지는 어떻게 CI에 침입했는지, 어느 시점에서 악성 활동이
+시작되었는지를 12월 15일 갱신까지도 밝히지 않는다.
 침해 지표는 있지만 공격 경로가 없으면
 같은 구조의 다른 조직이 스스로 점검할 단서가 부족하다.
 jph는 HashiCorp가 문제가 생길 때 기술적 공시를 잘해 온 점을 높이 평가한다고
@@ -188,6 +266,23 @@ HCP Terraform을 중단한다는 결정은 안전을 위한 조치이면서,
 그 서비스로 상태를 관리하던 조직의 배포를 멈추는 비용이기도 하다.
 같은 사고가 릴리스에서는 지연을, 서비스에서는 중단을 낳는다는
 차이를 도입 전에 가늠해 두는 쪽이 대응 계획에 도움이 된다.
+이번 중단은 12월 9일 공지로 알려진 뒤 12월 15일 복구까지 엿새가 걸렸고,
+복구 뒤에도 고객이 `auto-apply`를 다시 켜기 전까지는 자동 배포가 돌지 않는다.
+서비스형 상태 관리를 쓰는 조직은 이 기간에 수동 승인으로
+운영할 절차를 미리 정해 두어야 한다.
+
+### 상태 저장 위치가 위험의 크기를 정한다
+
+peterldowns는 HCP Terraform이 멈추자 어떤 apply도 돌릴 수 없어
+비상용 수작업 절차로 물러섰고, Vault는 AWS Secrets Manager로,
+Terraform Cloud는 Spacelift로 옮기겠다고 했다.[^peterldowns]
+e12e는 클라우드 서비스 대신 Postgres에 상태를 두고
+OpenTofu를 쓰고 있어서 영향이 없었다고 했다.[^e12e]
+cyberax는 상태 파일 자체가 싫어서 탐색 API로 현재 상태를 읽는
+설계를 바랐지만,[^cyberax] QGQBGdeZREunxLe는 그런 호출은 비싸고
+제공자가 호출을 제한해 확장되지 않는다고 답했다.[^QGQBGdeZREunxLe]
+상태를 어디에 두고 누가 접근하게 하는지가 이번 사고에서
+고객이 입은 피해의 폭을 갈랐다.
 
 ### 의존 관계의 신뢰는 사용자 쪽에서 낮출 수 있다
 
@@ -210,3 +305,15 @@ CI와 서명 위험이 따라오므로 이동만으로 문제가 풀리지는 �
 [^smashandgrab]: <https://news.ycombinator.com/item?id=50808910>
 [^colek42]: <https://news.ycombinator.com/item?id=50808530>
 [^InsidiousWombat]: <https://news.ycombinator.com/item?id=50808327>
+[^mnahkies]: <https://news.ycombinator.com/item?id=50827579>
+[^Jn2G3Np8]: <https://news.ycombinator.com/item?id=50828348>
+[^pkaeding]: <https://news.ycombinator.com/item?id=50829892>
+[^restlessmodem0]: <https://news.ycombinator.com/item?id=50826679>
+[^gp]: <https://news.ycombinator.com/item?id=50828901>
+[^rwo]: <https://news.ycombinator.com/item?id=50836436>
+[^rzz3]: <https://news.ycombinator.com/item?id=50827586>
+[^chippiewill]: <https://news.ycombinator.com/item?id=50829280>
+[^peterldowns]: <https://news.ycombinator.com/item?id=50828750>
+[^e12e]: <https://news.ycombinator.com/item?id=50826953>
+[^cyberax]: <https://news.ycombinator.com/item?id=50829365>
+[^QGQBGdeZREunxLe]: <https://news.ycombinator.com/item?id=50829493>

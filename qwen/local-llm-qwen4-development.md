@@ -16,7 +16,7 @@ Claude나 Copilot 같은 외부 서비스를 버리고 AI를 자기 컴퓨터에
 
 실험은 2026년 12월 4일에 나온 Qwen4 35B A3B로 했다.
 350억 개 파라미터 중 요청마다 30억 개만 활성화되는 모델이다.
-저자는 VS Code에서 Copilot을 LLM 라우터이자 하네스(harness)로 쓰고,
+저자는 VS Code에서 Copilot을 LLM 라우터(LLM router)이자 하네스(harness)로 쓰고,
 Copilot의 “auto”가 모델을 골라 주면 10% 할인이 적용되어 월 비용이
 Claude만 쓸 때 예상하는 500달러 대신 200달러가 된다고 설명한다.
 자신의 작업 방식이 안정되어 최고 성능 모델이 필요 없고,
