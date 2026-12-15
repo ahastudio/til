@@ -242,7 +242,7 @@ Intelligence Index의 순위는 모델을 한 축에 줄 세우지만, 실무의
 
 ## 참고
 
-- 관련 문서: [Grok 4.5 출시](../ai/grok-4-5-launch.md), [코드 리뷰에서 AI는 지적하고 사람은 이해시킨다](../code-review/human-ai-synergy-code-review.md), [DeepSeek Harness: 모든 것이 플러그인인 에이전트 하네스](../ai-tool/deepseek-harness.md)
+- 관련 문서: [Grok 4.5 출시](../ai/grok-4-5-launch.md), [코드 리뷰에서 AI는 지적하고 사람은 이해시킨다](../code-review/human-ai-synergy-code-review.md), [DeepSeek Harness: 모든 것이 플러그인인 에이전트 하네스](../deepseek/deepseek-harness.md)
 
 ---
 

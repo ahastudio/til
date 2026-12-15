@@ -229,7 +229,7 @@ Codex 데스크톱 앱은 후자를 택했고, ChatGPT와 Work까지 묶어 “�
 
 ## 참고
 
-- 관련 문서: [DeepSeek Harness: 모든 것이 플러그인인 에이전트 하네스](../ai-tool/deepseek-harness.md), [DeltaDB: 대화가 소스가 되는 버전 관리](../agentic-coding/deltadb-conversation-as-source.md)
+- 관련 문서: [DeepSeek Harness: 모든 것이 플러그인인 에이전트 하네스](../deepseek/deepseek-harness.md), [DeltaDB: 대화가 소스가 되는 버전 관리](../agentic-coding/deltadb-conversation-as-source.md)
 
 ---
 

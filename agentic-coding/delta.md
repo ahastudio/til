@@ -250,7 +250,7 @@ Delta는 후자를 택했고, 그 선택은 `theappsecguy`와 `Sha1rholder`가 �
 
 ## 참고
 
-- 관련 문서: [DeltaDB: 대화가 소스가 되는 버전 관리](deltadb-conversation-as-source.md), [DeepSeek Harness: 모든 것이 플러그인인 에이전트 하네스](../ai-tool/deepseek-harness.md)
+- 관련 문서: [DeltaDB: 대화가 소스가 되는 버전 관리](deltadb-conversation-as-source.md), [DeepSeek Harness: 모든 것이 플러그인인 에이전트 하네스](../deepseek/deepseek-harness.md)
 
 ---
 

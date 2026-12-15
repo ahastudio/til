@@ -269,5 +269,5 @@ Meow의 비전이 실현되려면 “에이전트가 연 계좌 뒤의 책임지
 [^ref-loop]: 사람이 실시간에 없는 능동적 루프의 자율성에 대한 논의는 이 저장소의 [실무 루프 엔지니어링 문서](../agentic-coding/practical-loop-engineering.md)에 정리해 두었다.
 [^ref-opus]: 모델이 모호함 앞에서 대담하게 가정한다는 논의는 이 저장소의 [Opus 5 문서](../llm/opus-5-feels-worse.md)에 정리해 두었다.
 [^ref-middle]: 되돌릴 수 없는 결정이 쌓이는 위험에 대한 논의는 이 저장소의 [관련 문서](../agentic-coding/middle-class-engineering.md)에 정리해 두었다.
-[^ref-harness]: 되돌릴 수 있는 이펙트만 자율에 맡기고 되돌릴 수 없는 것은 사람이 게이트한다는 논의는 이 저장소의 [DeepSeek Harness 문서](../ai-tool/deepseek-harness.md)에 정리해 두었다.
+[^ref-harness]: 되돌릴 수 있는 이펙트만 자율에 맡기고 되돌릴 수 없는 것은 사람이 게이트한다는 논의는 이 저장소의 [DeepSeek Harness 문서](../deepseek/deepseek-harness.md)에 정리해 두었다.
 [^ref-watermark]: 시스템이 복잡해질수록 책임이 분산되고 권력이 집중된다는 논의는 이 저장소의 [워터마킹 문서](../llm/text-watermarking.md)에 정리해 두었다.

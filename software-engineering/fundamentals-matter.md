@@ -262,7 +262,7 @@ erichocean이 그린 극단적 시나리오 — ASI가 명세를 받아 검증�
 [^ref-bwsn]: 판단은 싸지지 않았고 생성이 싸지면 검증이 병목이 된다는 논의는 이 저장소의 [넓게 만들고 좁게 출하하라 문서](../agentic-coding/build-wide-ship-narrow.md)에 정리해 두었다.
 [^ref-synergy]: AI가 기계적 절반을 자동화하고 판단이 병목으로 남는다는 논의는 이 저장소의 [관련 문서](../code-review/human-ai-synergy-code-review.md)에 정리해 두었다.
 [^ref-knowledge]: 모델이 압축된 지식이고 추론과 지식을 분리하려는 논의는 이 저장소의 [knowledge-for-reasoning 문서](../llm/knowledge-for-reasoning.md)에 정리해 두었다.
-[^ref-harness]: 하네스가 검증 가능한 피드백을 공급한다는 논의는 이 저장소의 [DeepSeek Harness 문서](../ai-tool/deepseek-harness.md)에 정리해 두었다.
+[^ref-harness]: 하네스가 검증 가능한 피드백을 공급한다는 논의는 이 저장소의 [DeepSeek Harness 문서](../deepseek/deepseek-harness.md)에 정리해 두었다.
 [^ref-token]: 신뢰할 수 없는 추론 경로가 코드 실행 통로가 된다는 논의는 이 저장소의 [token-brokers 문서](../security/token-brokers.md)에 정리해 두었다.
 [^ref-writing]: 매끄러운 글이 AI 생성으로 의심받아 진정성 입증이 새 노동이 되고 검사가 서명으로 옮겨간다는 논의는 이 저장소의 [do-your-own-writing 문서](../writing/do-your-own-writing.md)와 [ai-disclosure-paradox 문서](../writing/ai-disclosure-paradox.md)에 정리해 두었다.
 [^Alien1Being]: <https://news.ycombinator.com/item?id=49317807>

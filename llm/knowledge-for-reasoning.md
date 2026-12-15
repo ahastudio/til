@@ -273,12 +273,12 @@ Swift, 5B의 GIS, 5B의 프런트엔드 지식을 더하고, 전자부품을 조
 
 ## 참고
 
-- 관련 문서: [AI는 수학자를 앞선 게 아니라 더 잘 기억하는 것이다](../ai/working-memory-advantage.md), [Needle: 작은 모델에 도구 호출로 지식을 공급하기](needle.md), [DeepSeek Harness](../ai-tool/deepseek-harness.md), [GLM-5.3](glm-5-3.md), [AI에게 글쓰기를 맡기지 마라](../writing/do-your-own-writing.md)
+- 관련 문서: [AI는 수학자를 앞선 게 아니라 더 잘 기억하는 것이다](../ai/working-memory-advantage.md), [Needle: 작은 모델에 도구 호출로 지식을 공급하기](needle.md), [DeepSeek Harness](../deepseek/deepseek-harness.md), [GLM-5.3](glm-5-3.md), [AI에게 글쓰기를 맡기지 마라](../writing/do-your-own-writing.md)
 
 ---
 
 [^ref-wm]: AI의 이점이 외부화된 기억이고 종이·계산기·LLM으로 이어지는 외부 기억의 계보에 대한 논의는 이 저장소의 [working-memory-advantage 문서](../ai/working-memory-advantage.md)에 정리해 두었다.
-[^ref-harness]: 되돌릴 수 있는 이펙트를 하네스가 공급하고 가치가 모델에서 하네스로 이동한다는 논의는 이 저장소의 [DeepSeek Harness 문서](../ai-tool/deepseek-harness.md)에 정리해 두었다.
+[^ref-harness]: 되돌릴 수 있는 이펙트를 하네스가 공급하고 가치가 모델에서 하네스로 이동한다는 논의는 이 저장소의 [DeepSeek Harness 문서](../deepseek/deepseek-harness.md)에 정리해 두었다.
 [^ref-mcp]: 상태를 가중치·컨텍스트가 아니라 외부에 명시적으로 둔다는 논의는 이 저장소의 [MCP 2026-07-28 문서](../mcp/mcp-2026-07-28-spec.md)에 정리해 두었다.
 [^ref-needle]: 도구 호출로 작은 모델에 지식을 공급하는 접근에 대한 논의는 이 저장소의 [Needle 문서](needle.md)에 정리해 두었다.
 [^ref-writing]: AI로 쓴 글이 그 주장의 진정성을 훼손한다는 논의는 이 저장소의 [do-your-own-writing 문서](../writing/do-your-own-writing.md)에 정리해 두었다.

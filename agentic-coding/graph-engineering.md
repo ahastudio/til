@@ -265,5 +265,5 @@ loop engineering은 반복을, graph engineering은 조율을 강조하지만, �
 [^ref-ralph]: 자율성이 클수록 작업을 잘게 쪼개고 검증·격리해야 한다는 논의는 이 저장소의 [Ralph 문서](ralph.md)에 정리해 두었다.
 [^ref-bwsn]: 판단은 싸지지 않았다는 논의는 이 저장소의 [넓게 만들고 좁게 출하하라 문서](build-wide-ship-narrow.md)에 정리해 두었다.
 [^ref-synergy]: AI가 리뷰의 기계적 절반만 자동화한다는 논의는 이 저장소의 [관련 문서](../code-review/human-ai-synergy-code-review.md)에 정리해 두었다.
-[^ref-harness]: 확률적 대 결정론적, 되돌릴 수 있음 대 없음 같은 트레이드오프 축에 대한 논의는 이 저장소의 [DeepSeek Harness 문서](../ai-tool/deepseek-harness.md)에 정리해 두었다.
+[^ref-harness]: 확률적 대 결정론적, 되돌릴 수 있음 대 없음 같은 트레이드오프 축에 대한 논의는 이 저장소의 [DeepSeek Harness 문서](../deepseek/deepseek-harness.md)에 정리해 두었다.
 [^ref-celld]: 검증이 병목이 되고 신뢰가 희소해진다는 논의는 이 저장소의 [celld 문서](../distributed-system/celld.md)에 정리해 두었다.

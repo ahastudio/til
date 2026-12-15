@@ -247,7 +247,7 @@ Ryan Carson의 저장소가 2만 스타를 받은 것은 그가 최고의 코드
 
 [^ref-jolt]: 스타 수가 신뢰의 근거가 아니라는 논의는 이 저장소의 [Jolt 문서](../clojure/jolt.md)에 정리해 두었다.
 
-[^ref-harness]: 되돌릴 수 있는 이펙트와 무상태 실행에 대한 논의는 이 저장소의 [DeepSeek Harness 문서](../ai-tool/deepseek-harness.md)에 정리해 두었다.
+[^ref-harness]: 되돌릴 수 있는 이펙트와 무상태 실행에 대한 논의는 이 저장소의 [DeepSeek Harness 문서](../deepseek/deepseek-harness.md)에 정리해 두었다.
 
 [^ref-kiro]: 병렬 에이전트 오케스트레이션에 대한 논의는 이 저장소의 [Kiro Crew 문서](../ai-tool/kiro-crew.md)에 정리해 두었다.
 

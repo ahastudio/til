@@ -235,11 +235,11 @@ Agent Plugins의 값은 최신 혁신을 표준화하는 것이 아니라, 이�
 
 ## 참고
 
-- 관련 문서: [DeepSeek Harness: 모든 것이 플러그인인 에이전트 하네스](../ai-tool/deepseek-harness.md), [Dogwood: 도구 호출 이력을 검사해 AI 에이전트를 규제하는 시간 논리 정책 언어](../security/dogwood-agent-runtime-verification.md), [Kiro Crew: 여러 에이전트를 병렬로 조율하는 Amazon의 개발 오케스트레이션](../ai-tool/kiro-crew.md)
+- 관련 문서: [DeepSeek Harness: 모든 것이 플러그인인 에이전트 하네스](../deepseek/deepseek-harness.md), [Dogwood: 도구 호출 이력을 검사해 AI 에이전트를 규제하는 시간 논리 정책 언어](../security/dogwood-agent-runtime-verification.md), [Kiro Crew: 여러 에이전트를 병렬로 조율하는 Amazon의 개발 오케스트레이션](../ai-tool/kiro-crew.md)
 
 ---
 
-[^ref-deepseek]: “모든 것이 플러그인” 아키텍처와 플러그인 피로에 대한 논의는 이 저장소의 [DeepSeek Harness 문서](../ai-tool/deepseek-harness.md)에 정리해 두었다.
+[^ref-deepseek]: “모든 것이 플러그인” 아키텍처와 플러그인 피로에 대한 논의는 이 저장소의 [DeepSeek Harness 문서](../deepseek/deepseek-harness.md)에 정리해 두었다.
 [^ref-dogwood]: 도구 호출 경계에서 에이전트를 통제하는 접근에 대한 논의는 이 저장소의 [Dogwood 문서](../security/dogwood-agent-runtime-verification.md)에 정리해 두었다.
 [^ref-sdui]: 표준화됐지만 각 렌더러의 실행이 다르면 이식성이 명목뿐이라는 논의는 이 저장소의 [관련 문서](../architecture/csmets-server-driven-ui.md)에 정리해 두었다.
 [^ref-grok]: 모델이 수렴하면 경쟁이 인프라와 실행으로 이동한다는 논의는 이 저장소의 [Grok 4.6 문서](../llm/grok-4-6.md)에 정리해 두었다.

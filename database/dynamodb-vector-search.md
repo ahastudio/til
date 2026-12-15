@@ -227,12 +227,12 @@ DynamoDB가 검색 계층에서 이 자리를 노리는 것은, 에이전트 인
 
 ## 참고
 
-- 관련 문서: [DeepSeek Harness: 모든 것이 플러그인인 에이전트 하네스](../ai-tool/deepseek-harness.md), [지루한 기술을 비표준으로 쓴 대가: 16년 묵은 SQLite WAL-Reset 버그](../sqlite/wal-reset-bug.md)
+- 관련 문서: [DeepSeek Harness: 모든 것이 플러그인인 에이전트 하네스](../deepseek/deepseek-harness.md), [지루한 기술을 비표준으로 쓴 대가: 16년 묵은 SQLite WAL-Reset 버그](../sqlite/wal-reset-bug.md)
 
 ---
 
 [^ref-sqlite]: 기존 도구의 덜 알려진 기능을 깊이 파는 것이 새 컴포넌트 추가보다 견고하다는 논의와 비표준 경로의 비용에 대한 논의는 이 저장소의 [관련 문서](../sqlite/wal-reset-bug.md)에 정리해 두었다.
-[^ref-harness]: 에이전트 실행 환경의 재편에 대한 논의는 이 저장소의 [관련 문서](../ai-tool/deepseek-harness.md)에 정리해 두었다.
+[^ref-harness]: 에이전트 실행 환경의 재편에 대한 논의는 이 저장소의 [관련 문서](../deepseek/deepseek-harness.md)에 정리해 두었다.
 [^ref-sdui]: 주류 도구가 기능을 흡수하면 전문 제품이 “기능이지 제품이 아니다” 논쟁에 몰린다는 논의는 이 저장소의 [관련 문서](../architecture/sdui-necessary-evil.md)에 정리해 두었다.
 [^ref-qwen]: 평균 지표가 극단(꼬리)을 숨기는 문제에 대한 논의는 이 저장소의 [관련 문서](../qwen/qwen3-8-unsloth-1bit.md)에 정리해 두었다.
 [^ref-grok]: 에이전트가 오래 돌수록 개별 연산 비용이 누적된다는 논의는 이 저장소의 [Grok 4.6 문서](../llm/grok-4-6.md)에 정리해 두었다.

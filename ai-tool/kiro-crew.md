@@ -226,11 +226,11 @@ Kiro Crew의 사건 조사와 티켓 분류가 값을 내려면 그에 상응하
 
 ## 참고
 
-- 관련 문서: [DeepSeek Harness: 모든 것이 플러그인인 에이전트 하네스](deepseek-harness.md), [Dogwood: 도구 호출 이력을 검사해 AI 에이전트를 규제하는 시간 논리 정책 언어](../security/dogwood-agent-runtime-verification.md), [코드 리뷰에서 AI는 지적하고 사람은 이해시킨다](../code-review/human-ai-synergy-code-review.md)
+- 관련 문서: [DeepSeek Harness: 모든 것이 플러그인인 에이전트 하네스](../deepseek/deepseek-harness.md), [Dogwood: 도구 호출 이력을 검사해 AI 에이전트를 규제하는 시간 논리 정책 언어](../security/dogwood-agent-runtime-verification.md), [코드 리뷰에서 AI는 지적하고 사람은 이해시킨다](../code-review/human-ai-synergy-code-review.md)
 
 ---
 
-[^ref-deepseek]: 장기 실행 하네스와 추가 전용 세션 로그에 대한 논의는 이 저장소의 [DeepSeek Harness 문서](deepseek-harness.md)에 정리해 두었다.
+[^ref-deepseek]: 장기 실행 하네스와 추가 전용 세션 로그에 대한 논의는 이 저장소의 [DeepSeek Harness 문서](../deepseek/deepseek-harness.md)에 정리해 두었다.
 [^ref-jolt]: 초기 프로젝트의 스타 수가 신뢰의 근거가 아니라는 논의와 코어에 권력이 집중되는 구조에 대한 논의는 이 저장소의 [Jolt 문서](../clojure/jolt.md)에 정리해 두었다.
 [^ref-dogwood]: 도구 호출 경계에서 에이전트를 형식적으로 통제하는 접근에 대한 논의는 이 저장소의 [Dogwood 문서](../security/dogwood-agent-runtime-verification.md)에 정리해 두었다.
 [^ref-synergy]: 권한 없는 감독의 문제와 서로 다른 검증 수단의 조합, 자동 평가 기준의 필요에 대한 논의는 이 저장소의 [관련 문서](../code-review/human-ai-synergy-code-review.md)에 정리해 두었다.

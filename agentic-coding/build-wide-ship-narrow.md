@@ -265,7 +265,7 @@ AI가 “넓게 만들기”를 쉽게 할수록 코드베이스는 엔트로피
 ---
 
 [^ref-synergy]: AI가 리뷰의 기계적 절반을 자동화하고 판단이 병목으로 남는다는 논의는 이 저장소의 [관련 문서](../code-review/human-ai-synergy-code-review.md)에 정리해 두었다.
-[^ref-harness]: 되돌릴 수 있는 이펙트가 자율성과 실험을 가능하게 한다는 논의는 이 저장소의 [DeepSeek Harness 문서](../ai-tool/deepseek-harness.md)에 정리해 두었다.
+[^ref-harness]: 되돌릴 수 있는 이펙트가 자율성과 실험을 가능하게 한다는 논의는 이 저장소의 [DeepSeek Harness 문서](../deepseek/deepseek-harness.md)에 정리해 두었다.
 [^ref-middle]: 나쁜 결정을 푸는 동안 새 결정이 병합되는 위험에 대한 논의는 이 저장소의 [관련 문서](middle-class-engineering.md)에 정리해 두었다.
 [^ref-ralph]: 기억을 파일로 외부화하고 무상태로 반복하는 접근에 대한 논의는 이 저장소의 [Ralph 문서](ralph.md)에 정리해 두었다.
 [^ref-techdebt]: 복잡도가 임계점을 넘어 조직을 마비시킨다는 논의는 이 저장소의 [기술 부채 문서](../software-engineering/tech-debt-mess.md)에 정리해 두었다.
