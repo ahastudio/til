@@ -61,7 +61,7 @@ AST 매칭으로 차단하는 이 도구는, “판단”이 들어갈 자리가
 ## 스킬 설명도 같은 축 위에 있다: 무엇을 항상 로드하고 무엇을 지연시킬 것인가
 
 [GPT-6 Astra 시대에는 스킬과 지침을 다시 써야
-한다](../../agentic-coding/gpt-6-astra-skills-and-prompts.md)가
+한다](../../openai/gpt-6-astra-skills-and-prompts.md)가
 다루는 “스킬 설명은 짧아야 한다”는 조언도 같은 문제의 다른 얼굴이다.
 스킬이 많아지면 Codex가 설명을 강제로 줄이고, 그 결과 모든 스킬의
 선택 정확도가 함께 떨어진다 — 개별 작성자에게는 상세히 쓰는 것이
@@ -123,6 +123,6 @@ AST 매칭으로 차단하는 이 도구는, “판단”이 들어갈 자리가
 - [agentic-coding/sanglard-agent-md.md](../../agentic-coding/sanglard-agent-md.md)
 - [claude/new-rules-of-context-engineering-for-claude-5.md](../../claude/new-rules-of-context-engineering-for-claude-5.md)
 - [agentic-coding/destructive-command-guard.md](../../agentic-coding/destructive-command-guard.md)
-- [agentic-coding/gpt-6-astra-skills-and-prompts.md](../../agentic-coding/gpt-6-astra-skills-and-prompts.md)
+- [openai/gpt-6-astra-skills-and-prompts.md](../../openai/gpt-6-astra-skills-and-prompts.md)
 - [agentic-coding/learn-harness-engineering-lectures.md](../../agentic-coding/learn-harness-engineering-lectures.md)
 - [agentic-coding/solo-skills.md](../../agentic-coding/solo-skills.md)

@@ -329,7 +329,7 @@ HN의 vjvjvjvjghv는 테스트할 수 있는 코드를 LLM으로 만드는 것�
 반복될 것이다.
 좋은 하네스의 조건에는 무엇을 모델에 맡기지 않을지 정하는 능력도 들어가야 한다.
 `agentic-coding/software-after-ai-harness-era.md`와
-`agentic-coding/gpt-6-astra-harness-is-the-product.md`도 하네스를
+`openai/gpt-6-astra-harness-is-the-product.md`도 하네스를
 제품의 중심에 두는 근접 사례다.
 
 ---

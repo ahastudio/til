@@ -315,7 +315,7 @@ MCP는 목록을 선불로 주고 직접 호출은 사용할 때마다 명세를
 
 [^23]: [Lessons from Building Claude Code: How We Use Skills](../claude/lessons-from-building-claude-code-skills.md)의 「파일 시스템 & 점진적 공개를 활용하라」.
 
-[^24]: [GPT-6 Astra 시대에는 스킬과 지침을 다시 써야 한다](../agentic-coding/gpt-6-astra-skills-and-prompts.md).
+[^24]: [GPT-6 Astra 시대에는 스킬과 지침을 다시 써야 한다](../openai/gpt-6-astra-skills-and-prompts.md).
 
 [^25]: [Claude Skills 2.0 완전 분석](../claude/claude-skills-2.0.md)의 「약점 및 한계」, [Claude Skills 제작 완전 가이드](../claude/claude-skills-guide.md)의 「description이 Skill의 성패를 결정한다」.
 

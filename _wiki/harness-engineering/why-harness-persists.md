@@ -10,7 +10,7 @@
 ## 같은 모델, 하네스만 바꿔 45%p 차이
 
 [GPT-6 Astra가 증명한 것은 모델이 아니라
-하네스다](../../agentic-coding/gpt-6-astra-harness-is-the-product.md)가
+하네스다](../../openai/gpt-6-astra-harness-is-the-product.md)가
 가장 극적인 반증이다. ARC Prize는 동일한 GPT-6 Astra를 공급자 중립
 표준 하네스(고강도 추론, 54.8%)와 OpenAI 네이티브 어댑터 하네스(같은
 설정, 99.9%)로 각각 시험했다. 모델은 전혀 바뀌지 않았는데 45.1%p가
@@ -103,7 +103,7 @@ smell”](../../claude/fable-5-big-model-smell.md)은 이 논쟁에 방법론적
 
 ## 출처
 
-- [agentic-coding/gpt-6-astra-harness-is-the-product.md](../../agentic-coding/gpt-6-astra-harness-is-the-product.md)
+- [openai/gpt-6-astra-harness-is-the-product.md](../../openai/gpt-6-astra-harness-is-the-product.md)
 - [agentic-coding/harness-design-long-running-apps.md](../../agentic-coding/harness-design-long-running-apps.md)
 - [agentic-coding/learn-harness-engineering-lectures.md](../../agentic-coding/learn-harness-engineering-lectures.md)
 - [agentic-coding/what-is-a-harness.md](../../agentic-coding/what-is-a-harness.md)
