@@ -1,7 +1,7 @@
 import sys,re,unicodedata
 MAXW=80; MINW=24
 def W(s): return sum(2 if unicodedata.east_asian_width(c) in 'WF' else 1 for c in s)
-EX=re.compile(r'^(\||\[\^|<|#|원문:|트윗:|HN 토론:|Lobste\.rs 토론:|GN 토론:|Show GN:|Show HN:|영상:|논문:|---|>|\s*([-*]|\d+\.)\s|\s|!\[)')
+EX=re.compile(r'^(\||\[\^|<|#|원문:|영문판:|트윗:|HN 토론:|Lobste\.rs 토론:|GN 토론:|Show GN:|Show HN:|영상:|논문:|---|>|\s*([-*]|\d+\.)\s|\s|!\[)')
 END=re.compile(r'(?:[.?!:][”’)\]]*(?:\[\^[^\]]+\])*|[.?!][”’)\]]*)$')
 def masked(l):
     m=[False]*len(l); bt=False; br=0; pr=0

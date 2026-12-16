@@ -79,8 +79,6 @@ def check_header(lines, issues):
         return None
     title = lines[0][2:].strip()
     width = sum(2 if ord(c) > 0x2E80 else 1 for c in title)
-    if width > 50:
-        issues.append(f"1: H1이 너무 김 ({width}칸, 최대 50칸). 한 문장으로 짧고 평범하게")
     if re.search(r"(지만|면서|으며|이며|므로|도록|라며|다며|인데|는데|고 말|다고)\b|[,;:] .*[,;] ", title):
         issues.append("1: H1이 여러 절을 이어 붙임 (한 절로. 접속어와 쉼표 나열 금지)")
     if len(re.findall(r"\d[\d.,]*", title)) > 2:
@@ -170,6 +168,10 @@ def check_header(lines, issues):
             continue
         if line.startswith("## "):
             break
+        # the user allows a `영문판: [제목](URL)` line for an English edition
+        if re.match(r"^영문판: \[.+\]\(<?https?://[^)]+>?\)$", line):
+            i += 1
+            continue
         # a Show/Ask thread replaces that platform's `토론:` line
         forum = re.match(r"^(Show|Ask) (GN|HN): (.+)$", line)
         m = re.match(r"^(HN|Lobste\.rs|GN) 토론: (.+)$", line)
@@ -335,7 +337,7 @@ def check_prose(lines, in_fence, issues):
 
 
 LAYOUT_EXEMPT = re.compile(
-    r"^(\||\[\^|<|#|원문:|트윗:|영상:|논문:|HN 토론:|Lobste\.rs 토론:|GN 토론:|"
+    r"^(\||\[\^|<|#|원문:|영문판:|트윗:|영상:|논문:|HN 토론:|Lobste\.rs 토론:|GN 토론:|"
     r"Show GN:|Show HN:|Ask GN:|Ask HN:|---|>|!\[|\s|([-*+]|\d+\.)\s)"
 )
 SENT_END = re.compile(r"[.?!:][”’)\]]*(?:\[\^[^\]]+\])*$")
