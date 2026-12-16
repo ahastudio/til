@@ -2,7 +2,7 @@
 
 논문: [The abc conjecture](https://github.com/openai/math/blob/main/preprints/The-abc-conjecture-December-11-2026/paper.pdf)
 
-HN 토론: <https://news.ycombinator.com/item?id=50867875> (619점, 579개 댓글)
+HN 토론: <https://news.ycombinator.com/item?id=50867875> (634점, 598개 댓글)
 
 GN 토론: <https://news.hada.io/topic?id=38865>
 

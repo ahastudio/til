@@ -41,7 +41,7 @@ Ebitengine 기여로 Google Open Source Peer Bonus를 2023년과 2024년에 연�
 | 커뮤니티             | Discord, Gophers Slack, GitHub Discussions, Reddit   |
 
 문서 사이트는 영어, 일본어, 중국어로 제공된다.
-투어(Tour)는 아직 작성 중(WIP)이라고 표시되어 있고,
+투어(Tour)는 아직 WIP(work in progress)라고 표시되어 있고,
 문서는 설치, 플랫폼별 안내(모바일, WebAssembly, Steam), 기능표, 셰이더,
 릴리스 노트, 치트시트, 성능 팁, 렌더링 구현 설명으로 이루어진다.
 

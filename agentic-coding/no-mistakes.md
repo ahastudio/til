@@ -210,7 +210,7 @@ Git 원격의 “미들웨어 레이어”라는 새로운 개념이 성립할 �
 
 “빠르게 실험하고 PR에서 논의한다”는 팀 문화는
 no-mistakes의 “클린하게 만든 다음 푸시한다”는 철학과 충돌한다.
-WIP(Work in Progress) PR, draft PR, 탐색적 커밋을 적극적으로 활용하는 팀에서
+WIP(work in progress) PR, draft PR, 탐색적 커밋을 적극적으로 활용하는 팀에서
 모든 푸시에 full 파이프라인을 실행하는 것은 오버헤드가 될 수 있다.
 
 no-mistakes가 가장 잘 작동하는 환경은
