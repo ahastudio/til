@@ -10,6 +10,9 @@ GN 토론: <https://news.hada.io/topic?id=35524>
 
 ## 소개
 
+9월 발표와 1214 갱신을 포함한 전체 흐름은
+[DeepSeek-V4.1-Flash 문서](deepseek-v4-1-flash.md)에 정리했다.
+
 DeepSeek-V4.1-Flash-1017은 DeepSeek가
 2026년 10월 17일 Hugging Face에 올린 모델 카드다.
 카드는 이 모델을 DeepSeek-V4.1-Flash의 마이너 업데이트라고 소개하면서도,

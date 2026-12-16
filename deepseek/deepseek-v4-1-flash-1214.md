@@ -4,11 +4,18 @@
 
 영문판: [DeepSeek-V4.1-Flash-1214 Update | DeepSeek API Docs](https://api-docs.deepseek.com/updates/)
 
-HN 토론: <https://news.ycombinator.com/item?id=50889013> (2031점, 874개 댓글)
+HN 토론: <https://news.ycombinator.com/item?id=50889013> (2326점, 997개 댓글)
+
+HN 토론: <https://news.ycombinator.com/item?id=50890044> (186점, 79개 댓글)
+
+HN 토론: <https://news.ycombinator.com/item?id=50888693> (79점, 18개 댓글)
 
 GN 토론: <https://news.hada.io/topic?id=38984>
 
 ## 소개
+
+9월 발표와 1017 갱신을 포함한 전체 흐름은
+[DeepSeek-V4.1-Flash 문서](deepseek-v4-1-flash.md)에 정리했다.
 
 DeepSeek은 2026년 12월 14일자 변경 기록에서 DeepSeek V4.1 Flash를
 DeepSeek-V4.1-Flash-1214로 갱신했다고 알린다.
@@ -92,8 +99,7 @@ small_model은 코드 분석 과제에서 GPT-6.3 Astra와
 dev0p도 점수만 나열한 표는 인상적이지 않고
 비용을 함께 봐야 한다고 지적했다.[^dev0p]
 irthomasthomas는 SWE-sweep에서 이 모델이 13.1%로 GPT-6.2 Sol(11.6%)과
-Claude Opus 5.5(3.6%)를 앞서고,
-Terminal-Bench 4.1에서는 Kimi K3.1 Pro(68.2%)와
+Claude Opus 5.5(3.6%)를 앞서고, Terminal-Bench 4.1에서는 Kimi K3.1 Pro(68.2%)와
 GPT-6.3 Astra(66.7%)에 이어 61.1%라는 표를 올렸다.[^irthomasthomas]
 
 ### 사용 경험은 사람마다 갈린다
@@ -131,15 +137,15 @@ NitpickLawyer는 이전 버전과 견준 표에서 일부 벤치마크가
 향상일 수 있다는 가능성은 남는다.
 akutlay는 오픈 소스 모델 쪽에서 벤치마크가 정보를 거의
 주지 않으므로 직접 써 보아야 한다고 말했다.[^akutlay-bench]
-jephs는 학습에 없었을 1만 6천 단어 단편을 넣었더니
-미묘한 세부와 주제 구조, 장거리 연결을 놓쳤다고 했다.[^jephs]
+jephs는 학습에 없었을 1만 6천 단어 단편을 넣었더니 미묘한 세부와 주제 구조,
+장거리 연결을 놓쳤다고 했다.[^jephs]
 
 ### 모델 이름과 크기의 설명이 부족하다
 
 algoth1은 이름이 Flash인데 벤치마크는
 Opus 5.5급이라 이해가 안 된다고 적었다.[^algoth1]
-이 항목은 모델 크기나 활성 파라미터, 컨텍스트 길이, 토큰당 가격,
-폐기 예정 항목, 세부 API 매개변수를 적지 않는다.
+이 항목은 모델 크기나 활성 파라미터, 컨텍스트 길이,
+토큰당 가격, 폐기 예정 항목, 세부 API 매개변수를 적지 않는다.
 로컬 실행을 원하는 사용자에게 필요한 정보가 비어 있다.
 
 ### 공개 문구 밖의 비용 문제가 있다
@@ -186,10 +192,8 @@ inknight는 OpenRouter에서 압도적으로 많이 쓰이는 모델이라 관�
 ### 공개 모델이 비교 기준선을 바꾼다
 
 SWE-sweep 표에서 공개 모델이 폐쇄 모델 여러 개를 앞섰다는 것은,
-최상위 모델과 가격이 낮은 모델의 격차가
-과제에 따라 뒤집힐 수 있음을 보여 준다.
-많은 사용자는 최소 품질선만 넘으면 되고,
-그때 비용과 속도가 선택을 정한다.
+최상위 모델과 가격이 낮은 모델의 격차가 과제에 따라 뒤집힐 수 있음을 보여 준다.
+많은 사용자는 최소 품질선만 넘으면 되고, 그때 비용과 속도가 선택을 정한다.
 
 ### 하네스 호환이 경쟁 요소가 된다
 

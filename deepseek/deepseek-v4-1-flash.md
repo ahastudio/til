@@ -8,9 +8,9 @@ HN 토론: <https://news.ycombinator.com/item?id=49652039> (44점, 2개 댓글)
 
 HN 토론: <https://news.ycombinator.com/item?id=50129045> (959점, 727개 댓글)
 
-HN 토론: <https://news.ycombinator.com/item?id=50889013> (2031점, 874개 댓글)
+HN 토론: <https://news.ycombinator.com/item?id=50889013> (2326점, 997개 댓글)
 
-HN 토론: <https://news.ycombinator.com/item?id=50890044> (174점, 64개 댓글)
+HN 토론: <https://news.ycombinator.com/item?id=50890044> (186점, 79개 댓글)
 
 HN 토론: <https://news.ycombinator.com/item?id=50888693> (79점, 18개 댓글)
 
@@ -73,6 +73,9 @@ DeepSeek-V4.1-Flash는 DeepSeek이 2026년 9월 10일에 내놓은 모델이다.
 새 모델 구조 계열에서 가장 작은 크기이며 시각 이해를 기본으로 갖추었다.
 이후 10월 17일에 1017 버전, 12월 14일에 1214 버전으로 갱신했고,
 지금 `deepseek-flash`라는 이름은 1214 버전을 가리킨다.
+각 갱신은 [1017 문서](deepseek-v4-1-flash-1017.md)와
+[1214 문서](deepseek-v4-1-flash-1214.md)에서 따로 다루고,
+이 문서는 9월 발표부터 1214까지의 흐름을 한곳에 모았다.
 웹, 앱, API의 모델이 함께 바뀌었고
 호출 방식과 가격은 갱신마다 그대로라고 밝힌다.[^updates]
 
