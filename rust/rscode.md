@@ -4,17 +4,22 @@
 
 <https://github.com/rokartur/rscode>
 
-HN 토론: <https://news.ycombinator.com/item?id=50872936> (175점, 144개 댓글)
+HN 토론: <https://news.ycombinator.com/item?id=50872936> (186점, 154개 댓글)
+
+GN 토론: <https://news.hada.io/topic?id=38917>
 
 ## 소개
 
-RSCode는 Artur Rok이 VS Code 1.150.0을 Rust로 다시 만든 네이티브 편집기이다.
-작업대(workbench)와 편집기, 서비스를 Rust로 쓰고 GPUI 위에 올렸으며,
+RSCode는 Artur Rok이 VS Code를 Rust로 다시 만든 네이티브 편집기이다.
+저장소 설명은 “Visual Studio Code, rebuilt in Rust”이고,
+현재는 VS Code 1.151.0의 작업대(workbench)와 편집기,
+서비스를 Rust로 구현해 GPUI 위에 올렸다고 한다.
 확장은 VS Code의 확장 호스트에서 Bun으로 그대로 실행한다.
 VS Code를 포크한 것이 아니라 포트만 담은 저장소이며,
-빌드는 VS Code 릴리스 태그의 체크아웃을 읽기만 한다.
+빌드는 별도로 체크아웃한 VS Code 릴리스 태그의 소스를 읽기만 한다.
 라이선스는 Apache-2.0이고 Microsoft와 무관하다고 밝힌다.
-확장은 Open VSX에서 받고 다른 VS Code 갤러리도 스토어로 추가할 수 있다.
+확장은 기본적으로 Open VSX에서 받고 다른 갤러리도 스토어로 추가할 수 있다.
+저장소는 2026년 11월 25일에 만들어졌고 별이 1만 2천 개를 넘었다.
 
 ### 측정 결과
 
@@ -32,29 +37,45 @@ VS Code 1.148.0 소스(파일 21,627개)를 따뜻한 캐시로 열어 5회 중�
 
 측정은 Mac Studio 한 대에서 같은 방식으로 했고,
 다른 작업이 함께 돌아 세 편집기 모두 조용한 기기보다 느리다고 적는다.
+README는 현재 이 비교를 최신 릴리스 노트로 안내한다.
 
 ### 범위
 
-VS Code 1.150.0의 부품 442개가 1:1로 일치한다고 하며,
+저장소는 VS Code 1.151.0에서 포트가 다루는 부품 442개를 장부(ledger)로 추적하고,
+그중 412개가 상위와 1:1로 일치하며 30개에 열린 차이가 남았다고 적는다.
 부품은 상위 저장소의 폴더 하나(기능, 서비스, 내장 확장)이고
 상위 테스트나 이름 붙은 검사가 통과하면 일치로 센다.
-156개는 의도적으로 뺐는데 AI 기능, Microsoft 서비스, 텔레메트리,
-원격과 터널, 네이티브 앱이 대체하는 Electron 계층이다.
-UI 문자열 3,162개 중 1,534개(48%)가 표시 언어를 따르고
-나머지는 모든 언어에서 영어로 나온다.
+장부에는 마일스톤 과제도 있어서 항목 677개 중 647개가 끝났다.
+156개 부품은 의도적으로 뺐는데 AI 기능, Microsoft 서비스,
+텔레메트리, 원격과 터널, 네이티브 앱이 대체하는 Electron 계층이다.
+열린 차이가 가장 많은 곳은 웹뷰(7개)와
+편집기 브라우저 계층(5개), 터미널(3개)이다.
+
+번역은 UI 문자열 사용처 7,697곳 가운데 7,162곳이 언어 팩 조회를 거친다고 한다.
+한국어를 포함한 15개 언어 팩이 있으며,
+대부분은 v1.148.0 기준으로 7,162곳 중 7,069곳을 채운다.
 
 ### 배포와 제작 비용
 
-macOS는 서명과 공증을 거쳐 스스로 갱신한다.
-Linux는 미리보기로 glibc 2.39 이상과 WebKitGTK 4.1이 필요하고
-웹뷰는 X11 세션에서만 된다.
-Windows는 시험판으로 설치 파일이 서명되지 않아 SmartScreen이 경고한다.
+배포 형태는 macOS ZIP(Intel, Apple silicon), Windows 설치 파일과 휴대용 ZIP,
+Linux AppImage, DEB, RPM, Flatpak, Snap, 압축 파일이고 Nix 플레이크도 있다.
+설치는 터미널 스크립트나 Homebrew, Scoop, WinGet으로 할 수 있으며,
+스크립트는 GitHub 릴리스의 SHA-256 값으로 내려받은 파일을 검사한다.
+macOS는 Apple silicon과 Intel 모두 Developer ID로 서명하고
+공증하며, 스스로 갱신한다.
+Windows는 최신 릴리스 v1.151.0.3부터 설치 파일과
+`rscode.exe`가 서명되고, 그 앞의 1.151.0.1은 서명되지 않았다.
+Linux는 미리보기로 glibc 2.39 이상과 WebKitGTK 4.1이 필요하고,
+웹뷰는 X11이 필요하다고 README는 적는다.
+저장소는 rscode.dev와 rscode.org가 프로젝트와 무관하다고
+경고하고, GitHub 릴리스와 rscode.app에서만 내려받으라고 안내한다.
 소스 빌드에는 Rust, cargo-gc, Bun, Node.js, Zig가 필요하다.
 
-이 포트는 2026년 11월 23일부터 12월 11일까지 AI 에이전트가
-1,997개 세션, 모델 호출 145,096회, 토큰 187억 개로 썼고,
-OpenRouter 정가로 환산한 비용은 10,434달러라고 저장소가 밝힌다.
-모델별로는 Claude Opus 5.5가 10,055달러로 대부분을 차지한다.
+이 포트는 2026년 11월 23일부터 12월 16일까지 Claude Code, Codex,
+Antigravity가 2,027개 세션에서 모델을 149,399회 호출해 만들었고,
+OpenRouter 정가로 환산한 비용은 10,726달러라고 저장소가 밝힌다.
+캐시된 토큰 181억 개를 읽는 비용은 3,653달러이고,
+같은 토큰을 정가 입력으로 치면 74,018달러라고 같은 문서가 적는다.
 
 ## 분석
 
@@ -93,21 +114,30 @@ jrm4는 쓰지 않는 소화기가 놀고 있다고 불평하는 것과 같다�
 _blob은 이미 있는 소프트웨어를 다시 만드는 데 수십억 토큰을
 쓰는 것을 소프트웨어판 패스트 패션에 비유한다.[^blob]
 
+### 써 본 사람들이 보고하는 빈틈
+
+GeekNews의 snopluie는 Windows에서 내려받아 프로젝트를
+열자마자 충돌했다고 썼다.[^snopluie]
+rafina는 Zed의 Go 지원이 부족해 대안으로 써 보려 했는데 설정 창에서 값이
+바뀌지 않았다며 아직 겉만 비슷하게 구현된 것 같다고 했다.[^rafina]
+hellojkw는 VS Code 설정을 JSON으로 열어 붙여 넣으면 적용되고
+테마도 바뀌지만 무엇이 적용되었는지는 알 수 없다고 했다.[^hellojkw]
+
 ### 비용 표기는 정가 환산이다
 
 PoignardAzur는 약 1만 달러라는 비용이
 부유한 개발자의 새 취미냐고 묻는다.[^poignard]
 viraptor는 이런 비용 표기가 보통 API 정가이며
 월 200달러 구독 한 달로 썼을 가능성이 크다고 답한다.[^viraptor]
-저장소의 10,434달러도 OpenRouter 정가 환산이고
-캐시 읽기 토큰을 정가 입력으로 치면 7만 달러라고 같은 표가 적는다.
+저장소의 10,726달러도 OpenRouter 정가 환산이고
+캐시 읽기 토큰을 정가 입력으로 치면 7만 4천 달러라고 같은 문서가 적는다.
 
 ## 인사이트
 
 ### 에이전트가 만든 대형 포트의 신뢰는 장부와 검사로 얻는다
 
-442개 부품과 156개 제외 항목, 이를 세는 CI 검사가 README에 공개되어 있어,
-포트의 완성도를 주장 대신 숫자로 따질 수 있다.
+442개 부품과 일치 412개, 열린 차이 30개, 제외 156개, 이를 세는 CI 검사가
+README에 공개되어 있어, 포트의 완성도를 주장 대신 숫자로 따질 수 있다.
 다만 HN 반응처럼 사용 의지와 유지보수 계획은 장부 바깥의 문제로 남는다.
 
 ### 저사양 기기에서의 쓸모가 실제 수요이다
@@ -149,3 +179,9 @@ rekabis는 macOS 배포가 dmg가 아니라 zip인 이유를 저자에게 묻는
 [^jackjeff]: <https://news.ycombinator.com/item?id=50874566>
 
 [^rekabis]: <https://news.ycombinator.com/item?id=50881006>
+
+[^snopluie]: <https://news.hada.io/topic?id=38917#cid71690>
+
+[^rafina]: <https://news.hada.io/topic?id=38917#cid71682>
+
+[^hellojkw]: <https://news.hada.io/topic?id=38917#cid71686>
