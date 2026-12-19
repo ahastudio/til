@@ -1,6 +1,6 @@
 # ESP32로 12만 달러짜리 볼링장 시스템을 1,600달러로 교체했다
 
-원문: <https://news.ycombinator.com/item?id=48968606>
+Show HN: [I replaced a $120k bowling center system with $1,600 in ESP32s](https://news.ycombinator.com/item?id=48968606)
 
 HN 토론: <https://news.ycombinator.com/item?id=48968606> (2019점, 209개 댓글)
 

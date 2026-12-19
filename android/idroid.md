@@ -4,7 +4,9 @@
 
 <https://github.com/tiann/iDroid>
 
-HN 토론: <https://news.ycombinator.com/item?id=50833569> (504점, 174개 댓글)
+HN 토론: <https://news.ycombinator.com/item?id=50833569> (528점, 189개 댓글)
+
+GN 토론: <https://news.hada.io/topic?id=38727>
 
 ## 소개
 
@@ -14,6 +16,7 @@ Android 앱 안에서 실행하는 프로젝트다.
 플래싱도 root도 에뮬레이터도 필요 없다고 소개한다.
 launchd와 이백 개쯤 되는 데몬, backboardd와 SpringBoard가 홈 화면까지 뜬다.
 라이선스는 GPL-3.0이고, 저장소는 2026년 12월 9일에 만들어졌다.
+저장소는 12월 17일까지 v0.10 릴리스를 냈고 별표를 1만 5천 개가량 받았다.
 
 만든 사람은 weishu(tiann)로, KernelSU와 앱 하나 안에서
 Android 전체를 돌리는 Twoyi를 만든 개발자다.
@@ -51,14 +54,14 @@ iDroid 자체 드라이버가 맡는다.
 
 ## 요구 사항과 설치
 
-| 항목      | 조건                                                                |
-| --------- | ------------------------------------------------------------------- |
-| 프로세서  | LSE 원자 연산을 지원하는 arm64                                      |
-| 커널      | Linux 5.13 이상, pointer authentication이 없는 프로세서는 5.10 이상 |
-| 메모리    | 8GB                                                                 |
-| 저장 공간 | 50GB 여유                                                           |
-| 펌웨어    | iPhone14,7용 iOS 27.2.1(24B156)                                     |
-| GPU       | 선택 사항, 지원 GPU가 없으면 CPU로 그림                             |
+| 항목      | 조건                                                                                     |
+| --------- | ---------------------------------------------------------------------------------------- |
+| 프로세서  | LSE 원자 연산을 지원하는 arm64, PAuth·RCpc·JSCVT는 0.3부터 불필요                        |
+| 커널      | Linux 5.13 이상, PAC 키 제어를 되돌려 이식한 5.10, PAuth 없는 프로세서는 4.19 이상       |
+| 메모리    | 6GB, 8GB 권장, 4GB는 실험적 지원                                                         |
+| 저장 공간 | 50GB 여유, 자기 IPSW 파일을 쓰면 약 39GB                                                 |
+| 펌웨어    | iPhone14,7용 iOS 27.2.1(24B156)                                                          |
+| GPU       | Android 11 이상과 지원 GPU, 그 밖의 기기는 미지원이고 CPU 렌더링은 선택할 수 있으나 느림 |
 
 APK를 설치해 열면 첫 실행 안내가 다음 단계를 진행한다.
 
@@ -78,6 +81,15 @@ APK를 설치해 열면 첫 실행 안내가 다음 단계를 진행한다.
 
 암호화되지 않은 `.ipa`는 Android에서 공유해 iOS 안에 설치할 수 있다.
 App Store에서 받은 앱은 암호화되어 있어 돌지 않고, 직접 빌드한 앱만 돈다.
+iOS 안에서 파일을 내려받으려면 iDroid 설정에서 iDroid Assistant를 설치해야 한다.
+Android 폴더 하나를 읽기 전용으로 iOS의 파일 앱에 보여 주는 기능은 실험 단계다.
+
+Android 기기 없이 arm64 Linux 호스트(Linux 5.13
+이상)나 Apple 실리콘 Mac에서도 Docker로 돌릴 수 있다.
+Docker에 8GB 이상의 메모리와 약 40GB의 디스크를 주고,
+`ghcr.io/tiann/idroid:latest` 이미지를
+실행한 뒤 `127.0.0.1:8080`의 웹 뷰어로 본다.
+이미지에는 Apple 펌웨어가 없고, 첫 실행 때 펌웨어를 내려받는다.
 
 ## 비평
 
@@ -90,6 +102,10 @@ MinimalAction은 Pixel에서 개발자 옵션을 켰는데도
 자식 프로세스 단계가 이를 인식하지 못했다고 했다.[^MinimalAction]
 홈페이지가 오늘 기대할 수 있는 것으로 홈 화면, 설정 같은 기본 앱,
 터치와 소리를 꼽는 것과 같은 그림이다.
+KNOWN-ISSUES 문서도 iOS가 Wi-Fi 꺼짐과 셀룰러 없음으로 표시되는
+문제와 일부 앱의 네트워크 문제를 열린 이슈로 올려 둔다.
+iOS의 아래쪽·위쪽 스와이프가 Android의
+내비게이션 제스처와 겹치는 문제도 같은 목록에 있다.
 
 ### 라이선스 문제는 사용자에게 넘어간다
 
@@ -98,6 +114,8 @@ iDroid는 Apple 코드를 싣지 않는 방식으로 배포 문제를 피한다.
 Apple 하드웨어에서의 실행을 전제로 한다.[^harrouet]
 프로젝트는 그 판단을 사용자에게 맡긴다고
 명시하므로, 개인 실험을 넘는 용도에서는 이 점이 가장 먼저 걸린다.
+GPL-3.0 아래에서도 “iDroid”라는 이름과 아이콘에는 상표권 허락이
+따라오지 않아서, 고친 판은 자기 이름과 아이콘을 써야 한다.
 
 ### AI로 만들었는지에 대한 논쟁
 
@@ -127,6 +145,8 @@ iOS에서 도는지 확인할 수 있느냐고 물었다.[^andunie]
 privacyishuman은 Things 3의 Android 클라이언트를 만들며 Mac에서 복호화한 IPA를
 돌려 보는데, iDroid가 그 수고를 덜 수 있겠다고 했다.[^privacyishuman]
 직접 빌드한 앱만 돈다는 제약은 오히려 이 용도와 맞는다.
+GeekNews의 yeosu0107도 시간이 나면 CI 용도로
+써 보면 좋겠다고 적었다.[^yeosu0107]
 일상용 iOS 대체품보다 iOS 동작을 확인하는 도구로 자리 잡을 가능성이 크다.
 
 ---
@@ -148,3 +168,5 @@ privacyishuman은 Things 3의 Android 클라이언트를 만들며 Mac에서 복
 [^andunie]: <https://news.ycombinator.com/item?id=50836182>
 
 [^privacyishuman]: <https://news.ycombinator.com/item?id=50835685>
+
+[^yeosu0107]: <https://news.hada.io/topic?id=38727#cid71799>

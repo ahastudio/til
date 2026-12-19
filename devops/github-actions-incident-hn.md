@@ -1,6 +1,6 @@
 # GitHub Actions·Pages 장애 해커뉴스 토론
 
-원문: <https://news.ycombinator.com/item?id=48278090>
+원문: [Incident with Actions and Pages](https://news.ycombinator.com/item?id=48278090)
 
 ## 요약
 

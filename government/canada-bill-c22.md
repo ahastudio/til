@@ -1,6 +1,6 @@
 # 캐나다 Bill C-22 합법적 접근법
 
-원문: [Canada just passed privacy-destroying Bill C-22, companies are leaving](https://news.ycombinator.com/item?id=50927980)
+Tell HN: [Canada just passed privacy-destroying Bill C-22, companies are leaving](https://news.ycombinator.com/item?id=50927980)
 
 GN 토론: <https://news.hada.io/topic?id=39155>
 

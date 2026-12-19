@@ -1,6 +1,6 @@
 # UUID v4 충돌 사례: 엔트로피 신화와 실제 장애
 
-원문: <https://news.ycombinator.com/item?id=48060054>
+Ask HN: [We just had an actual UUID v4 collision...](https://news.ycombinator.com/item?id=48060054)
 
 ## 요약
 
