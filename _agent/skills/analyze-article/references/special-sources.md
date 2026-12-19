@@ -18,8 +18,12 @@ explicitly rather than improvising.
 | Forum post (GN/HN) | WebFetch, or the site's JSON API          | `Ask GN: [<제목>](URL)` 등         |
 | GeekNews Article   | WebFetch, or curl the article page        | `GeekNews Article: [<제목>](URL)`  |
 
-A `Show GN` / `Ask GN` / `Show HN` / `Ask HN` thread is written as a
-titled link labeled with the thread's own prefix: `Show GN: [<제목>](URL)`.
+A `Show GN` / `Ask GN` / `Show HN` / `Ask HN` / `Tell HN` / `Launch HN` thread is
+written as a titled link labeled with the thread's own prefix:
+`Tell HN: [<제목>](URL)`.
+The prefix is never dropped and never moved into the link text, and a thread
+whose title has a prefix never takes the `원문:` label (the gate fails it).
+A thread whose title has no prefix takes `원문:` with its title.
 Where that line goes depends on what the subject is:
 
 - **The thread presents a thing that has its own address** (a product

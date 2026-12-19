@@ -5,7 +5,7 @@ for p in sys.argv[1:]:
     for i,l in enumerate(L,1):
         if l.startswith('```'): fence=not fence; continue
         if fence: continue
-        if not l.strip() or l.startswith(('#','|','[^','<','원문','영문판','HN 토론','Lobste','GN 토론','Show','영상','논문','---','>')): 
+        if not l.strip() or l.startswith(('#','|','[^','<','원문','영문판','HN 토론','Lobste','GN 토론','Show','Ask','Tell','Launch','영상','논문','---','>')): 
             continue
         if re.match(r'\s*([-*]|\d+\.)\s',l):
             if l[0]==' ': out.append((i,'indent-list',l[:30]))

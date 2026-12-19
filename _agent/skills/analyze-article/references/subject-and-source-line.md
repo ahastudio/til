@@ -163,7 +163,8 @@ GitHub repository, a project homepage).
 
   Use the title exactly as the source presents it, including its site suffix
   when the page title carries one (e.g. `... | Google Search Central Blog`).
-  Do not translate it, do not shorten it, do not invent one. If the page has
+  Do not translate it, do not shorten it, do not invent one, and never cut a
+  prefix label such as `Tell HN:` (see special-sources.md). If the page has
   no usable title, use the most specific heading on the page.
   A bare `<URL>` here is a defect: the reader cannot tell what they are about
   to open.

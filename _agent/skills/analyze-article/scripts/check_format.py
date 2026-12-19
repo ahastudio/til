@@ -15,7 +15,7 @@ import unicodedata
 
 ARTICLE_LABELS = (
     "원문", "트윗", "영상", "논문",
-    "Ask GN", "Show GN", "Ask HN", "Show HN",
+    "Ask GN", "Show GN", "Ask HN", "Show HN", "Tell HN", "Launch HN",
     "GeekNews Article",
 )
 DISCUSSION_ORDER = ("HN", "Lobste.rs", "GN")
@@ -125,6 +125,13 @@ def check_header(lines, issues):
     if labeled:
         kind = "article"
         body = labeled.group(2)
+        if labeled.group(1) == "원문" and re.search(
+            r"^\[(Ask|Show|Tell|Launch) (HN|GN):", body
+        ):
+            issues.append(
+                f"{idx + 1}: 제목에 Ask/Show/Tell/Launch 접두어가 있는 토론 글은 `원문:`이 아니라"
+                " 그 접두어를 레이블로 쓰고 링크 글자에서는 뺀다"
+            )
         # established convention: `원문: <URL>` without a title
         if re.match(r"^<https?://[^>]+>$", body):
             pass
@@ -338,7 +345,7 @@ def check_prose(lines, in_fence, issues):
 
 LAYOUT_EXEMPT = re.compile(
     r"^(\||\[\^|<|#|원문:|영문판:|트윗:|영상:|논문:|HN 토론:|Lobste\.rs 토론:|GN 토론:|"
-    r"Show GN:|Show HN:|Ask GN:|Ask HN:|---|>|!\[|\s|([-*+]|\d+\.)\s)"
+    r"Show GN:|Show HN:|Ask GN:|Ask HN:|Tell HN:|Launch HN:|---|>|!\[|\s|([-*+]|\d+\.)\s)"
 )
 SENT_END = re.compile(r"[.?!:][”’)\]]*(?:\[\^[^\]]+\])*$")
 

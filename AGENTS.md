@@ -77,6 +77,11 @@ root cause; read it before acting in that area.
   comment exists. → `_agent/rules/no-process-reports.md`
 - The H1 of a document is a name (noun phrase), never a sentence or a claim.
   → `_agent/rules/document-titles.md`
+- A source title and a thread prefix (`Ask`, `Show`, `Tell`, `Launch`) are
+  copied as the source presents them, never trimmed or relabeled. A thread
+  whose title has such a prefix takes it as the label, never `원문:`; the gate
+  fails it.
+  → `.claude/skills/analyze-article/references/special-sources.md`
 - The service is Twitter, never X, and never glossed: no `Twitter(도메인 x.com)`,
   no `Twitter(현 X)`, no domain or former name beside the name.
   → `_agent/guides/writing/twitter-and-argument.md`
