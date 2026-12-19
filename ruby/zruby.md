@@ -2,7 +2,7 @@
 
 <https://github.com/tenderlove/zruby>
 
-HN 토론: <https://news.ycombinator.com/item?id=50906148> (247점, 41개 댓글)
+HN 토론: <https://news.ycombinator.com/item?id=50906148> (302점, 52개 댓글)
 
 GN 토론: <https://news.hada.io/topic?id=39069>
 
@@ -63,7 +63,7 @@ README는 흔히 쓰는 코드와 관용구에는 매우 호환되고
 speculative JIT를 합쳐 큰 Ruby 애플리케이션에서 빠르게 도는 것이다.
 
 저장소는 2026년 10월 7일에 만들어졌고
-Apache-2.0 라이선스에 GitHub 별 약 320개다.
+Apache-2.0 라이선스에 GitHub 별 약 390개다(12월 19일 기준).
 Ziggit에 소개 글이 올라온 12월 9일에
 이미 만든 지 두 달쯤 된 저장소로 불렸다.[^eddygarcas]
 별도의 프로젝트 사이트는 없고 README가 문서를 겸한다.
@@ -258,6 +258,10 @@ Onigmo는 문자열 버퍼가 움직이지 않는다고 가정하는데 ZRuby의
 옮기므로, 정규식 매칭 중에는 그 Ractor의 모든 green thread가 멈춘다.
 저자는 언젠가 Onigmo를 Zig로 다시 써서 움직이는
 객체를 알게 만들고 싶다고 적었다.
+HN에서 CRuby의 Onigmo 대체 후보를 묻는 질문에도 같은 답을 했다.
+Zig로 구현한 엔진을 바라고, Onigmo는 이동하는
+GC와 맞지 않아 느린 정규식이 ZRuby의 스케줄러를 막을 수 있으며,
+VM과 더 긴밀하게 통합해 이를 피하고 싶다는 것이다.[^tenderlove-onigmo]
 
 ### C 확장
 
@@ -494,6 +498,11 @@ Rails와 gem 생태계는 그 유연성에 기대는 코드가 많으므로,
 보장하지 않는다는 것이다.[^tenderlove-compat]
 이는 사실상 방언이어서, 라이브러리 작성자가 두 구현을
 모두 지원하려면 ZRuby 쪽 제약을 안으로 지켜야 한다.
+just60sec은 앱과 gem을 가리키면 무엇이 깨질지 알려 주는
+호환성 검사기가 계획에 있는지 물었다.[^just60sec]
+에이전트가 수정을 맡을 수 있어도 무엇을 고쳐야 하는지를
+먼저 알아야 한다는 취지로, 비호환 목록이 README에 있어도
+자신의 코드베이스에 대응시키는 도구는 없다는 지적이다.
 
 ### 에이전트가 이식을 대신해 준다는 전제
 
@@ -599,6 +608,8 @@ pull request를 낼 자격을 먼저 사람이 부여하는
 ZRuby의 정책은 AI 사용을 막지 않고 저자성과 이해를 요구한다.
 기여자 목록에 Claude가 보인다는 반응에 저자의
 이름이 이를 뒤집었다는 댓글도 있었다.[^jedisct1]
+riffraff는 이 방식이 누구든 IRC 채널에서 기여하겠다고 말하면 commit bit를
+받던 Pugs 시절과 닮았고 한동안 놀랍도록 잘 돌았다고 회고했다.[^riffraff]
 코드를 쓴 도구보다 결과에 책임지는 사람이 누구인지가
 신뢰의 기준이 된다는 점을 보여 주는 장면이다.
 
@@ -655,3 +666,9 @@ ZRuby의 정책은 AI 사용을 막지 않고 저자성과 이해를 요구한�
 [^tenderlove-gil]: <https://news.ycombinator.com/item?id=50909543>
 
 [^tenderlove-matz]: <https://news.ycombinator.com/item?id=50910373>
+
+[^tenderlove-onigmo]: <https://news.ycombinator.com/item?id=50923544>
+
+[^riffraff]: <https://news.ycombinator.com/item?id=50908749>
+
+[^just60sec]: <https://news.ycombinator.com/item?id=50924205>

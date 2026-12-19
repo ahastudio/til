@@ -10,6 +10,10 @@ HN 토론: <https://news.ycombinator.com/item?id=50758319> (5점, 1개 댓글)
 
 HN 토론: <https://news.ycombinator.com/item?id=50836105> (3점, 0개 댓글)
 
+HN 토론: <https://news.ycombinator.com/item?id=50884637> (1점, 0개 댓글)
+
+GN 토론: <https://news.hada.io/topic?id=39145>
+
 ## 소개
 
 Sculta는 AI 에이전트가 쓰도록 만든 순수 Rust 3D 모델링 엔진이다.
@@ -21,7 +25,9 @@ README는 Blender의 메시 모델링, 불리언,
 라이선스 GPL-3.0-or-later를 안내한다.
 
 2026년 12월 11일 GitHub API 기준으로 저장소는 별 1만 7,349개,
-포크 1,396개, 열린 이슈와 풀 리퀘스트 194개를 가졌다.
+포크 1,396개, 열린 이슈와 풀 리퀘스트 194개를 가졌고,
+12월 19일에는 별 3만 2,448개, 포크 2,473개, 열린 이슈 297개로 늘었다.
+12월 14일에는 v0.4.7이 나왔는데 사이트의 버전 표기는 v0.4.6에 머물러 있다.
 저장소 생성일은 2026년 12월 2일이고 주 언어는 Rust다.
 프로젝트 사이트 wrong.systems/sculta는 같은 제작자의 3D 도구 모음 중 하나로
 Sculta를 소개하고, 홈페이지는 이 모음을 Rust 엔진 여섯 개(Sculta,
@@ -84,8 +90,21 @@ Cloudflare Workers, Vercel Edge, 브라우저에서 돈다고 README는 설명�
 v0.4.1부터 v0.4.6까지 여섯 개 버전이
 2026년 12월 2일부터 7일 사이에 나왔다.[^release]
 GitHub 기록상 커밋은 2026년 12월 10일 시점에 286개 이상이다.
+v0.4.7은 12월 14일에 나왔다.[^release-047]
+npm의 목록 문법 지원 외에 Linux, macOS, Windows용 네이티브 CLI와 MCP 내려받기가
+처음 생겼고, 각 압축본에 SHA-256 파일이 붙으며 설치기가 체크섬을 검증한다.
+MCP는 `--root`로 파일 접근을 제한할 수 있게 되었고,
+GLB 가져오기는 장면 구조와 텍스처 정보를 더 보존한다.[^release-047]
+
+기여 방식은 같은 날 바뀌었다.
+CONTRIBUTING은 기여를 GitHub 이슈로만 받고 풀 리퀘스트는 꺼 두며, 아키텍처
+일관성과 코드 품질을 위해 유지관리자가 직접 구현한다고 적는다.[^contributing]
+릴리스는 개발이 활발한 동안 월요일마다 변경을 검토해 낸다고 한다.[^contributing]
+
 이슈 362는 기여자 31명의 목록을 올리고
 그중 21명이 동의 표시를 했다고 적는다.[^relicense]
+12월 19일에도 저장소의 라이선스는 GPL-3.0이고 이슈는 열려 있으며,
+목록의 동의 표시는 21명 그대로이고 마지막 댓글은 12월 9일의 것이다.[^relicense]
 npm 주간 다운로드는 2026년 12월 3일부터 9일까지
 1만 4,083회로 집계되었다.[^npm-downloads]
 로드맵은 `sculta-print`(3D 프린팅 설계 검사),
@@ -196,14 +215,16 @@ MCP 토큰은 CONTRIBUTING이 “800 미만을 지킨다”고
 v0.4.6의 x86_64 musl 압축본은 약 1.50MB이고,[^release] README는 같은
 정적 빌드를 약 1.3MB라고 쓰므로 압축 전 크기가 더 크다고 보는 편이 맞다.
 
-### README가 안내하는 이름과 릴리스 자산 이름이 다르다
+### v0.4.6의 릴리스 자산 이름이 README와 달랐다
 
 README는 네트워크가 막힌 샌드박스용으로 릴리스에서
 `sculta-sandbox-linux-x86_64.zip`을 받으라고 안내한다.
 v0.4.6 릴리스의 자산 이름은 `forma-sandbox-linux-x86_64.zip`이고,
 릴리스 본문의 풀 리퀘스트 링크도 `forma` 저장소를 가리킨다.[^release]
 이름 변경이 끝나기 전의 상태로 보이며,
-안내문을 그대로 따르면 파일을 찾지 못할 수 있다.
+안내문을 그대로 따르면 파일을 찾지 못할 수 있었다.
+v0.4.7의 자산은 `sculta-sandbox-linux-x86_64.zip`과
+`sculta-sandbox-linux-aarch64.zip`이라 README의 안내와 맞는다.[^release-047]
 
 ### B-rep이라는 설명과 메시 커널의 간격
 
@@ -234,11 +255,14 @@ GPL로 바꾼 뒤 기여한 사람의 코드는 본인 허락 없이는 옮길 �
 
 ### 빠른 변화 속도와 성숙도
 
-프로젝트는 0.4.6이며 닷새 사이에 여섯 번 릴리스되었다.
+프로젝트는 0.4.7이며 12월 2일부터 14일 사이에 일곱 번 릴리스되었다.
 열린 이슈와 풀 리퀘스트가 172개이고, 사이트가 스스로 밝힌 단서에도 제약 없는
 퍼징에서 수밀 결과가 94.4%이고 엄격 모드에서만 100%라는 점이 있다.
 `.glb` 가져오기가 지오메트리만 보존하고 텍스처, 법선, 색,
 스킨, 모프, 애니메이션을 버리는 한계도 적혀 있다.
+v0.4.7의 릴리스 노트는 GLB 가져오기가 장면 구조와 텍스처를 더 보존한다고
+하므로 이 한계는 줄어들었을 수 있으나,
+무엇이 아직 버려지는지는 노트에 나오지 않는다.[^release-047]
 이 속도는 활발함의 신호이지만, 짧은 기간에 인터페이스가 바뀌는 도구를
 에이전트 작업 흐름에 고정하면 업데이트마다 스크립트를 점검해야 할 수 있다.
 
@@ -264,9 +288,20 @@ Sculta는 MCP 스키마 토큰 수, 문법 참조 토큰 수,
 검증 도구가 가벼울수록 에이전트 루프 안에서
 매번 돌릴 수 있다는 점이 이 방식의 이점이다.
 
+### 풀 리퀘스트를 닫으면 저작권이 한곳에 모인다
+
+기여를 이슈로만 받고 유지관리자가 직접 구현하면,
+앞으로 들어오는 코드의 저작권이 제작자 한 사람에게 모인다.
+이슈 362의 동의 절차가 31명에게 개별 허락을
+구해야 했던 이유가 기여자마다 저작권을 가졌기 때문이므로,
+이 정책은 이후의 라이선스 변경 비용을 줄이는 방향이다.
+다만 이미 들어온 기여의 문제는 그대로이고,
+이는 정책 변경의 이유를 저장소가 밝히지 않은 상태에서의 해석이다.
+
 ### 빠르게 퍼진 프로젝트에서 라이선스 결정이 비용이 된다
 
-별이 1만 7천 개를 넘는 데 열흘이 걸리지 않았고, 그 사이에 기여자 31명이 생겼다.
+별이 1만 7천 개를 넘는 데 열흘이 걸리지 않았고
+17일 만에 3만 2천 개를 넘었으며, 그 사이에 기여자 31명이 생겼다.
 처음 라이선스를 정하는 순간에는 기여자가 없어 바꾸는 비용이 없지만, 기여가
 쌓인 뒤에는 한 사람씩 동의를 받아야 하고 동의하지 않은 코드는 다시 써야 한다.
 Sculta의 사례는 라이선스를 정하는 시점이
@@ -289,6 +324,8 @@ Sculta의 사례는 라이선스를 정하는 시점이
 [^benchmark]: wrong-nebula/sculta, [Extended Benchmark Report: 12 Recent (Late-2026) Models Across 9 Labs & Reasoning-Effort Scaling](https://github.com/wrong-nebula/sculta/blob/main/docs/EXTENDED_BENCHMARK_REPORT.md)
 
 [^release]: wrong-nebula/sculta, [v0.4.6](https://github.com/wrong-nebula/sculta/releases/tag/v0.4.6), 2026-12-07
+
+[^release-047]: wrong-nebula/sculta, [v0.4.7](https://github.com/wrong-nebula/sculta/releases/tag/v0.4.7), 2026-12-14
 
 [^relicense]: wrong-nebula/sculta, [Relicensing to MIT OR Apache-2.0: contributor consent needed](https://github.com/wrong-nebula/sculta/issues/362), 2026-12-08
 
