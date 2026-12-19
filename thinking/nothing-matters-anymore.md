@@ -1,6 +1,6 @@
 # 치트를 켠 게임처럼, 이제 아무것도 의미 없게 느껴진다
 
-원문: [Ask HN: Does anyone else feel like nothing matters anymore?](https://news.ycombinator.com/item?id=49340013)
+Ask HN: [Does anyone else feel like nothing matters anymore?](https://news.ycombinator.com/item?id=49340013)
 
 HN 토론: <https://news.ycombinator.com/item?id=49340013> (276점, 166개 댓글)
 

@@ -1,6 +1,6 @@
 # AI 시대 개발자의 번아웃
 
-원문: [Ask HN: I'm burned out](https://news.ycombinator.com/item?id=50808749)
+Ask HN: [I'm burned out](https://news.ycombinator.com/item?id=50808749)
 
 HN 토론: <https://news.ycombinator.com/item?id=50808749> (822점, 451개 댓글)
 

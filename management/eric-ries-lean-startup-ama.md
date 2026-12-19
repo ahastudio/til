@@ -1,6 +1,6 @@
 # Eric Ries의 “Incorruptible” AMA — 왜 좋은 조직은 타락하는가
 
-원문: <https://news.ycombinator.com/item?id=48477135>
+원문: [I'm Eric Ries, author of “The Lean Startup” and new book “Incorruptible” – AMA](https://news.ycombinator.com/item?id=48477135)
 
 ## 요약
 
