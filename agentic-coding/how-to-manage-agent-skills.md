@@ -1,6 +1,6 @@
 # 에이전트 스킬 파일, 다운로드하지 말고 직접 써라
 
-원문: [Ask HN: How do you manage skills files?](https://news.ycombinator.com/item?id=49589914)
+Ask HN: [How do you manage skills files?](https://news.ycombinator.com/item?id=49589914)
 
 GN 토론: <https://news.hada.io/topic?id=33338>
 

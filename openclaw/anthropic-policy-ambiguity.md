@@ -1,6 +1,6 @@
 # Anthropic의 정책 모호성 — HN 논의
 
-원문: <https://news.ycombinator.com/item?id=47844269>
+원문: [Anthropic says OpenClaw-style Claude CLI usage is allowed again](https://news.ycombinator.com/item?id=47844269)
 
 ## 요약
 

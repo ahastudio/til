@@ -1,6 +1,6 @@
 # AI 경영진 발언 신뢰 논쟁
 
-Ask HN: [Why are we taking AI executives seriously?](https://news.ycombinator.com/item?id=50822944)
+원문: [Why are we taking AI executives seriously?](https://news.ycombinator.com/item?id=50822944)
 
 ## 요약
 

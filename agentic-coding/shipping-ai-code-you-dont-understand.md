@@ -1,6 +1,6 @@
 # 이해하지 못하는 AI 코드를 출시하는 불편함에 대한 답은 설계를 사람이 쥐는 것과 이해를 검증으로 바꾸는 것으로 갈린다
 
-원문: [Ask HN: How to deal with shipping AI-written code you don't understand?](https://news.ycombinator.com/item?id=50151036)
+Ask HN: [How to deal with shipping AI-written code you don't understand?](https://news.ycombinator.com/item?id=50151036)
 
 GN 토론: <https://news.hada.io/topic?id=35662>
 

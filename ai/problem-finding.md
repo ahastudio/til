@@ -2,7 +2,7 @@
 
 원문: [AI Undermines Decades of Research on Effective Problem Solving](https://www.fast.ai/posts/2026-12-09-problem-finding/)
 
-HN 토론: <https://news.ycombinator.com/item?id=50921804> (463점, 196개 댓글)
+HN 토론: <https://news.ycombinator.com/item?id=50921804> (629점, 272개 댓글)
 
 GN 토론: <https://news.hada.io/topic?id=39132>
 
@@ -38,6 +38,13 @@ NeurIPS 2026 교육 트랙에서 한 초청 기조연설을 바탕으로 한 2�
 산업 디자인 연구는 문제 공간과 해결 공간이 함께 진화한다고 본다.
 네덜란드 열차의 쓰레기통을 새로 설계하는
 전문 디자이너 연구에서도 둘이 함께 오가며 변했다고 한다.
+글은 Maher와 Poon의 1994년 논문 「Modelling Design
+Exploration as Co-Evolution」을 이 공진화의 출처로 든다.
+그리고 현재의 접근이 “필요한 것이 들어 있지 않은
+부분 공간에서 자신 있게 최적화하면서, 뜻밖의 해답이
+나오곤 했던 탐색 작업을 걸러 낼 수 있다”는 우려를 인용한다.
+Diogo Almeida는 Sutton의 bitter lesson을 비틀어, 데이터와 연산과 알고리즘보다
+올바른 과제를 하는 것이 중요하다는 점이 가장 쓰라린 교훈이라고 말했다고 한다.
 
 ### 협업과 자동화
 
@@ -52,6 +59,19 @@ Thomas는 AI 업계가 거의 자동화에만 집중하고 있고,
 사람을 자동화로 대체하기보다 증강하자고 주장했다고 쓴다.
 fast.ai와 Answer.AI의 SolveIt이 문제를 작은
 단계로 반복하며 풀어 가는 도구라고도 소개한다.
+Narayanan은 ICML 2026 초청 강연에서 자동화 에이전트에
+중요한 신뢰성이 협업 에이전트에는 오히려 걸림돌이 될 수 있다고 말했다고 한다.
+
+### 방향의 선택과 연재
+
+글은 AI 업계 경영진이 자동화만 앞세우는 길을 구체적으로 결정했다고 보며,
+사람의 강점을 살리거나 가장 의미 있는 문제를 찾도록 돕는 길도 있다고 쓴다.
+Daron Acemoglu가 현재의 모델이 사람의 목표와 어긋나는 일을 하는 것은 분명하지만
+어떤 사람의 어떤 목표인지 물어야 한다고 한 말을 인용한다.
+사람마다 전문성과 가치와 진보에 대한 상이 다르므로 더 다양한 가치를
+가진 사람이 길을 만들어야 한다는 것이 Thomas의 바람이다.
+글은 영상판과 2부 링크를 함께 두고, Nathan Cooper가 이 연구를 알려 주었고
+Jeremy Howard가 초고에 의견을 주었다고 감사를 전한다.
 
 ## 분석
 
@@ -109,6 +129,31 @@ zephen은 협업의 개념이 미끄러운 경사이며, 심한 ADHD가 있는 �
 코드를 대신 쳐 주는 식의 협업이 흐름을 깨서 원하지 않는다고 했다.[^zephen]
 협업 에이전트를 설계한다면 어떤 개입을 어떤 사용자에게 하는지가 핵심이 된다.
 
+### 제목과 SolveIt에 대한 의심
+
+gavmor는 제목이 AI가 연구를 반증한다는 주장처럼 읽히지만 본문은 반대로 그
+연구들이 AI의 설계와 사용 방식의 결함을 드러낸다고 말한다고 지적했다.[^gavmor]
+furytrader는 글의 후반이 마케팅에 가깝고
+AI 문제 해결을 다룬 연구는 없이 사람의 문제 해결 연구만 요약하면서
+자사 도구 SolveIt을 해법처럼 내놓는다고 비판했다.[^furytrader]
+twobitshifter도 문제 찾기가 fast.ai 접근이 낫다는 판매 논리로 쓰였지만
+그 점은 입증되지 않았고, 인용된 실험은 사람이 자기 성찰 없이
+잘못된 길로 가는 경향을 보인다고 읽었다.[^twobit]
+이 지적은 글의 연구가 사람에 관한 것이라는 앞선 비평과 같은 방향이며,
+SolveIt의 효과를 보이려면 별도의 비교가 필요하다는 뜻이다.
+
+### 현재의 모델이 이미 협업에 가깝다는 반론
+
+mindwok은 자신의 LLM 사용 경험이 글이 협업 에이전트에 붙인 특징과 거의 같고,
+위임 에이전트는 사실 일반 소프트웨어이므로 AI로
+모양을 함께 찾은 뒤 그것을 소프트웨어로 굳혀 자동화한다고 했다.[^mindwok]
+here_to_learn은 현재 모델이 방향이 거의 없는 출발점에서도 어려운
+소프트웨어 문제의 해법을 잘 내놓고 동료와 하던 왕복과 닮았다고 했다.[^here]
+erelong은 인용된 연구에 비추면 오히려 AI가 지루한 구현을 덜어 주어 사람이
+문제 찾기라는 흥미로운 부분에 쓸 시간을 늘린다고 보았다.[^erelong]
+FrustratedMonky는 수학과 프로그래밍이 먼저 AI의 영향을 받은 이유가 문제가 이미
+잘 정의되어 있기 때문이라고 하며 글의 구분이 이를 설명한다고 했다.[^frustrated]
+
 ## 인사이트
 
 ### 문제 찾기 단계를 작업에 넣는다
@@ -128,6 +173,18 @@ avgDev는 처음 프롬프트에서 풀려는 문제를 밝히고 조각 단위�
 어떤 일이 어느 쪽인지 정하는 일 자체가 문제 찾기이며,
 이 구분을 처음부터 하는지가 AI를 쓰는 사람들 사이의 성과
 차이를 만든다는 것이 글과 댓글이 만나는 지점이다.
+
+### 잘못된 문제의 코드는 버리기 어렵다
+
+causal은 프롬프트만 썼더라도 AI가 만든 코드 더미는 잘못된 문제를 풀었더라도
+버리기 아프게 느껴지는 매몰 비용 사고를 쉽게 부른다고 했다.[^causal]
+코드를 짜는 비용이 낮아도 잘못된 해법이 존재하는 것 자체가
+올바른 문제를 찾는 일을 늦춘다는 것이다.
+brushfoot는 컨설팅 일에서 탐색과 조사가 설계와 개발보다 훨씬 큰 부분이 되었고,
+요구 파악과 실험과 개념 증명으로 모델이 모르는 틈을 메우는 일이
+해법을 설계하는 것보다 오래 걸린다고 썼다.[^brushfoot]
+두 경험 모두 구현이 싸질수록 문제 찾기가
+작업의 병목으로 옮겨 간다는 글의 방향과 맞는다.
 
 ### 취향의 가치를 둘러싼 논쟁
 
@@ -162,3 +219,21 @@ Brian_K_White는 소프트웨어는 우아한 설계와 그렇지 않은 설계�
 [^bilater]: <https://news.ycombinator.com/item?id=50923787>
 
 [^brian]: <https://news.ycombinator.com/item?id=50924040>
+
+[^gavmor]: <https://news.ycombinator.com/item?id=50925026>
+
+[^furytrader]: <https://news.ycombinator.com/item?id=50924158>
+
+[^twobit]: <https://news.ycombinator.com/item?id=50934617>
+
+[^mindwok]: <https://news.ycombinator.com/item?id=50927753>
+
+[^here]: <https://news.ycombinator.com/item?id=50929869>
+
+[^erelong]: <https://news.ycombinator.com/item?id=50923480>
+
+[^frustrated]: <https://news.ycombinator.com/item?id=50924188>
+
+[^causal]: <https://news.ycombinator.com/item?id=50924883>
+
+[^brushfoot]: <https://news.ycombinator.com/item?id=50923313>

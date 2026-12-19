@@ -2,7 +2,7 @@
 
 원문: [Gemini Decision 2: A frontier decision model](https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-decision-2/)
 
-HN 토론: <https://news.ycombinator.com/item?id=50911482> (607점, 182개 댓글)
+HN 토론: <https://news.ycombinator.com/item?id=50911482> (616점, 184개 댓글)
 
 GN 토론: <https://news.hada.io/topic?id=39091>
 
@@ -34,6 +34,18 @@ Decision 2는 Artificial Analysis Decision Index에서 79점으로 공동 1위�
 영상 한 편에 대해 예/아니오(`noul` 유형), 선택(`choice`),
 점수(`score`) 질문을 한 번의 호출로 보낸다.
 
+글은 네 가지 시연도 싣는다.
+PDF 계약서 100건을 1초 안에 훑어 서명된 것 97건과
+서명이 없는 것 3건을 가르고 서명이 빠진 곳을 짚는다.
+고객 지원 통화의 음성을 청구, IT, 배송,
+영업으로 forward pass 한 번으로 분류해 별도의 음성 인식 없이 상담을 넘긴다.
+영상에서 빨간 차를 찾는 예/아니오 검사 10개를
+병렬로 돌려 결정 2,330건을 9.7초에 채점한다.
+예/아니오, 4지선다, 루브릭 검사를
+병렬로 돌려 뒤따르는 도구 호출을 일으키는 시나리오도 있다.
+성능 향상이 가장 큰 영역으로는 다단계 추론, 256K 장문 맥락 평가,
+루브릭 채점, 다국어 이해, 네이티브 멀티모달 과제를 든다.
+
 ### 내부 사례와 시작 방법
 
 YouTube는 추천 시스템의 콘텐츠 품질 신호를 평가하는 데 Decisions API를 쓰고,
@@ -45,6 +57,8 @@ Google Shopping 검색 팀은 10개가 넘는 품질 선호를 담은 긴 지시
 이미지와 영상의 심각도 등급 매기기를 든다.
 시작은 Google AI Studio의 API 키와 Decisions API Playground,
 기업은 Gemini for business의 공개 미리보기다.
+AI Studio에는 시제품용 무료 구간이 있고, 기존 사용자는 모델 코드를
+`gemini-decision-2`로 바꾸고 이전 안내서를 따르면 된다.
 공유 입력은 질문이 몇 개든 요청당 한 번만 과금되고,
 OpenRouter, LangChain, Vercel, LiteLLM, Pydantic AI,
 Pipecat, LiveKit, OpenCode와 google-genai SDK에서 쓸 수 있다.
@@ -68,6 +82,9 @@ Alexander9는 결정 모델은 “결정 모델 모양의 문제”를 찾아야
 Google은 기초 역량에 집중해서 다르리라 기대한다고 했다.[^alexander9]
 akoboldfrying은 이론상 일반 LLM에 줄 수 있는 어떤
 프롬프트든 결정 모델 문제로 바꿀 수 있다고 반박했다.[^akobold]
+theshrike79는 미리 정한 통에 모호한 것을 나누는 분류와 라벨링이
+자신의 주된 용도라며 광고와 소식지를 가르는 이메일 분류나 티켓 태깅을 들었다.
+정규식 여러 개보다 낫고 완벽하지는 않다는 평가다.[^theshrike79]
 jerrygoyal이 어떻게 쓰고 있느냐고 묻자 joker99는 보안 도구들이 내놓는
 오탐과 나쁜 퍼지 매칭을 가려내는 데 쓴다고 답했다.[^jerrygoyal][^joker99]
 
@@ -90,6 +107,18 @@ robenheimer가 “frontier”의 정의를 물었고 seanhunter는 비용 대비
 13점 상승과 120~170ms는 이전 버전 대비 수치이고
 경쟁 모델과의 지연 비교는 글에 없다.
 
+### 경쟁 모델과 작은 모델에 대한 회의
+
+mjb는 이 범주에는 훌륭한 오픈 웨이트 모델이 많다면서
+자신들의 Strands Decider V2가 일부 벤치마크에서는 Decision 2를 앞서고
+일부에서는 조금 뒤지며, Video-MME에서는 Decision 2가 크게 앞선다고 썼다.[^mjb]
+글이 경쟁 모델과의 비교를 싣지 않으므로, 이 범주의 우위가
+모델마다 벤치마크마다 갈린다는 점은 이런 외부 증언에서만 드러난다.
+buster는 작은 의사결정 모델이 일반 과제에서 큰 최첨단 LLM보다 나은 답을 내는
+구조가 이해되지 않고, 이기려면 자기 영역에 맞춘 모델을 직접 훈련해야 하며
+그래도 결정적이지는 않을 것이라고 물었다.[^buster]
+글은 이 물음에 답하는 일반 과제 비교를 싣지 않는다.
+
 ### 가격과 가용성
 
 Havoc는 점수가 좋아 보이지만 Jev의 두 배가 넘는 가격은
@@ -101,6 +130,9 @@ aenis는 Vertex AI에 없다는 점을 지적했고
 lemontheme도 같은 질문이라고 했다.[^aenis][^lemontheme]
 글은 Gemini for business의 공개 미리보기만
 언급해 Vertex AI에서의 제공 여부는 밝히지 않는다.
+dajonker는 이 제품이 Vertex AI이고, 아니면 Gemini for Business이고,
+아니면 Gemini Platform이고, 올해 초에는 Agent Platform이었다며
+Google Cloud 서비스 이름이 너무 자주 바뀐다고 꼬집었다.[^dajonker]
 
 ### 우위의 원인에 대한 추측
 
@@ -169,3 +201,11 @@ Jev나 다른 결정 모델과 같은 시험지로 비교해야 한다.
 [^ttul]: <https://news.ycombinator.com/item?id=50914956>
 
 [^misiti]: <https://news.ycombinator.com/item?id=50912645>
+
+[^theshrike79]: <https://news.ycombinator.com/item?id=50916618>
+
+[^mjb]: <https://news.ycombinator.com/item?id=50912558>
+
+[^buster]: <https://news.ycombinator.com/item?id=50916360>
+
+[^dajonker]: <https://news.ycombinator.com/item?id=50923955>

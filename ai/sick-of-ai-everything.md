@@ -1,6 +1,6 @@
 # Tell HN: AI가 모든 곳에 있다는 것에 지쳤다
 
-원문: <https://news.ycombinator.com/item?id=47857461>
+Tell HN: [I'm sick of AI everything](https://news.ycombinator.com/item?id=47857461)
 
 ## 요약
 
