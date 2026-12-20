@@ -2,7 +2,7 @@
 
 <https://github.com/anthropics/rattle>
 
-HN 토론: <https://news.ycombinator.com/item?id=50953345> (622점, 371개 댓글)
+HN 토론: <https://news.ycombinator.com/item?id=50953345> (668점, 381개 댓글)
 
 GN 토론: <https://news.hada.io/topic?id=39251>
 
@@ -40,6 +40,13 @@ verification)이 정확하고 안전한 소프트웨어 개발의 핵심 기술�
 | `rattle/`    | 언어 본체: 컴파일러, program logic, 표준 라이브러리, 예제            |
 | `antt/`      | AnTT: contract와 증명을 쓰는 dependent type 이론이자 proof assistant |
 | `x86-model/` | x86 프로세서와 Linux 프로세스의 형식 모델(Lean과 AnTT 두 판)         |
+
+시작하는 방법은 README가 네 갈래로 안내한다.
+Rattle 프로그램을 쓰려면 컴파일러를 소스에서 빌드하고 가이드를 읽는다.
+AnTT를 배우려면 입문서(primer)를 읽는다.
+AI 모델과 함께 쓰려면 저장소의 `skills` 폴더에 있는 스킬 두 개를 건넨다.
+스킬은 Agent Skills 형식이라 쓰는 도구의 스킬 폴더에 복사하면 된다.
+x86 모델 위에서 바이너리를 돌리려면 모델의 빌드 안내와 데모 앱을 본다.
 
 ## 동작 방식
 
@@ -106,6 +113,14 @@ x86과 Linux 모델이 실제와 맞는지는 증명이 아니라 테스트로 �
 지원 대상은 glibc 없는 x86-64 Linux뿐이고,
 컴파일러 빌드는 12코어에서 4~6시간, 메모리 32GiB가 필요하다.
 
+README의 보안 항목에는 위 내용 말고도 몇 가지가 더 있다.
+AnTT와 Rattle 모두 알려진 구멍이 있고
+더 있을 수 있으므로 프로덕션에는 쓰지 말라고 한다.
+검사는 악의적인 빌드 파일이나 위조된 캐시를 막아 주지 않으므로
+AnTT와 Bazel의 캐시를 믿지 않는 사람이나 작업과 공유해서는 안 된다.
+증명 없이 빌드한 프로그램에는 Rattle이 아무 보증도 하지 않는다.
+`tools`와 `tests` 폴더의 스크립트는 신뢰하는 입력에만 쓴다.
+
 ## 데모
 
 검증된 컴파일러 예제는 작은 수식 언어를 x86 실행 파일로 컴파일한다.
@@ -130,6 +145,49 @@ Lean 증명을 1.4GB의 AnTT 증명 항으로 번역해 검사했다.
 x86 모델 쪽에서는 Linux가 네 프로세서 위에서 리셋부터 셸까지 부팅하고,
 GCC, Python, JIT이 있는 Java, nginx, Doom이 돌고,
 심지어 Lean이 모델 위에서 모델에 대한 증명을 검사한다.
+
+## 열린 질문
+
+README는 해결하지 못한 문제 열 가지를 열린 질문으로 적는다.
+
+| 주제                     | 질문                                                                                                                                      |
+| ------------------------ | ----------------------------------------------------------------------------------------------------------------------------------------- |
+| effect system            | contract가 시스템 호출, panic, 비종료 여부를 말할 수 있지만 문장마다 방식이 다르다. 이를 표면 언어의 effect system으로 통합할 수 있는가   |
+| contract 가독성          | AnTT를 모르는 사람이 읽을 수 있게 contract를 쓰는 방법과, 형식 기법을 쉽게 도입하게 하는 설계                                             |
+| abort-freedom            | 의미론이 스택과 힙 오버플로를 모델링하지만 이를 배제하는 장치는 아직 없다. 자원 한도를 contract에 어떻게 쓰고 최적화 백엔드에 넘길 것인가 |
+| liveness와 constant-time | 종료는 증명하지만 liveness나 타이밍과 side channel에 관한 보안 성질은 보이지 못한다                                                       |
+| FFI                      | C 호출은 선언된 contract를 공리로 받으며 결과 실행 파일을 덮는 정리가 없다. 언어 사이에 정리를 쉽게 합성할 수 있는가                      |
+| 커널 개발                | 고신뢰 커널 개발에 이상적이지만 freestanding target, 하드웨어 모델, 호출 규약을 따르지 않는 어셈블리 stub이 필요하다                      |
+| 더 많은 타깃             | 지금은 glibc 없는 x86-64 Linux뿐이다. 라이브러리 crate를 여러 아키텍처와 OS에 걸쳐 증명하는 방법                                          |
+| 검증 규모                | 지금은 사용자 공간의 Linux 프로세스 하나를 검증한다. 대규모 분산 시스템의 정리로 어떻게 키울 것인가                                       |
+| 점진적 도입              | 기존 Rust crate 그래프, 그리고 JavaScript, JVM, .NET 같은 다른 생태계에서 조금씩 도입하는 방법                                            |
+| 툴체인과 패키지 관리     | Bazel로 움직이는 monorepo를 전제하며 패키지 레지스트리는 없다                                                                             |
+
+이 가운데 contract 가독성, FFI, 점진적 도입,
+지속성은 아래 비평과 분석에서 댓글이 같은 문제를 짚은 대목과 겹친다.
+
+## 계보
+
+README는 가장 큰 빚을 진 연구를 갈래별로 밝힌다.
+
+Rust에서는 문법, 타입 시스템, MIR, 표준 라이브러리를 따르고,
+빌림 검사기(borrow checker)는 Polonius를 따른다.
+pinning 설계는 withoutboats의 Pinned Places 글에서 가져왔다.
+프로그램 논리는 Iris, RustBelt, RustHornBelt,
+RefinedRust, Nola 같은 RustBelt 계열 연구 위에 있다.
+MIR의 의미론은 MiniRust와 Miri, Interaction Trees, Choice Trees, VIP를 참고했다.
+종료와 deadlock 자유는 Leino 등과 Jacobs 등의 연구, Ghost Signals를 따른다.
+백엔드의 증명은 CompCert와 Concurrent CompCert,
+약한 메모리 모델 아래의 최적화 컴파일러 추론 연구를 따른다.
+generics는 Swift에서, 많은 최적화는 LLVM에서,
+컴파일러의 data-oriented 설계는 Zig에서, 할당기 설계는 Mimalloc에서 가져왔다.
+AnTT는 Cartesian cubical type theory와 higher inductive type을 구현하며
+cooltt, redtt, Agda, András Kovács의 cctt와 smalltt를 참고하고,
+라이브러리는 Lean과 Mathlib을 따른다.
+x86 모델은 표준적인 비결정적 연산 의미론으로 프로세서를 기술하고,
+명령어 의미론은 Intel과 AMD 매뉴얼 및 실험 데이터의
+합성에 기반하며, 메모리 모델은 x86-TSO다.
+전체 목록은 Rattle의 관련 연구 문서와 AnTT의 출처 문서, NOTICE에 있다.
 
 ## 분석
 
