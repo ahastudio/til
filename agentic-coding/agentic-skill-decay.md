@@ -108,7 +108,7 @@ Anthropic의 40만 세션 연구(중간 전문성이 검증된 성공을 높인�
 날카롭게 한다”고 한 것이 이 이동을 정당화한다 — 지식이 사람과 저장소 양쪽에
 쌓인다는 것이다.
 이것은 [포스트-AI 데이터 스택](../data/post-ai-data-stack.md)의 “판단을
-인프라에 encode하라”와 [Grok Bot](grok-bot-engineering.md)의 “판단을 스킬로
+인프라에 encode하라”와 [Grok Bot](../grok/grok-bot-engineering.md)의 “판단을 스킬로
 encode하라”와 정확히 같은 움직임이다.
 
 저자 스스로 “그 전략에 과투자하지 말라”는 단서를 다는 것이, 이 외부화의
@@ -206,7 +206,7 @@ Anthropic 연구가 틀렸다는 뜻이 아니라, “AI를 잘 쓰면 전문성
 곧 “의도적 반복 훈련”이라는 처방은 전문성 격차를 좁히는 게 아니라 벌린다 —
 가진 자는 에이전트로 증폭하고, 못 가진 자는 증폭할 판단이 없다.
 
-이 통찰은 이 저장소가 [Grok Bot](grok-bot-engineering.md)과 [포스트-AI 데이터
+이 통찰은 이 저장소가 [Grok Bot](../grok/grok-bot-engineering.md)과 [포스트-AI 데이터
 스택](../data/post-ai-data-stack.md)에서 본 “판단을 encode할 수 있는 소수가
 우위를 독점한다”는 패턴의 개인 학습판이다.
 AI 시대의 진짜 불평등은 도구 접근이 아니라, 그 도구가 준 것을 판단할 전문성의
@@ -232,7 +232,7 @@ AI 시대의 진짜 불평등은 도구 접근이 아니라, 그 도구가 준 �
 이 미결의 함의는 산업의 표류 방향에 있다.
 저자는 “검증에 전문성이 필요하다”는 쪽에 서지만, 산업의 인센티브(속도,
 자동 병합, 손 떼기)는 “추상화라 검증 불필요”라는 쪽으로 표류한다.
-[Grok Bot](grok-bot-engineering.md)의 자동 병합과 [FeatBench](featbench.md)의
+[Grok Bot](../grok/grok-bot-engineering.md)의 자동 병합과 [FeatBench](featbench.md)의
 스코프 크리프가 그 표류의 증거다.
 저자의 규범적 주장(검증하라)이 옳더라도, 산업이 그것을 추상화로 취급해
 검증을 건너뛰면, 검증 능력을 갖춘 전문가는 점점 드물어지고 그 드묾이 사고를

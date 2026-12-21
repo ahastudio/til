@@ -212,7 +212,7 @@ Robinhood가 규제 라이선스와 대차대조표와 신뢰를 가진 반면 �
 그러나 전체 스택을 자율적으로 관장하는 에이전트가 프롬프트 인젝션에
 당하거나 오작동하면, 그 피해는 한 거래가 아니라 자산 전체다.
 이 저장소가 [Codex 도구 레퍼런스](../codex/codex-tool-reference.md)에서 본
-“개인 앱에 연결된 에이전트의 공격 표면”과 [Grok Bot](../agentic-coding/grok-bot-engineering.md)의
+“개인 앱에 연결된 에이전트의 공격 표면”과 [Grok Bot](../grok/grok-bot-engineering.md)의
 “자율 실행”이 여기서 돈이라는 최고 위험 자산과 결합한다.
 바로 그 유용성의 원천 — 모든 것에 대한 접근 — 이, 침해가 일어났을 때 그것을
 전면적으로 만든다.

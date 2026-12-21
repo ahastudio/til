@@ -126,7 +126,7 @@ OpenClaw 홈페이지의 표제는 “The AI that really does things”다.
 그다음 이 저장소에 쌓인 OpenClaw 문서와 연결하고,
 홈페이지의 주장을 따져 보는 분석, 비평, 인사이트로 끝낸다.
 같은 범주의 제품으로 SpaceXSI의 Grok Bot이 있다.
-둘을 나란히 놓은 비교는 [Grok Bot 문서](../ai-tool/grok-bot.md)의 `OpenClaw와
+둘을 나란히 놓은 비교는 [Grok Bot 문서](../grok/grok-bot.md)의 `OpenClaw와
 나란히 보기` 절에 있다.
 
 ## 설치와 앱
@@ -309,19 +309,19 @@ TechCrunch의 같은 날 글은 Microsoft가 OpenClaw에서 공개적으로 영�
 
 ## Related
 
-- [SOUL.md](./soul-document.md): AI에게 “영혼”을 부여하는 설계 철학 분석
-- [ClawWork](./clawwork.md): 경제적 생존 관점의 AI 동료 벤치마크 정리
-- [OpenClaw 2.0](./openclaw-2.md): 2026년 8월 대규모 릴리스 공지와 그 해석
-- [Peter Steinberger 인터뷰](./peter-steinberger-interview-2026.md): 창시자가 말하는 개명, 인수 경쟁, 에이전트의 미래
-- [Build Your Own OpenClaw](./build-your-own-openclaw.md): 18단계로 경량 OpenClaw를 직접 만드는 튜토리얼
-- [MyClaw.ai](./myclaw.md): OpenClaw를 설치 없이 쓰게 해 주는 관리형 클라우드 호스팅
-- [Anthropic 프로바이더](./anthropic-provider.md): API 키와 Claude CLI 재사용 두 인증 방식
-- [Anthropic의 정책 모호성](./anthropic-policy-ambiguity.md): CLI 사용 재허용 발표를 둘러싼 HN 논의
-- [Gemini OAuth 계정 제한](./gemini-oauth-account-restriction.md): OpenClaw로 Gemini OAuth를 쓴 계정의 경고 없는 제한
-- [Antigravity 계정 정지 논란](./antigravity-tos-account-ban-risk.md): 서드파티 사용에 대한 약관과 트윗의 충돌
-- [OpenCode에서 끊긴 Claude Max](./opencode-claude-max-blocked.md): 구독 기반 인증이 막힌 사건
-- [Larry 글 요약](./2026-02-18-larry-skill-summary.md): OpenClaw 에이전트 Larry의 글 정리
-- [Grok Bot](../ai-tool/grok-bot.md): 사용자 대신 도구에 로그인하는 SpaceXSI의 봇, 위험과 구조를 나란히 비교
+- [SOUL.md](soul-document.md): AI에게 “영혼”을 부여하는 설계 철학 분석
+- [ClawWork](clawwork.md): 경제적 생존 관점의 AI 동료 벤치마크 정리
+- [OpenClaw 2.0](openclaw-2.md): 2026년 8월 대규모 릴리스 공지와 그 해석
+- [Peter Steinberger 인터뷰](peter-steinberger-interview-2026.md): 창시자가 말하는 개명, 인수 경쟁, 에이전트의 미래
+- [Build Your Own OpenClaw](build-your-own-openclaw.md): 18단계로 경량 OpenClaw를 직접 만드는 튜토리얼
+- [MyClaw.ai](myclaw.md): OpenClaw를 설치 없이 쓰게 해 주는 관리형 클라우드 호스팅
+- [Anthropic 프로바이더](anthropic-provider.md): API 키와 Claude CLI 재사용 두 인증 방식
+- [Anthropic의 정책 모호성](anthropic-policy-ambiguity.md): CLI 사용 재허용 발표를 둘러싼 HN 논의
+- [Gemini OAuth 계정 제한](gemini-oauth-account-restriction.md): OpenClaw로 Gemini OAuth를 쓴 계정의 경고 없는 제한
+- [Antigravity 계정 정지 논란](antigravity-tos-account-ban-risk.md): 서드파티 사용에 대한 약관과 트윗의 충돌
+- [OpenCode에서 끊긴 Claude Max](opencode-claude-max-blocked.md): 구독 기반 인증이 막힌 사건
+- [Larry 글 요약](2026-02-18-larry-skill-summary.md): OpenClaw 에이전트 Larry의 글 정리
+- [Grok Bot](../grok/grok-bot.md): 사용자 대신 도구에 로그인하는 SpaceXSI의 봇, 위험과 구조를 나란히 비교
 - [Muse](../ai-tool/meta-muse.md): 전용 가상 머신에서 일하는 Meta의 개인 에이전트
 - [Hermes Agent](../ai-tool/hermes-agent.md): 경험에서 스킬을 만드는 자기 학습형 에이전트
 
@@ -523,7 +523,7 @@ awesome-openclaw-usecases 저장소에서도 경고한다:
 팔 것이 없으니 사용자를 어느 쪽으로 보낼 이유도 없다는 것이다.
 
 이 구조는 기능 경쟁에서 한발 비켜선다.
-[Grok Bot](../ai-tool/grok-bot.md)의 페이지는 팀 단위 봇, 루틴 학습,
+[Grok Bot](../grok/grok-bot.md)의 페이지는 팀 단위 봇, 루틴 학습,
 예약 실행 같은 기능을 앞세우고 가격표를 따로 둔다.[^grokbot-home]
 OpenClaw의 페이지는 기능 목록을 짧게 두고 대신 누가 이 프로젝트를 소유하는지를
 길게 답한다.
@@ -540,7 +540,7 @@ OpenClaw의 페이지는 기능 목록을 짧게 두고 대신 누가 이 프로
 않기 때문에, 이 부분을 말로 채운 것이다.
 
 이 이동은 프로젝트의 성격이 바뀌었다는 신호로 읽을 수 있다.
-이 저장소의 [OpenClaw 2.0 문서](./openclaw-2.md)는 2026년 8월의 릴리스를 기여자
+이 저장소의 [OpenClaw 2.0 문서](openclaw-2.md)는 2026년 8월의 릴리스를 기여자
 933명, 풀 리퀘스트 1만 6천 개 이상의 규모로 정리한다.
 주말 프로젝트로 시작한 도구가 이 규모에 이르면 개인의 선의만으로는 릴리스 서명과
 보안 검토를 책임질 수 없고, 그 책임을 맡을 법인이 필요해진다.
@@ -559,7 +559,7 @@ OpenClaw의 페이지는 기능 목록을 짧게 두고 대신 누가 이 프로
 
 이 구조에서는 사용자의 기기가 서버 역할을 하고 모바일 앱과 채팅 앱은
 리모컨이 된다.
-[직접 만들어 보는 튜토리얼](./build-your-own-openclaw.md)이 이벤트 버스와 멀티
+[직접 만들어 보는 튜토리얼](build-your-own-openclaw.md)이 이벤트 버스와 멀티
 채널, WebSocket 통신을 중간 단계에서 도입하는 것도 같은 이유로 읽힌다.
 채널과 에이전트를 분리하는 층이 없으면 29개 채널을 붙일 수 없기 때문이다.
 이것도 이 문서의 해석이며, 홈페이지는 gateway의 내부 구조를 설명하지 않는다.
@@ -584,10 +584,10 @@ OpenAI는 재단의 후원자이며 창시자의 현재 소속이다.
 
 반대 증거는 이 저장소 안에 있다.
 [Gemini OAuth로 OpenClaw를 쓰다 Google AI Ultra 계정이 경고 없이 제한된
-사례](./gemini-oauth-account-restriction.md),
+사례](gemini-oauth-account-restriction.md),
 [Antigravity 약관을 둘러싼 계정 정지
-논란](./antigravity-tos-account-ban-risk.md),
-[OpenCode에서 Claude Max가 끊긴 일](./opencode-claude-max-blocked.md)은 모두
+논란](antigravity-tos-account-ban-risk.md),
+[OpenCode에서 Claude Max가 끊긴 일](opencode-claude-max-blocked.md)은 모두
 홈페이지가 보여 주지 않는 쪽의 이야기다.
 이 사례들이 OpenClaw 자체의 결함은 아니다.
 그러나 사용자가 OpenClaw를 쓰며 치른 비용인 것은 사실이고,
@@ -601,9 +601,9 @@ OpenAI는 재단의 후원자이며 창시자의 현재 소속이다.
 구독을 가져다 쓰는 방식은 사용자에게 값이 싸지만,
 그 구독을 팔았던 제공자가 이 사용을 허용하는지는 OpenClaw의 통제 밖이다.
 
-이 저장소의 [Anthropic 정책 모호성 문서](./anthropic-policy-ambiguity.md)는 CLI
+이 저장소의 [Anthropic 정책 모호성 문서](anthropic-policy-ambiguity.md)는 CLI
 방식 사용이 다시 허용됐다는 발표와 실제 시스템 동작이 달랐다는 논의를 정리한다.
-[Anthropic 프로바이더 문서](./anthropic-provider.md)는 OpenClaw가 API 키 방식과
+[Anthropic 프로바이더 문서](anthropic-provider.md)는 OpenClaw가 API 키 방식과
 Claude CLI 재사용 방식을 모두 지원하도록 문서를 고친 과정을 보여 준다.
 홈페이지는 이런 정책 변동에 대해 아무 말도 하지 않으며,
 모델을 고를 자유가 있다는 말만 한다.
@@ -626,7 +626,7 @@ GeekNews 스레드에서도 같은 걱정이 일찍 나왔다.
 셸 명령과 파일 쓰기를 하는 에이전트가 커뮤니티 스킬을 불러오면,
 스킬 하나가 사용자의 모든 권한을 갖게 된다.
 같은 범주의 제품에서 이 위험이 실제 사고로 이어진 사례가 [Grok Bot
-문서](../ai-tool/grok-bot.md)의 `사고 사례` 절에 정리돼 있다.
+문서](../grok/grok-bot.md)의 `사고 사례` 절에 정리돼 있다.
 
 홈페이지에 없는 답은 공식 블로그에 일부 있다.
 실행 승인에는 Ask, Auto, YOLO 세 모드가 있고,
@@ -681,7 +681,7 @@ Grok Bot은 반대로 자체 사용량을 요금제에 넣고 초과분을 토�
 위의 세 사례가 모두 이 고리에서 터졌다.
 구독은 사람이 쓰는 속도를 전제로 값이 매겨졌는데,
 상시 도는 에이전트는 그 전제를 깬다.
-이 점은 [Anthropic 정책 논의 문서](./anthropic-policy-ambiguity.md)가 구독
+이 점은 [Anthropic 정책 논의 문서](anthropic-policy-ambiguity.md)가 구독
 모델의 재정 구조로 짚었다.
 이 문서의 추론으로는, OpenClaw의 지속 가능성이 재단의 후원금보다 모델 제공자들이
 에이전트용 요금 체계를 열어 주느냐에 더 크게 좌우된다.
@@ -747,7 +747,7 @@ Grok Bot의 출시 글도 사용자 대신 도구에 로그인하고 컴퓨터�
 데이터가 기기를 떠나는 경로가 하루 한 번의 버전 확인뿐이라는 홈페이지의 주장은
 검증이 쉬운 쪽에 속한다.
 호스팅 서비스가 이미 생긴 것도 한 가지 단서다.
-[MyClaw](./myclaw.md)는 OpenClaw를 설치 없이 쓰게 해 주는 관리형
+[MyClaw](myclaw.md)는 OpenClaw를 설치 없이 쓰게 해 주는 관리형
 클라우드 호스팅이다.
 이 문서의 해석으로는, 소유를 내세운 프로젝트 위에 호스팅 사업이 생긴 것은 소유의
 비용이 설치와 운영의 번거로움이라는 점을 보여 준다.

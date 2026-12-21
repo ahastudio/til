@@ -123,7 +123,7 @@ The New Stack 기사에 따르면 Tan은 검증 스킬을
 사람을 루프의 가장 느린 구성 요소로 만든다는 논리다.
 기사는 월 2,000개라면 한 달 내내 리뷰해도 PR 하나에 5분 정도밖에 쓸 수 없으니,
 사람의 리뷰가 검증 계층이 될 수 없다고 계산한다.
-이 저장소의 `agentic-coding/grok-bot-engineering.md`도
+이 저장소의 `grok/grok-bot-engineering.md`도
 SpaceXAI 엔지니어 Lingxi Li가 `@poteto`의 월 2,000개 이상 PR을
 언급한 글을 다룬다.
 

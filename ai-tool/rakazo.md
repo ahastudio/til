@@ -126,7 +126,7 @@ GeekNews에서 dkkim1110은 봇마다 대화와 기억과 작업 이력을 따�
 ### 베타이며 비교 대상이 많다
 
 README는 베타라고 밝히고 일곱 제품의 대안이라고 쓴다.
-`ai-tool/grok-bot.md`와 `ai-tool/meta-muse.md`가 다룬 제품들은 상용 서비스인
+`grok/grok-bot.md`와 `ai-tool/meta-muse.md`가 다룬 제품들은 상용 서비스인
 반면 Rakazo는 셀프 호스팅이라는 점에서 같은 범주의 선택지가 아닐 수 있다.
 
 ## 인사이트

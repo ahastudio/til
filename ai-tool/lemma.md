@@ -457,7 +457,7 @@ v0.9.0만 해도 응답 형태 변경, 프로토콜 교체, 승인 권한 의미
 HN의 Show HN 글에는 살아 있는 댓글이 하나뿐이었다.
 ayushgautam은 이것이 grokbot과 무엇이 다르냐고 물었다.[^ayushgautam]
 작성자의 답글은 표시되지 않는 상태(dead)라 읽을 수 없었다.
-비교 대상인 xAI의 Grok Bot은 이 저장소의 `ai-tool/grok-bot.md`에서 다룬다.
+비교 대상인 xAI의 Grok Bot은 이 저장소의 `grok/grok-bot.md`에서 다룬다.
 Grok Bot이 자기 컴퓨터를 가진 봇이 사람의 도구에 로그인해 일하는 방식이라면,
 Lemma는 팟이라는 공유 상태와 권한 모델 안에
 에이전트를 두는 방식이라는 점이 다르다.
