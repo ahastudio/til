@@ -490,7 +490,7 @@ standup-post가 어제와의 차이를 인식하는 것은
 
 ## 관련 문서
 
-- [Claude Code Skills](./skills.md)
-- [Claude Skills 제작 완전 가이드](./claude-skills-guide.md)
-- [코드 리뷰 스킬 분석](./code-review-skill.md)
-- [Anthropic 공식 스킬 저장소](./skills-library.md)
+- [Claude Code Skills](skills.md)
+- [Claude Skills 제작 완전 가이드](claude-skills-guide.md)
+- [코드 리뷰 스킬 분석](code-review-skill.md)
+- [Anthropic 공식 스킬 저장소](skills-library.md)

@@ -17,7 +17,7 @@
 
 ## 핵심 개념: 하니스 엔지니어링의 확장
 
-[Codex를 이해하는 방법](./how-to-think-about-codex.md)에서
+[Codex를 이해하는 방법](how-to-think-about-codex.md)에서
 다룬 Model + Harness + Surfaces 프레임워크를 떠올려보자.
 
 Symphony는 이 구조의 위에 놓인 **오케스트레이션 레이어**다.
@@ -165,7 +165,7 @@ AgentRunner의 멀티턴 루프 설계:
 두 번째 턴부터 전체 프롬프트를 다시 보내지 않는다.
 워크스페이스 자체가 상태를 담고 있으므로,
 프롬프트는 “계속하라”면 충분하다.
-이것은 [Codex를 이해하는 방법](./how-to-think-about-codex.md)에서
+이것은 [Codex를 이해하는 방법](how-to-think-about-codex.md)에서
 다룬 **컨텍스트 컴팩션**의 실체다.
 
 교훈: 멀티턴 에이전트에서 **매번 전체 컨텍스트를 재전송하면

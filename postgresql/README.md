@@ -17,7 +17,7 @@ Mirror of the official PostgreSQL Git repository:
 
 <https://github.com/pgmq/pgmq>
 
-[PGMQ](./pgmq.md)
+[PGMQ](pgmq.md)
 
 ## Articles
 

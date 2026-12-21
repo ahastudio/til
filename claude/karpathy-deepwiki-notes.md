@@ -79,7 +79,7 @@ knowledge)**를 코드에서 직접 뽑아내는 강력한 방법이다.
 
 ## 관련 문서
 
-- [Karpathy's Claude Coding Notes](./karpathy-claude-coding-notes.md)
-- [Karpathy-Inspired Claude Guidelines](./karpathy-inspired-claude-guidelines.md)
+- [Karpathy's Claude Coding Notes](karpathy-claude-coding-notes.md)
+- [Karpathy-Inspired Claude Guidelines](karpathy-inspired-claude-guidelines.md)
 - [Vibe Coding](../agentic-coding/vibe-coding.md)
-- [Claude Code](../claude/claude-code.md)
+- [Claude Code](claude-code.md)

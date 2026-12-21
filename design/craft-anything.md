@@ -31,9 +31,9 @@ EffectCraft,
 DesignCraft, FigCraft, WordCraft, SoundCraft, DeckCraft, CADCraft, GridCraft,
 TextureCraft, MaterialCraft와 Craft Anything이 열여섯 개로 올라 있고,
 Tangency Labs의 커뮤니티 앱 SolidCraft가 따로 붙는다.
-모음 전체는 [ArtCraft Crafting Apps](./artcraft-apps.md)에서,
-이미지 편집 앱은 [PhotoCraft](./photocraft.md)에서,
-AI 이미지와 영상 스튜디오는 [ArtCraft](./artcraft.md)에서 다룬다.
+모음 전체는 [ArtCraft Crafting Apps](artcraft-apps.md)에서,
+이미지 편집 앱은 [PhotoCraft](photocraft.md)에서,
+AI 이미지와 영상 스튜디오는 [ArtCraft](artcraft.md)에서 다룬다.
 
 ## 동작 방식
 

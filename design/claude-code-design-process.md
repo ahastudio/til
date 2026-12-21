@@ -140,7 +140,7 @@ Chat은 발산, Code는 수렴.
 3. **낭비 산출물 감소** — 구현 후 버려지는 목업,
    레드라인, 스펙 문서가 사라진다.
 
-이것은 [Direct Design](./direct-design.md)의
+이것은 [Direct Design](direct-design.md)의
 핵심 논지와 정확히 일치한다.
 
 ### Lo-fi는 남고 Mid-fi가 사라진 이유
@@ -280,7 +280,7 @@ AI가 올바른 코드를 생성하기 위한
 
 ### 5. Taste가 컴파일러를 얻었다
 
-[Direct Design](./direct-design.md) 문서의 인용구
+[Direct Design](direct-design.md) 문서의 인용구
 “Taste now has a compiler”가 이 글의 핵심을
 한 문장으로 요약한다.
 취향과 판단력이 있는 사람이
@@ -292,5 +292,5 @@ AI가 올바른 코드를 생성하기 위한
 
 ## 관련 문서
 
-- [Direct Design](./direct-design.md)
+- [Direct Design](direct-design.md)
 - [Claude Code Best Practice](../claude/claude-code-best-practice.md)

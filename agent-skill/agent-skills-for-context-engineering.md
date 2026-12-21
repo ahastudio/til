@@ -170,4 +170,4 @@ Digital Brain, X-to-Book 같은 예제는 단순 데모가 아니라
 - [Agentic Engineering Patterns](../agentic-coding/agentic-engineering-patterns.md)
 - [File-Based Planning Workflow](../ai/file-based-planning-workflow.md)
 - [AI Coding Agent Guidelines](../agentic-coding/ai-coding-agent-guidelines.md)
-- [HuggingFace Skills](./huggingface-skills.md)
+- [HuggingFace Skills](huggingface-skills.md)

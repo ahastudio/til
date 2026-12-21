@@ -46,7 +46,7 @@ Databricks가 2026년에 내놓은 보고서 State of AI Agents의 안내 페이
 보여 주려는 것이다.
 에이전트를 여럿으로 나누는 구조가 이미 기업 도입의 기본 모양이 되어 간다는
 주장이며, 이 흐름은 [멀티 에이전트 조율 패턴 다섯
-가지](./multi-agent-coordination-patterns.md)처럼 조율 방식을 고르는 문제가 실무
+가지](multi-agent-coordination-patterns.md)처럼 조율 방식을 고르는 문제가 실무
 질문이 되었다는 배경과 맞닿아 있다.
 다만 페이지는 무엇을 멀티 에이전트 시스템 한 개로 세는지 밝히지 않는다.
 
@@ -92,9 +92,9 @@ Databricks가 2026년에 내놓은 보고서 State of AI Agents의 안내 페이
 
 배수 자체의 크기는 믿기 어렵더라도, 평가와 거버넌스가 에이전트 도입의 선행
 조건이라는 방향은 이 저장소의 다른 글과 맞는다.
-[Atlan의 글](./atlan-multi-agent-coordination-patterns.md)은 오케스트레이션
+[Atlan의 글](atlan-multi-agent-coordination-patterns.md)은 오케스트레이션
 코드를 쓰기 전에 맥락과 정의의 거버넌스를 설계하라고 하고, [Akka
-문서](./akka-multi-agent-coordination.md)는 에이전트를 늘리기 전에 한 에이전트로
+문서](akka-multi-agent-coordination.md)는 에이전트를 늘리기 전에 한 에이전트로
 충분한지 먼저 보라고 한다.
 세 자료가 서로 다른 말로 같은 순서를 가리킨다. 에이전트를 늘리는 일보다 그것을
 통제하고 평가하는 기반이 먼저다.

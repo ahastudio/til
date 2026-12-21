@@ -1,6 +1,6 @@
 # Product Backlog
 
-참고: [User Story](./user-story.md)
+참고: [User Story](user-story.md)
 
 ## DEEP
 

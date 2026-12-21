@@ -62,7 +62,7 @@ Hybrid라는 진화 방향이 뚜렷하며, DeepSeek V3가 사실상의 레퍼�
 | GLM-4.7 355B             | 2025-12-22 | 355B / 32B | GQA + QK-Norm | MLA 이전 기준선                       |
 | Xiaomi MiMo-V2 309B      | 2025-12-16 | 309B / 15B | 5:1 SWA       | 128토큰 초소형 로컬 윈도우 + MTP      |
 | Sarvam 30B / 105B        | 2026-03-03 | 30B–105B   | GQA / MLA     | 인도어 특화, 105B은 MLA 전환          |
-| [GLM-5](./glm-5.md) 744B | 2026-02-11 | 744B / 40B | MLA + DSA     | Huawei Ascend 학습                    |
+| [GLM-5](glm-5.md) 744B | 2026-02-11 | 744B / 40B | MLA + DSA     | Huawei Ascend 학습                    |
 | Mistral 3 Large          | 2025-12-02 | 673B / 41B | MLA           | DeepSeek V3 준복제                    |
 | Step 3.5 Flash 196B      | 2026-02-01 | 196B / 11B | GQA + 3:1 SWA | MTP-3으로 높은 처리량                 |
 | MiniMax M2.5 230B        | 2026-02-12 | 230B / 10B | GQA + QK-Norm | 선형/하이브리드 의도적 배제           |

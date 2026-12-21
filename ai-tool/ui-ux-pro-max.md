@@ -73,5 +73,5 @@ npx skills add \
 
 ## 관련 문서
 
-- [바이브코딩 UI/UX 디자인 스킬](./ui-ux-skills.md)
+- [바이브코딩 UI/UX 디자인 스킬](ui-ux-skills.md)
 - [Direct Design](../design/direct-design.md)

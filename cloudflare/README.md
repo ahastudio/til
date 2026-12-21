@@ -18,4 +18,4 @@
 
 ## Cloudflare Agents
 
-[Cloudflare Agents](./cloudflare-agents.md)
+[Cloudflare Agents](cloudflare-agents.md)

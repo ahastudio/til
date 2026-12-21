@@ -5,7 +5,7 @@
 
 관련 글:
 
-- [무신사 AI 네이티브 채용 3부작](./musinsa-ai-native-hiring.md)
+- [무신사 AI 네이티브 채용 3부작](musinsa-ai-native-hiring.md)
 
 ## 요약
 

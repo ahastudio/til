@@ -124,8 +124,8 @@ Source-Available로 분리된 이유가 있다. 이 스킬들이 Claude의
 
 ### 4. 기존 문서와의 관계
 
-이 저장소는 [Skills 개념 정리](./skills.md)의 "실체"이고,
-[제작 가이드](./claude-skills-guide.md)의 "완성된 결과물"이다.
+이 저장소는 [Skills 개념 정리](skills.md)의 "실체"이고,
+[제작 가이드](claude-skills-guide.md)의 "완성된 결과물"이다.
 개념(skills.md) → 만드는 법(claude-skills-guide.md) → 실전
 예제(anthropics/skills 저장소)로 이어지는 학습 경로가 완성된다.
 
@@ -139,6 +139,6 @@ Homebrew와 비슷한 패키지 매니저 패턴이다. 현재는 Anthropic 공�
 
 ## 관련 문서
 
-- [Claude Code Skills](./skills.md)
-- [Claude Skills 제작 완전 가이드](./claude-skills-guide.md)
-- [코드 리뷰 스킬 분석](./code-review-skill.md)
+- [Claude Code Skills](skills.md)
+- [Claude Skills 제작 완전 가이드](claude-skills-guide.md)
+- [코드 리뷰 스킬 분석](code-review-skill.md)

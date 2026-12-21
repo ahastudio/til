@@ -6,7 +6,7 @@
 
 ## Codex App Server
 
-[Codex App Server](./app-server.md) - Codex 하니스를
+[Codex App Server](app-server.md) - Codex 하니스를
 클라이언트에 노출하는 양방향 JSON-RPC API.
 
 <https://developers.openai.com/codex/app-server/>
@@ -40,7 +40,7 @@ brew install --cask codex-app
 
 ## Subagents
 
-[`Codex Subagents`](./subagents.md) -
+[`Codex Subagents`](subagents.md) -
 서브에이전트 기능 개요와 실전 프롬프트 예시.
 
 ## Codex Cloud

@@ -64,5 +64,5 @@ Veracode의 2025 보고서에 따르면 AI 생성 코드의 거의 절반이 보
 
 ## 관련 문서
 
-- [Vibe Coding](./vibe-coding.md)
+- [Vibe Coding](vibe-coding.md)
 - [거대 코딩 AI 시대의 소프트웨어 제품](../ai/software-products-in-the-age-of-big-coding-ais.md)

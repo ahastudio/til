@@ -171,8 +171,8 @@ AI에게 티켓을 읽히는 순간,
 
 ## 5. 관련 문서
 
-- [Claude Code](./claude-code.md)
-- [Claude Skills](./skills.md)
-- [Planning with Files](./planning-with-files.md)
+- [Claude Code](claude-code.md)
+- [Claude Skills](skills.md)
+- [Planning with Files](planning-with-files.md)
 - [Karpathy-Inspired Claude Guidelines]
   (../ai/karpathy-inspired-claude-guidelines.md)

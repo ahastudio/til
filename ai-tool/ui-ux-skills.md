@@ -7,7 +7,7 @@ AI 바이브코딩을 하면 보라색 그라데이션 중심의 천편일률적
 
 ## ui-ux-pro-max-skill
 
-→ [상세 문서](./ui-ux-pro-max.md)
+→ [상세 문서](ui-ux-pro-max.md)
 
 <https://github.com/nextlevelbuilder/ui-ux-pro-max-skill>
 

@@ -4,7 +4,7 @@ Tweet: <https://twitter.com/jiayuan_jy/status/2015998216517583211>
 
 GitHub Repository: <https://github.com/forrestchang/andrej-karpathy-skills>
 
-[Karpathy가 지적한 문제](./karpathy-claude-coding-notes.md)를 해결하기 위한
+[Karpathy가 지적한 문제](karpathy-claude-coding-notes.md)를 해결하기 위한
 실용적인 가이드라인.
 
 ## Karpathy가 지적한 세 가지 함정
@@ -100,5 +100,5 @@ curl -o CLAUDE.md \
 
 ## 관련 문서
 
-- [Karpathy's Claude Coding Notes](./karpathy-claude-coding-notes.md)
+- [Karpathy's Claude Coding Notes](karpathy-claude-coding-notes.md)
 - [Vibe Coding](../agentic-coding/vibe-coding.md)

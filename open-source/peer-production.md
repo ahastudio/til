@@ -149,8 +149,8 @@ Reddit의 사례에서 가장 눈에 띄는 점은 같은 활동이 같은 참�
 공유재의 지위가 참여자의 합의가 아니라 플랫폼의 약관과 계약에 달려 있다면,
 가치가 오를 때 그 지위가 철회될 수 있다는 뜻이다.
 이 점은 이 저장소의 [AI가 오픈소스를 파괴하고
-있다](./ai-is-destroying-open-source.md)와 [오픈소스는
-죽었다](./open-source-is-dead.md)가 다룬 문제와 맞닿아 있다.
+있다](ai-is-destroying-open-source.md)와 [오픈소스는
+죽었다](open-source-is-dead.md)가 다룬 문제와 맞닿아 있다.
 
 ### 동료 생산은 시장 바깥에서 시장의 입력이 된다
 

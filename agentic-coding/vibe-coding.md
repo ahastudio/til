@@ -29,12 +29,12 @@ Andrej Karpathy의 트윗:
 
 ## Spec-Driven Development
 
-[Spec-Driven Development](./spec-driven-development.md)
+[Spec-Driven Development](spec-driven-development.md)
 
 ## Articles
 
 [Most People Can't Vibe Code. Here's How We Fix That. - a16z](https://a16z.com/most-people-cant-vibe-code-heres-how-we-fix-that/)
-· [요약](./vibe-coding-for-consumers.md)
+· [요약](vibe-coding-for-consumers.md)
 
 [Agentic Coding: How I 10x'd My Development Workflow | by nicolas | Medium](https://medium.com/@dataenthusiast.io/e6f4fd65b7f0)
 
@@ -79,4 +79,4 @@ Andrej Karpathy의 트윗:
 
 ## Kent Beck의 Augmented Coding
 
-[Augmented Coding (증강 코딩)](./augmented-coding.md)
+[Augmented Coding (증강 코딩)](augmented-coding.md)

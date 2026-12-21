@@ -425,7 +425,7 @@ Baldessari가 던진 질문: "지루함이란 무엇인가? 반복이 지루한�
 ### 7. MLP와의 교차점
 
 같은 디렉토리에 있는
-[Minimum Lovable Product Era](./minimum-lovable-product-era.md)와
+[Minimum Lovable Product Era](minimum-lovable-product-era.md)와
 흥미로운 교차점이 있다.
 
 Elena Verna가 주장하는 MLP의 핵심 — **감정적으로 기쁨을 주는 제품** —

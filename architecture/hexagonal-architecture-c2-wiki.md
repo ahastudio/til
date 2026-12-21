@@ -40,7 +40,7 @@
 
 ---
 
-이 주제에 관한 [전체 글](./hexagonal-architecture-original-2005.md)을 웹사이트에 올렸다.
+이 주제에 관한 [전체 글](hexagonal-architecture-original-2005.md)을 웹사이트에 올렸다.
 
 마침내 여러 해가 지난 뒤, 나는 이 아키텍처가 무엇을 말하는지 더 잘 이해하게 되었고,
 이제는 이를 `PortsAndAdaptersArchitecture`라고 부르기 시작했다.
@@ -520,7 +520,7 @@ Unix 파이프와 비교해 보는 것도 꽤 흥미롭다.
 
 ---
 
-GoF 패턴 형식으로 더 길고 신중하게 설명한 [전체 글](./hexagonal-architecture-original-2005.md)을 보라.
+GoF 패턴 형식으로 더 길고 신중하게 설명한 [전체 글](hexagonal-architecture-original-2005.md)을 보라.
 
 1990년대 중반 어딘가부터 나는 대칭적인 아키텍처를 그리기 시작했다.
 그 그림에서는 데이터베이스를 스택의 맨 아래에 두지 않고,

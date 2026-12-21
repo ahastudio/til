@@ -131,8 +131,8 @@ SQLite의 경우 이 딜레마가 언어가 아니라 데이터베이스 파일�
 Turso, LiteFS, Litestream 같은 프로젝트를 통해 서버 사이드
 프로덕션 환경에서도 널리 쓰이는 데이터베이스로 자리 잡았다.
 이 저장소의 다른 SQLite 관련 문서들이 다루는 [SQLite 프로덕션
-교훈](./sqlite-in-production-lessons.md)이나 [strict 테이블
-권장](./prefer-strict-tables.md) 역시 같은 흐름 속에 있다.
+교훈](sqlite-in-production-lessons.md)이나 [strict 테이블
+권장](prefer-strict-tables.md) 역시 같은 흐름 속에 있다.
 
 SQLite가 원래 상정했던 사용처(단일 프로세스, 로컬 파일 하나를
 읽고 쓰는 임베디드 용도)에서는 외래 키 미적용이나 SQLITE_BUSY
@@ -370,7 +370,7 @@ souvlakee는 인기 있는 TypeScript ORM인 Drizzle이 여전히
 
 ### “기본값을 문제 삼는 글”의 반복은 그 자체로 SQLite 생태계 성숙의 신호다
 
-이 저장소에 이미 [strict 테이블을 권장하는 글](./prefer-strict-tables.md)이
+이 저장소에 이미 [strict 테이블을 권장하는 글](prefer-strict-tables.md)이
 있고, 이번 글이 그 문제의식을 한 단계 더 밀어붙여 포괄적인
 에디션 시스템까지 제안했다는 사실 자체가 눈여겨볼 만한
 패턴이다.

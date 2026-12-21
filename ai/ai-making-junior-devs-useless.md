@@ -192,7 +192,7 @@ AI 없이 고생하고도 성장하지 못한 사람들은 이 논증에
 ### 탈숙련의 위험은 능력 상실이 아니라 비가시성이다
 
 이 글의 진단은 실제 임상 연구로도 뒷받침된다.
-[AI 탈숙련 증거](./ai-deskilling-evidence.md)가 인용한
+[AI 탈숙련 증거](ai-deskilling-evidence.md)가 인용한
 폴란드 내시경 전문의 대조군 연구는 AI 보조를 제거하자
 종양 발견율이 28.4%에서 22.4%로 떨어졌음을 보였다.
 
@@ -221,7 +221,7 @@ AI를 쓰는 동안에는 발견율이 정상으로 보이기 때문에,
 가치를 “판단의 맥락을 설계하는 사람”으로 다시 정의한다.
 
 가장 확실한 확인은
-[아마존, AI 보조 코드 변경에 시니어 엔지니어 승인 의무화](./amazon-senior-engineer-signoff-ai-changes-2026.md)다.
+[아마존, AI 보조 코드 변경에 시니어 엔지니어 승인 의무화](amazon-senior-engineer-signoff-ai-changes-2026.md)다.
 반복된 프로덕션 장애 이후 아마존이 주니어·미드레벨의
 AI 보조 코드 변경에 시니어 승인을 의무화한 것은,
 “이전에 데어본 사람만 아는 실패 패턴”이라는 이 글의
@@ -291,7 +291,7 @@ AI와 함께 기본기를 익히는 새로운 학습 패러다임이
 
 ## 관련 문서
 
-- [AI 시대의 개발자 온보딩 회고](./ai-onboarding-retrospective.md)
+- [AI 시대의 개발자 온보딩 회고](ai-onboarding-retrospective.md)
 - [AI가 프로그래밍을 바꾼 방식: Karpathy의 진단](
   ./karpathy-ai-programming-impact.md)
 - [Vibe Coding](../agentic-coding/vibe-coding.md)

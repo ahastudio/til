@@ -749,12 +749,12 @@ TDD 워크플로우에서는 에이전트가 파일을 읽거나 검토된 diff�
 
 ## 관련 문서
 
-- [에이전틱 엔지니어링 9가지 생존 기술](./agentic-engineering-9-survival-skills.md)
-- [TDD in AI Era](./tdd-in-ai-era.md)
-- [Harness Engineering](./harness-engineering.md)
-- [AI Coding Agent Guidelines](./ai-coding-agent-guidelines.md)
-- [Verification Debt](./verification-debt.md)
-- [Vibe Coding and Agentic Engineering](./vibe-coding-and-agentic-engineering.md)
+- [에이전틱 엔지니어링 9가지 생존 기술](agentic-engineering-9-survival-skills.md)
+- [TDD in AI Era](tdd-in-ai-era.md)
+- [Harness Engineering](harness-engineering.md)
+- [AI Coding Agent Guidelines](ai-coding-agent-guidelines.md)
+- [Verification Debt](verification-debt.md)
+- [Vibe Coding and Agentic Engineering](vibe-coding-and-agentic-engineering.md)
 
 ---
 

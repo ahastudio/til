@@ -140,7 +140,7 @@ Finance와 Sales 에이전트는 각자 맞았고 supervisor가 두 숫자를 �
 따라서 이 문제는 어떤 패턴을 고르든 하위 에이전트가 둘 이상 같은 용어를 쓰는
 순간 생기며, 패턴을 바꿔서는 사라지지 않는다.
 작업을 맥락 단위로 나누라는 [Anthropic의 조율 패턴
-글](./multi-agent-coordination-patterns.md)의 원칙과 이어 보면, 나눈 맥락이 서로
+글](multi-agent-coordination-patterns.md)의 원칙과 이어 보면, 나눈 맥락이 서로
 겹치는 용어를 어떻게 정할지가 분해의 비용으로 따라온다고 읽을 수 있다.
 이는 글에 없는 해석이다.
 

@@ -8,7 +8,7 @@
 
 [Dominic Gannaway on Twitter: "Q: Is React a framework or a library? A: It's both." / Twitter](https://twitter.com/trueadm/status/1194567962784653312)
 
-![It's both](./images/react-is-both.png)
+![It's both](images/react-is-both.png)
 
 ## React 버전 15
 

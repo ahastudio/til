@@ -650,6 +650,6 @@ AI로 실제 업무 인프라를 구축하는 사람이
 
 ## 관련 문서
 
-- [Claude Code Best Practice](./claude-code-best-practice.md)
-- [gmoney의 Claude Code 실전 25가지 팁](./gmoney-25-tips.md)
-- [Boris Cherny Tips](./boris-cherny-tips.md)
+- [Claude Code Best Practice](claude-code-best-practice.md)
+- [gmoney의 Claude Code 실전 25가지 팁](gmoney-25-tips.md)
+- [Boris Cherny Tips](boris-cherny-tips.md)

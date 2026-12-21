@@ -9,7 +9,7 @@ HN 토론: <https://news.ycombinator.com/item?id=34267434> (129점, 59개 댓글
 Kent C. Dodds가 2022년 11월 21일에 쓴 글로, 자신의 사이트 kentcdodds.com의
 데이터베이스를 Fly.io의 Postgres·Redis 클러스터에서 LiteFS 위의 SQLite로 옮긴
 과정을 적었다.
-[LiteFS](./litefs.md)는 SQLite 파일을 여러 노드에 복제하는 Fly.io의 분산 파일
+[LiteFS](litefs.md)는 SQLite 파일을 여러 노드에 복제하는 Fly.io의 분산 파일
 시스템이다.
 
 이전의 동기는 세 가지다.

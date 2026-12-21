@@ -16,7 +16,7 @@ Inkling 2 Small은 총 5,940억 매개변수에 활성 170억인 전문가
 이전 모델들의 점수를 크게 넘어섰고 향상은 에이전트 코딩, 비전, 지식 노동,
 추론에서 왔다고 한다.
 점수의 원천으로는 더 효율적인 사전 학습과 크고 통합된 강화학습(RL) 실행을 든다.
-첫 세대 모델은 [Inkling](./inkling-open-weights-model.md) 문서에서 다룬다.
+첫 세대 모델은 [Inkling](inkling-open-weights-model.md) 문서에서 다룬다.
 
 공개 방식은 먼저 닫힌 가중치다.
 Inkling 2 Small은 우선 Tinker에서만 쓸 수 있고,

@@ -92,7 +92,7 @@ Worker의 검증 대기.
 병렬 에이전트의 병목은 컴퓨팅이 아니라 **명확한 작업 정의**다. FD 시스템은
 에이전트에게 자율성을 부여하기 위해 인간이 먼저 명세를 완성해야 한다는 점을
 정면으로 수용한다. “스펙 없이 에이전트를 풀어놓으면 결과도 없다”는 원칙이다.
-이것은 [Spec-Driven Development](./spec-driven-development.md) 의 실전 구현이다.
+이것은 [Spec-Driven Development](spec-driven-development.md) 의 실전 구현이다.
 
 [1인간 1에이전트 실험](one-human-one-agent.md)이 “수백 에이전트 스웜보다 1:1
 협업이 낫다”고 결론 낸 것과 정확히 같은 결이다.
@@ -254,7 +254,7 @@ Schipper가 `/fd-verify`에서 “현재 상태를 커밋”하는 첫 단계를
 
 ### “코드는 거의 공짜다”와의 접점
 
-[에이전틱 엔지니어링 패턴 #1](./agentic-engineering-patterns.md)
+[에이전틱 엔지니어링 패턴 #1](agentic-engineering-patterns.md)
 은 코딩 에이전트로 인해 코드 작성 비용이 거의 0에 수렴한다고 주장한다. FD
 시스템은 이 전제 위에서 작동한다. 코드 생성이 공짜라면, **가치의 원천은 “무엇을
 만들지”를 정의하는 스펙**으로 이동한다. 300개 이상의 FD를 작성한 Schipper의
@@ -268,7 +268,7 @@ Schipper가 `/fd-verify`에서 “현재 상태를 커밋”하는 첫 단계를
 
 ### Red/Green TDD와 `/fd-verify`의 구조적 유사성
 
-[에이전틱 엔지니어링 패턴 #2](./agentic-engineering-patterns.md)
+[에이전틱 엔지니어링 패턴 #2](agentic-engineering-patterns.md)
 의 Red/Green TDD는 “테스트 실패 확인 → 구현 → 테스트 통과 확인”의 3단계다.
 `/fd-verify`의 “커밋 → 교정 → 검증”과 구조가 동형이다:
 
@@ -284,7 +284,7 @@ Schipper가 `/fd-verify`에서 “현재 상태를 커밋”하는 첫 단계를
 
 ### 골빈해커 프롬프팅 플로우의 “검토 12단계”와의 관계
 
-[골빈해커의 프롬프팅 플로우](./golbin-agent-prompting-flow.md) 는 18단계 중
+[골빈해커의 프롬프팅 플로우](golbin-agent-prompting-flow.md) 는 18단계 중
 구현이 1단계, 검토가 12단계다. 이 극단적 비율은 `/fd-deep`과 `/fd-verify`의 설계
 철학과 정확히 공명한다:
 
@@ -299,7 +299,7 @@ Schipper가 `/fd-verify`에서 “현재 상태를 커밋”하는 첫 단계를
 
 ### 에이전틱 소프트웨어 레벨과의 위치
 
-[에이전틱 소프트웨어의 5단계](./agentic-software-levels.md) 에서 FD 시스템은
+[에이전틱 소프트웨어의 5단계](agentic-software-levels.md) 에서 FD 시스템은
 어디에 위치하는가?
 
 - **Level 1** (도구를 갖춘 에이전트): 각 Worker 윈도우
@@ -315,7 +315,7 @@ Schipper가 `/fd-verify`에서 “현재 상태를 커밋”하는 첫 단계를
 
 ### AI 코딩 에이전트 가이드라인과의 정합성
 
-[AI 코딩 에이전트 가이드라인](./ai-coding-agent-guidelines.md) 의 핵심 원칙과 FD
+[AI 코딩 에이전트 가이드라인](ai-coding-agent-guidelines.md) 의 핵심 원칙과 FD
 시스템의 대응:
 
 | 가이드라인 원칙       | FD 시스템의 구현        |
@@ -378,10 +378,10 @@ Schipper가 `/fd-verify`에서 “현재 상태를 커밋”하는 첫 단계를
 ## 관련 문서
 
 - [File-based Planning Workflow](../ai/file-based-planning-workflow.md)
-- [Spec-Driven Development](./spec-driven-development.md)
-- [에이전틱 엔지니어링 패턴 #1: 코드는 거의 공짜다](./agentic-engineering-patterns.md)
-- [에이전틱 엔지니어링 패턴 #2: Red/Green TDD](./agentic-engineering-patterns.md)
-- [에이전틱 소프트웨어의 5단계](./agentic-software-levels.md)
-- [골빈해커의 코딩 에이전트 프롬프팅 플로우](./golbin-agent-prompting-flow.md)
+- [Spec-Driven Development](spec-driven-development.md)
+- [에이전틱 엔지니어링 패턴 #1: 코드는 거의 공짜다](agentic-engineering-patterns.md)
+- [에이전틱 엔지니어링 패턴 #2: Red/Green TDD](agentic-engineering-patterns.md)
+- [에이전틱 소프트웨어의 5단계](agentic-software-levels.md)
+- [골빈해커의 코딩 에이전트 프롬프팅 플로우](golbin-agent-prompting-flow.md)
 - [에이전트 스킬: 컨텍스트 엔지니어링](../agent-skill/agent-skills-for-context-engineering.md)
-- [AI 코딩 에이전트 가이드라인](./ai-coding-agent-guidelines.md)
+- [AI 코딩 에이전트 가이드라인](ai-coding-agent-guidelines.md)

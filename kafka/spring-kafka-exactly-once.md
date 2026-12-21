@@ -128,7 +128,7 @@ Spring의 EOS 구현에서 결정적 설계는
 개발자는 트랜잭션 경계를 직접 다루지 않는다.
 
 이 이전이 중요한 이유는 정확히 한 번의 실수 여지를 없애기 때문이다.
-앞선 [exactly-once-semantics](./exactly-once-semantics.md) 문서가 보였듯,
+앞선 [exactly-once-semantics](exactly-once-semantics.md) 문서가 보였듯,
 정확히 한 번의 핵심은 오프셋 커밋과 결과 쓰기를
 같은 트랜잭션에 원자적으로 묶는 것이다.
 개발자가 이 묶음을 손으로 관리하면
@@ -193,7 +193,7 @@ KIP-447이 스스로 명시한 한계가 이 문서에는 없다.
 
 이 절충이 중요한 이유는 정확히 한 번을 켜는 결정이
 성능 문제가 아니라 가용성 문제이기 때문이다.
-[exactly-once-semantics](./exactly-once-semantics.md)에서 인용된 처리량 수치,
+[exactly-once-semantics](exactly-once-semantics.md)에서 인용된 처리량 수치,
 곧 최소 한 번 대비 3% 감소는 이 기능의 비용을 과소평가하게 만든다.
 진짜 비용은 평균 처리량이 아니라 장애 시의 행동에 있다.
 컨슈머가 비정상 종료하면 그 파티션은 타임아웃이 만료될 때까지 막힌다.
@@ -221,7 +221,7 @@ LSO는 그보다 낮은 오프셋의 결정이 모두 끝난 지점을 가리킨
 롤백이 일어나도 그 부수 효과는 되돌려지지 않는다.
 Kafka 트랜잭션은 Kafka 안의 쓰기만 원자적으로 관리하며,
 처리 중 발생한 외부 부수 효과는 그 경계 밖이다.
-[exactly-once-semantics](./exactly-once-semantics.md)에서 nicktelford가 짚은 한계가
+[exactly-once-semantics](exactly-once-semantics.md)에서 nicktelford가 짚은 한계가
 Spring 사용자에게도 그대로 적용된다.
 
 문서가 이 한계를 정확히 명시한 것은 정직하지만,
@@ -345,7 +345,7 @@ Spring은 이 모두를 컨테이너 뒤로 숨겨,
 정확히 한 번의 이론은 소수 전문가의 것이었다.
 프레임워크가 그것을 설정 가능한 기능으로 만들면,
 평범한 애플리케이션 개발자도 그 보장을 쓴다.
-이것은 [kafka-streams-core-concepts](./kafka-streams-core-concepts.md)에서
+이것은 [kafka-streams-core-concepts](kafka-streams-core-concepts.md)에서
 `processing.guarantee=exactly_once` 한 줄이 한 것과 같은 대중화이며,
 Spring은 그 대중화를 자바 엔터프라이즈 생태계로 확장한다.
 
@@ -389,7 +389,7 @@ Spring, Kafka Streams, raw Kafka가 모두 정확히 한 번을 제공하지만,
 그 보장의 경계는 셋 다 같은 자리,
 곧 Kafka와 외부 시스템의 통합 지점에서 무너진다.
 이 문서의 읽기·처리는 최소 한 번이라는 단서와
-[exactly-once-semantics](./exactly-once-semantics.md)의 외부 DB 쓰기 한계는
+[exactly-once-semantics](exactly-once-semantics.md)의 외부 DB 쓰기 한계는
 같은 경계를 가리킨다.
 프레임워크가 아무리 우아해도
 정확성은 Kafka라는 섬을 벗어나면 다시 약속되지 않는다.

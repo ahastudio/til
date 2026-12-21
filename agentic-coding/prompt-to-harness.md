@@ -47,7 +47,7 @@ Fowler/Böckeler의 분류는 기존의 "AI 제어"를 인간 소프트웨어 �
 재해석한다. 컴파일러와 린터를 "결정론적 피드백 하네스"로 보면, 이미 수십 년간 사용된
 도구들이 에이전트 하네스의 일부가 된다. 새로운 발명이 아니라 기존 엔지니어링 규율의
 에이전트 영역으로의 확장이다.
-[하네스 엔지니어링 종합 보고서](./harness-engineering-comprehensive-report.md)는
+[하네스 엔지니어링 종합 보고서](harness-engineering-comprehensive-report.md)는
 Böckeler의 3분류 중 "behaviour harness"가 가장 미성숙하다는 관찰을 산업 전체의
 근본 병목으로 격상시킨다 — 결정론적 피드백은 성숙했지만 "의도한 기능을 올바르게
 수행하는가"의 판정이 여전히 미해결이라는 진단이다.
@@ -92,7 +92,7 @@ Chad Fowler의 "Relocating Rigor" 개념 차용은 적확하며, 단순한 유�
 이것은 클라우드 인프라와 같은 경로다. AWS가 일반화되자 인프라 엔지니어링보다 그 위의
 아키텍처 설계가 더 중요해졌다. 모델 성능이 상향 평준화될수록 하네스 설계가 에이전트
 품질을 결정하는 주된 변수가 된다.
-[AI 이후의 소프트웨어 — 하네스 시대의 개막](./software-after-ai-harness-era.md)이
+[AI 이후의 소프트웨어 — 하네스 시대의 개막](software-after-ai-harness-era.md)이
 Tunguz의 관점에서 같은 이동을 “SaaS에서 하네스로”라는 시장 구조 변화로 정식화하며,
 하네스가 1990년대 미들웨어가 차지했던 위치를 AI 시대에 차지한다고 분석한다.
 [의도 부채](intent-debt.md)가 말하는 “에이전트가 해소할 수 없는 부채”도 결국 하네스 안의 자연어 가이드(AGENTS.md, ADR) 레이어로 흡수되어야 한다.
@@ -141,7 +141,7 @@ Claude Code harness, Cursor rules 같은 실천들이 이미 존재하지만 통
 
 엄밀함의 이동이 계속된다면, 다음 단계는 메타 하네스를 설계하는 메타 메타 하네스가 될
 것이다. 그 끝이 어디인지는 아직 아무도 모른다.
-[Harness Engineering](./harness-engineering.md)이 “하네스 엔지니어링의 재귀적
+[Harness Engineering](harness-engineering.md)이 “하네스 엔지니어링의 재귀적
 본질”로 표현한 것이 정확히 이 지점이다 — AGENTS.md를 AI가 작성하고 엔트로피 관리
 에이전트를 AI가 만든다면, 인간이 마지막으로 남는 “방향 제시” 역할조차 자동화 가능성을
 내포한다는 우려다.

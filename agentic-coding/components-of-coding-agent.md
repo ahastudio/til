@@ -45,7 +45,7 @@ LLM은 다음 토큰 예측 모델이고,
 모델 경쟁이 수렴하는 시점에서 경쟁 우위는 하네스 설계로 이동한다.
 Claude Code와 Codex CLI의 차이는 Claude와 GPT의 차이보다
 감싸는 소프트웨어의 차이에서 더 많이 나온다.
-이 명제는 [Harness Engineering](./harness-engineering.md)에서
+이 명제는 [Harness Engineering](harness-engineering.md)에서
 LangChain 벤치마크가 모델을 고정한 채 하네스만 바꿔 점수를 52.8%에서 66.5%로
 끌어올린 사례로 정량 입증된다.
 
@@ -103,7 +103,7 @@ Yokohiii는 이 글의 핵심 가치와 함께 암묵적 위험을 지적한다.
 문맥 상속의 범위, 하위 에이전트 간 통신,
 실패 시 복구 전략 같은 실질적 도전이 빠져 있다.
 이 부분은 별도의 글로 다룰 만한 깊이가 있다.
-[Anthropic의 장기 실행 하네스 설계 글](./harness-design-long-running-apps.md)이
+[Anthropic의 장기 실행 하네스 설계 글](harness-design-long-running-apps.md)이
 세 에이전트(Planner/Generator/Evaluator) 간 파일 기반 통신과 “스프린트 계약”
 프로토콜을 구체적으로 다루어 이 빈자리를 부분적으로 메운다.
 
@@ -123,7 +123,7 @@ Raschka의 여섯 가지 구성 요소를 운영체제에 대응시키면 구조
 에이전트 설계에 직접 적용 가능하다는 뜻이다.
 "최근은 풍부하게, 과거는 공격적으로" 압축하는 전략은
 LRU 캐시 교체 정책의 변형이다.
-[하네스 엔지니어링 종합 보고서](./harness-engineering-comprehensive-report.md)가
+[하네스 엔지니어링 종합 보고서](harness-engineering-comprehensive-report.md)가
 LangGraph의 durable execution을 WAL과, OpenHands의 이벤트 소싱을 분산 시스템
 패턴과 직접 동형으로 분석한 것도 같은 통찰의 연장이다 — 에이전트 하네스 설계는
 새 분야가 아니라 검증된 시스템 패턴의 이식이다.

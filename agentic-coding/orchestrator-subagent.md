@@ -300,7 +300,7 @@ Mythos Preview에서 독립 병렬은 650만 토큰으로 21개를, 스웜은 2,
 디렉터리로 한정하면 토큰당 취약점은 비슷했다.
 두 방법이 공통으로 찾은 것은 12개뿐이라 서로를 대체하기보다 보완한다고
 평가한다.[^anthropic-multiagent]
-이 실험은 [멀티 에이전트는 저절로 협력하지 않는다](./multi-agent-patterns.md)에
+이 실험은 [멀티 에이전트는 저절로 협력하지 않는다](multi-agent-patterns.md)에
 따로 정리했다.
 
 논문 하나는 조율 전략을 과제 유형에 따라 고르는 라우팅을 실험했다.
@@ -309,7 +309,7 @@ Mythos Preview에서 독립 병렬은 650만 토큰으로 21개를, 스웜은 2,
 에이전트가 최선이었다.
 조율을 더하면 평가자가 틀렸다고 보는 외부 인용이 덧붙는다는 설명이다.[^arxiv]
 이 논문은 [기업 멀티 에이전트의 조율 전략 동적
-선택](./dynamic-coordination-strategy-selection.md)에 정리했다.
+선택](dynamic-coordination-strategy-selection.md)에 정리했다.
 
 Databricks는 자사 보고서 안내에서 기업이 단일 챗봇에서 멀티 에이전트 시스템으로
 옮겨 가며 그 시스템이 4개월이 안 되는 기간에 327% 늘었다고 쓴다.
@@ -333,7 +333,7 @@ AZD for Beginners의 조율 패턴 문서는 Service Bus 전달이 최소 한 �
 그래프를 쓰며, 부분 실패는 오류 표시를 단 부분 결과로 돌려주고, 재시도는 최대 세
 번 뒤 dead-letter queue로 보내라고 한다.[^azd]
 이 과는 [AZD for Beginners의 멀티 에이전트 조율
-패턴](./azd-multi-agent-coordination-patterns.md)에 정리했다.
+패턴](azd-multi-agent-coordination-patterns.md)에 정리했다.
 
 ## Cursor
 

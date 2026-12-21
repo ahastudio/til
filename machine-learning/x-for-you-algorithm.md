@@ -278,7 +278,7 @@ Twitter가 시범 운영하는 “Under the Hood” 투명성 도구 — 자기 
 
 ## 참고
 
-- 관련 문서: [Twitter's Recommendation Algorithm](twitter-recommendation.md), [Dogwood: 도구 호출 이력을 검사해 AI 에이전트를 규제하는 시간 논리 정책 언어](../security/dogwood-agent-runtime-verification.md), [Grok Bot: 당신의 도구에 로그인해 일을 끝내오는 AI 팀원](../ai-tool/grok-bot.md)
+- 관련 문서: [Twitter's Recommendation Algorithm](twitter-recommendation.md), [Dogwood: 도구 호출 이력을 검사해 AI 에이전트를 규제하는 시간 논리 정책 언어](../security/dogwood-agent-runtime-verification.md), [Grok Bot: 당신의 도구에 로그인해 일을 끝내오는 AI 팀원](../grok/grok-bot.md)
 
 ---
 

@@ -1,7 +1,7 @@
 # Python 프로젝트 시작하기
 
 아래 내용은 더이상 유효하지 않습니다.
-[새 문서를 참고해 주세요](./setup-python-project.md).
+[새 문서를 참고해 주세요](setup-python-project.md).
 
 ---
 

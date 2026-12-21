@@ -36,4 +36,4 @@ Shields.io: Quality metadata badges for open source projects
 
 ## GitHub Code Intelligence
 
-- [GitNexus](./gitnexus.md)
+- [GitNexus](gitnexus.md)

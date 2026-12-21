@@ -380,7 +380,7 @@ SQS는 중복을 감지하지 못한다.
 읽는 것보다 한 번 재현해 보는 편이 빠르다.
 ElasticMQ는 SQS 호환 API를 제공하는 가벼운 서버라 이 실험에 적합하다.
 [kumo](../golang/kumo.md), [floci](../tool/floci.md),
-[MiniStack](./ministack.md) 같은 로컬 AWS 에뮬레이터도 같은 `4566` 포트에서 쓸 수 있다.
+[MiniStack](ministack.md) 같은 로컬 AWS 에뮬레이터도 같은 `4566` 포트에서 쓸 수 있다.
 
 ```bash
 # ElasticMQ 실행 (SQS 호환)

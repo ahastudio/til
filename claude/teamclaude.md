@@ -224,7 +224,7 @@ IP에 걸리는 429와 계정에 걸리는 429를 구분한다.
 에이전트가 그 속도를 깨는 순간 흔들린다.
 같은 압력을 다른 쪽에서 보면 [codex-lb](../codex/codex-lb.md)는
 Codex 계정을 로드 밸런서로 묶고,
-[Claude Code 다중 계정](./claude-code-multi-account.md)은
+[Claude Code 다중 계정](claude-code-multi-account.md)은
 공식 설정 폴더로 계정을 가르는 길을 설명한다.
 세 문서는 같은 요구가 도구마다 다른 수준(분리, 풀링, 자동 회전)으로 나타난다는
 점을 보여 준다.

@@ -2,11 +2,11 @@
 
 ## 오픈소스 설치형 VPN 솔루션
 
-- [WireGuard](./wireguard.md) - 리눅스 커널 내장. 최고 성능. ~4,000줄 코드라
+- [WireGuard](wireguard.md) - 리눅스 커널 내장. 최고 성능. ~4,000줄 코드라
   감사 용이. 기기가 많아지면 설정 관리가 복잡해지는 게 단점.
 - [WG-Easy](https://github.com/wg-easy/wg-easy) - WireGuard에 웹 UI를 씌운 것.
   Docker 한 줄이면 시작. 가장 쉽게 WireGuard를 쓰는 법.
-- [Headscale](./headscale.md) - Tailscale 컨트롤 서버의 오픈소스 구현체. 공식
+- [Headscale](headscale.md) - Tailscale 컨트롤 서버의 오픈소스 구현체. 공식
   Tailscale 클라이언트를 그대로 사용 가능. mesh 네트워크, NAT 자동 통과, ACL
   지원.
 - [NetBird](https://github.com/netbirdio/netbird) - 제로 트러스트 + P2P. SSO
@@ -18,9 +18,9 @@
   탐지 회피.
 - [Algo VPN](https://github.com/trailofbits/algo) - 클라우드(AWS, GCP, DO 등)에
   WireGuard를 자동 배포. "배포하고 잊기" 방식. 관리 부담 최소.
-- [Tailscale](./tailscale.md) - WireGuard 기반 SaaS. 설정 거의 불필요. 개인
+- [Tailscale](tailscale.md) - WireGuard 기반 SaaS. 설정 거의 불필요. 개인
   무료. 컨트롤 서버가 비공개라 셀프 호스팅 불가(→ Headscale).
-- [Pritunl](./pritunl.md) - OpenVPN/IPsec/WireGuard 통합 서버. 웹 UI 제공. 여러
+- [Pritunl](pritunl.md) - OpenVPN/IPsec/WireGuard 통합 서버. 웹 UI 제공. 여러
   프로토콜을 한곳에서 관리.
 
 ## Headscale vs Pritunl

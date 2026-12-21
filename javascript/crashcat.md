@@ -144,7 +144,7 @@ updateWorld(world, listener, 1 / 60);
 
 ## Matter.js와 비교
 
-[Matter.js](./matter-js.md)가 2D 물리 엔진인 반면,
+[Matter.js](matter-js.md)가 2D 물리 엔진인 반면,
 crashcat은 3D 물리 엔진이다.
 crashcat은 순수 JavaScript로 작성되어
 WASM 기반 엔진 대비 번들 크기가 작고

@@ -22,7 +22,7 @@ Security*의 발췌라고 밝힌다.
 글의 논지는 다섯 가지다.
 
 첫째, 분산 SQLite는 엣지(edge) 데이터베이스로 팔린다.
-Cloudflare D1, Fly.io의 [LiteFS](./litefs.md), Turso가 대표적이며, 쓰기를 받는
+Cloudflare D1, Fly.io의 [LiteFS](litefs.md), Turso가 대표적이며, 쓰기를 받는
 기본 데이터베이스가 한 곳에 있고 SQLite의 쓰기 선행 로그(WAL)를 비동기로 다른
 리전에 흘려보내는 구조가 거의 같다고 한다.
 이 구조에서는 읽기만 엣지에서 처리되고 쓰기는 중앙으로 전달되어야 한다.
@@ -68,7 +68,7 @@ SQLite를 백엔드로 미는 흐름은 엣지 컴퓨팅 업체들이 데이터 
 일관성 보정이 앱의 문제가 된다.
 저자는 이 구조를 Postgres의 읽기 복제본과 다르지 않다고 보고, 그렇다면 오래된
 기능이 많은 Postgres를 쓰는 편이 낫다고 결론을 낸다.
-[LiteFS 이전 사례](./postgres-to-litefs-migration.md)에서 쓰기 요청을 기본
+[LiteFS 이전 사례](postgres-to-litefs-migration.md)에서 쓰기 요청을 기본
 리전으로 `fly-replay` 하는 방식으로 이 문제를 앱 코드에서 푼 것이 글이 말하는
 앱과 인프라의 결합의 한 예다.
 
@@ -145,7 +145,7 @@ GeekNews의 aer0700도 어느 쪽이 최선이냐보다
 ### 분산이 필요해진 시점이 선택의 기준이 된다
 
 Ben Johnson의 답은 처음에는 단일 노드 SQLite로 시작하고
-[Litestream](./litestream.md) 같은 백업을 붙이다가, 수평 확장이 필요해지면
+[Litestream](litestream.md) 같은 백업을 붙이다가, 수평 확장이 필요해지면
 LiteFS로 넘어가라는 순서다.
 이 순서는 Kerkour의 결론(처음부터 Postgres)과 시작점만 다르고, 어느 쪽도 분산
 SQLite를 처음부터 고르라고 하지 않는다.

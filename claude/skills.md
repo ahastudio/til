@@ -280,9 +280,9 @@ CLI 등 17개 이상의 에이전트 도구에서 사용할 수 있다.
 
 ## 관련 문서
 
-- [Claude Skills 제작 완전 가이드](./claude-skills-guide.md)
-- [코드 리뷰 스킬 분석](./code-review-skill.md)
-- [Anthropic 공식 스킬 저장소](./skills-library.md)
+- [Claude Skills 제작 완전 가이드](claude-skills-guide.md)
+- [코드 리뷰 스킬 분석](code-review-skill.md)
+- [Anthropic 공식 스킬 저장소](skills-library.md)
 
 ---
 

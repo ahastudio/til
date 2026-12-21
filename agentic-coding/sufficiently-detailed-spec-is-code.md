@@ -194,7 +194,7 @@ Dijkstra의 “좁은 인터페이스” 논증은 강력하지만, 맥락이 �
 이 글의 가장 핵심적인 통찰은 피할 수 없는 복잡성(essential complexity)이
 명세든 코드든 어딘가에 반드시 존재해야 한다는 것이다. 명세가 코드를 대체하는
 것이 아니라, 명세가 정밀해질수록 코드에 수렴한다. 이것은
-[검증 부채](./verification-debt.md)의 다른 얼굴이다 — 명세가 부정확하면
+[검증 부채](verification-debt.md)의 다른 얼굴이다 — 명세가 부정확하면
 그 부정확성이 구현에 전이되고, 정확하면 명세 자체가 코드가 된다.
 
 hintymad는 이 논증이 Brooks의 《No Silver Bullet》과 동일한 구조임을 지적한다.[^hintymad]
@@ -232,7 +232,7 @@ svara는 정보 이론의 관점으로 이 불안정성의 본질을 설명한�
 
 ### 4. Symphony 비판은 SDD 논의의 필수 반론이다
 
-이 글은 [Spec-Driven Development](./spec-driven-development.md)의
+이 글은 [Spec-Driven Development](spec-driven-development.md)의
 장밋빛 서사에 대한 날카로운 반론이다. SDD가 “명세를 실행 가능한 문서로
 다루자”고 제안할 때, 이 글은 묻는다: 실행 가능할 만큼 상세한 명세는 이미
 코드 아닌가? 두 글을 함께 읽으면 균형 잡힌 시각을 얻을 수 있다. 명세가
@@ -242,7 +242,7 @@ svara는 정보 이론의 관점으로 이 불안정성의 본질을 설명한�
 
 가장 실용적인 교훈은 이것이다: 에이전틱 코딩의 마케팅이 약속하는 것(“명세만
 쓰면 코드는 알아서”)과 효과적인 실무(“명세와 코드 사이를 빠르게 반복”) 사이에
-큰 괴리가 있다. [코드 리뷰 논의](./reviews-dead.md)에서도 같은 패턴이
+큰 괴리가 있다. [코드 리뷰 논의](reviews-dead.md)에서도 같은 패턴이
 나타났다 — 헤드라인은 급진적이지만 실질적 주장은 점진적이다. 도구의 가치는
 마케팅이 아니라 **워크플로우 안에서의 위치**가 결정한다.
 [카카오페이의 Spec-kit 실전기](kakaopay-spec-kit-practice.md) 역시
@@ -263,12 +263,12 @@ svara는 정보 이론의 관점으로 이 불안정성의 본질을 설명한�
 
 ## 관련 문서
 
-- [Spec-Driven Development](./spec-driven-development.md)
-- [코드 리뷰는 어떻게 죽는가](./reviews-dead.md)
-- [검증 부채](./verification-debt.md)
+- [Spec-Driven Development](spec-driven-development.md)
+- [코드 리뷰는 어떻게 죽는가](reviews-dead.md)
+- [검증 부채](verification-debt.md)
 - [LLM은 그럴듯한 코드를 쓴다](../llm/llm-writes-plausible-code-not-correct-code.md)
-- [에이전틱 엔지니어링 패턴 1.1: 코드는 싸다](./agentic-engineering-patterns.md)
-- [AI 시대의 TDD](./tdd-in-ai-era.md)
+- [에이전틱 엔지니어링 패턴 1.1: 코드는 싸다](agentic-engineering-patterns.md)
+- [AI 시대의 TDD](tdd-in-ai-era.md)
 - [Tests Are The New Moat](../test/tests-are-the-new-moat.md)
 
 ---

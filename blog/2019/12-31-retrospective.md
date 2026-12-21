@@ -128,7 +128,7 @@ DSA의 탈을 쓴 짝 프로그래밍과 TDD 수업이었다.
 
 프로그래밍하는 습관을 완전히 바꿀 수 있는 혁명적인 수업이었다고 자부한다.
 
-[![회고](./images/dsa.jpg)](https://j.mp/2X4D05t)
+[![회고](images/dsa.jpg)](https://j.mp/2X4D05t)
 
 4월 25일 (목) ~ 5월 30일 (목) - 만들면서 배우는 블록체인
 
@@ -272,13 +272,13 @@ Clean Code를 작성하기 위해 Feedback이 필요하다는 점과 이를 훈�
 
 10월 15일 (화) ~ 11월 7일 (목) - [프로자백러](https://j.mp/35b7KpK) 1기
 
-[![회고](./images/java-backend-01.jpg)](https://j.mp/2QA07mm)
+[![회고](images/java-backend-01.jpg)](https://j.mp/2QA07mm)
 
 10월 12일 (화) ~ 12월 5일 (목) - [프로자백러](https://j.mp/35b7KpK) 2기
 
 [프로자백러 2기를 모집합니다](https://j.mp/2NiQeJ4)
 
-[![회고](./images/java-backend-02.jpg)](https://j.mp/39yVHoz)
+[![회고](images/java-backend-02.jpg)](https://j.mp/39yVHoz)
 
 10월 22일 (화) ~ 12월 17일 (화) - 코딩 도장
 

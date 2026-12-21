@@ -487,15 +487,15 @@ AI가 이를 파괴적으로 무시한다는 발견은, AI 도구 설계자들�
 
 ### 5. Vibe Coding 2.0과의 교차점
 
-[Vibe Coding 2.0](./vibe-coding-2.0.md)은 “무엇을 만들지 않을지” 결정하라고
+[Vibe Coding 2.0](vibe-coding-2.0.md)은 “무엇을 만들지 않을지” 결정하라고
 했고, Augmented Coding은 “만드는 것의 품질을 어떻게 유지할지” 다룬다. 둘은
 **같은 동전의 양면**이다 — 하나는 범위(scope)의 의사결정, 다른 하나는
 품질(quality)의 의사결정이다.
 
 ## 관련 문서
 
-- [Vibe Coding](./vibe-coding.md)
-- [Vibe Coding 2.0](./vibe-coding-2.0.md)
+- [Vibe Coding](vibe-coding.md)
+- [Vibe Coding 2.0](vibe-coding-2.0.md)
 
 ---
 

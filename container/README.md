@@ -14,7 +14,7 @@
 
 ## Colima
 
-[Colima](./colima.md)
+[Colima](colima.md)
 
 ## Container Registry
 

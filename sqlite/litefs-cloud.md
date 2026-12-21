@@ -12,11 +12,11 @@ GN 토론: <https://news.hada.io/topic?id=9671>
 
 Fly.io의 Darla Magdalene Shockley와 Ben Johnson이 2023년 7월 5일에 쓴 발표
 글이다.
-LiteFS Cloud는 [LiteFS](./litefs.md)용 관리형 백업과 시점 복구 서비스로,
+LiteFS Cloud는 [LiteFS](litefs.md)용 관리형 백업과 시점 복구 서비스로,
 Fly.io에서 돌든 다른 곳에서 돌든 쓸 수 있다고 소개되었다.
 글머리에는 2024년 10월 15일 갱신 문구가 붙어 있다.
 LiteFS Cloud는 종료되었고 LiteFS 자체는 오픈소스로 영향이 없으며, SQLite 백업은
-[Litestream](./litestream.md)을 보라는 안내다.
+[Litestream](litestream.md)을 보라는 안내다.
 
 글은 배경으로 LiteFS에 재해 복구 장치가 없다는 점을 든다.
 LiteFS 클러스터는 앱 로컬에 있어서 관리를 맡길 수 없고, 사용자가 스냅숏 주기와
@@ -149,7 +149,7 @@ Johnson은 Litestream이 SFTP를 지원하지만 느릴 수 있고 LiteFS는 실
 단일 노드의 백업이면 Litestream, 여러 노드의 실시간 복제와 읽기 확장이면
 LiteFS라는 구분이다.
 LiteFS를 실제 서비스에 옮긴 사례는 [Kent C. Dodds의 이전
-글](./postgres-to-litefs-migration.md)에 있다.
+글](postgres-to-litefs-migration.md)에 있다.
 
 ---
 

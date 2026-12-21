@@ -231,7 +231,7 @@ DSG의 냉각 통과 평균 지연이 4,570ms이고 온기가 1,465ms인 것이 
 
 글은 다섯 모델을 프런티어 모델이라고 부르는데,
 이 문서를 쓰는 2026년 11월 7일 기준으로 GPT-4o, Gemini 2.5,
-Claude Sonnet 4는 [Claude Opus 5.5](./claude-opus-5-5.md) 같은 더 새 모델이 나온
+Claude Sonnet 4는 [Claude Opus 5.5](claude-opus-5-5.md) 같은 더 새 모델이 나온
 뒤의 이전 세대다.
 검색이 유도한 장황함이 새 모델에서도 같은 크기로 일어나는지는 이 글로 알
 수 없다.

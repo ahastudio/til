@@ -79,7 +79,7 @@ AGENTS.md는 **인간과 에이전트 사이의 프로토콜**이다.
 ### 마크다운 단일 포맷의 전략적 가치
 
 "모든 것을 마크다운으로"는 단순한 편의가 아니다.
-Steph Ango의 [File over App](./steph-ango-vault.md)
+Steph Ango의 [File over App](steph-ango-vault.md)
 철학과 직결된다. 마크다운은 앱에 종속되지 않는
 오픈 포맷이다. AI 도구가 바뀌어도, Obsidian이
 사라져도, 마크다운 파일은 어디서든 읽을 수 있다.
@@ -111,7 +111,7 @@ LLM은 환각(hallucination)한다. 에이전트가
 검증해야 한다.
 
 → Steph Ango가
-["이해를 위임하지 마라"](./steph-ango-vault.md)고
+["이해를 위임하지 마라"](steph-ango-vault.md)고
 한 이유가 여기에 있다. 정리의 목적이 깔끔한
 결과물이 아니라 과정에서 생기는 패턴 인식이라면,
 에이전트에게 정리를 맡기는 순간 그 가치가 사라진다.

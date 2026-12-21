@@ -188,7 +188,7 @@ Thomas의 진짜 기여는 새로운 역할을 발명한 것이 아닙니다.
 
 ## 참고
 
-- [일일 회의](./20211220-daily-meeting.md)
-- [짝 프로그래밍](./pair-programming.md)
-- [익스트림 프로그래밍 실천방법](./20201211-xp-practices.md)
-- [어떻게 일할 것인가](./2025-11-03-how-to-work.md)
+- [일일 회의](20211220-daily-meeting.md)
+- [짝 프로그래밍](pair-programming.md)
+- [익스트림 프로그래밍 실천방법](20201211-xp-practices.md)
+- [어떻게 일할 것인가](2025-11-03-how-to-work.md)

@@ -33,4 +33,4 @@
 
 <https://rsc.krasimirtsonev.com/>
 
-- [Rari](./rari.md)
+- [Rari](rari.md)

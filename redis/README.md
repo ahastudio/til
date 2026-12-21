@@ -36,7 +36,7 @@ Redis Fork.
 
 Redis Fork.
 
-[valkey.md](./valkey.md)
+[valkey.md](valkey.md)
 
 ### Apache Kvrocks
 

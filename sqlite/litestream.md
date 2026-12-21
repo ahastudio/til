@@ -13,7 +13,7 @@
 
 ## LiteFS
 
-[LiteFS](./litefs.md)
+[LiteFS](litefs.md)
 
 [What’s the difference between LiteFS & Litestream?](https://fly.io/docs/litefs/faq/#whats-the-difference-between-litefs-amp-litestream)
 

@@ -5,7 +5,7 @@ Instagram:
 
 ## Cosmologically Unique ID
 
-[우주적으로 유일한 ID](./cosmologically-unique-id.md)
+[우주적으로 유일한 ID](cosmologically-unique-id.md)
 
 ## 이상하지만 참고하면 좋은 글
 

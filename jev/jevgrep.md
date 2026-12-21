@@ -26,7 +26,7 @@ Jev 호출은 Vercel AI Gateway, TypeSafe, OpenRouter, OpenCode Zen,
 Python이나 ripgrep을 따로 설치할 필요는 없다.
 
 이 저장소의 다른 Jev 문서가 다루는 System One 모델과 RLCD 학습은
-[System One 모델과 Jev](./jev.md)에 정리되어 있다.
+[System One 모델과 Jev](jev.md)에 정리되어 있다.
 Jevgrep은 그 모델을 “채팅이 아니라 결정”이라는 원래 용도대로,
 코드 검색의 관련성 분류기로 쓴 사례다.
 

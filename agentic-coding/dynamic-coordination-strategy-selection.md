@@ -146,9 +146,9 @@ PC4의 인용 과잉이 해로운 것으로 잡히는 것은 이 기준표가 �
 
 이 논문에서 PC4의 결과는 조율을 켜지 않는 쪽이 낫다는 것이어서, 라우터의 첫
 질문이 어떤 조율 방식을 쓸지가 아니라 조율이 필요한지가 된다.
-[Akka 문서](./akka-multi-agent-coordination.md)가 한 에이전트로 충분하면 거기서
+[Akka 문서](akka-multi-agent-coordination.md)가 한 에이전트로 충분하면 거기서
 시작하라고 하는 것, [Oxotall의
-글](./oxotall-multi-agent-coordination-patterns.md)이 단계 순서를 미리 적을 수
+글](oxotall-multi-agent-coordination-patterns.md)이 단계 순서를 미리 적을 수
 있으면 패턴이 아니라 워크플로라고 하는 것과 같은 방향이다.
 세 자료가 서로 다른 이유로 같은 순서를 가리킨다. 단일 에이전트가 기준선이고,
 조율은 그 기준선을 이긴다는 증거가 있을 때만 더한다.
@@ -162,7 +162,7 @@ PC4에서 조율이 점수를 깎는 방식은 틀린 결론이 아니라 필요
 형태다.
 여러 에이전트의 출력을 취합하는 단계는 가장 넓은 합집합에 끌리기 쉬워, 좁은
 점검표가 정답인 과제에서는 이 성향이 비용이 된다.
-[Anthropic의 조율 패턴 글](./multi-agent-coordination-patterns.md)이
+[Anthropic의 조율 패턴 글](multi-agent-coordination-patterns.md)이
 오케스트레이터가 종합하는 단계를 정보 병목으로 짚은 것과 맞물리는데, 병목은
 정보를 잃는 쪽이고 이 논문의 사례는 정보를 더하는 쪽이라는 점이 다르다.
 이는 글에 없는 해석이다.

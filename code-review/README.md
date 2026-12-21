@@ -18,4 +18,4 @@
 
 ## AI 도구
 
-- [PR Agent (qodo-ai)](./pr-agent.md)
+- [PR Agent (qodo-ai)](pr-agent.md)

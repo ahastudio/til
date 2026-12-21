@@ -103,7 +103,7 @@ engineering이 일반 분야라면 고객지원·리서치·로보틱스 에이�
 정량 비교 없음)은 비교표에서 빠져 있다. 모델이 좋아질수록 하니스가 흡수된다는
 §4.2의 긴장은 결국 “복잡한 하니스의 비용 대비 효용”의 문제인데, 비용 축이
 없으니 이 긴장이 정성적 가설에 머문다. [Anthropic의 장기 실행 하네스
-글](./harness-design-long-running-apps.md)이 “20분 9달러 vs 6시간 200달러”라는
+글](harness-design-long-running-apps.md)이 “20분 9달러 vs 6시간 200달러”라는
 18~22배 배수를 표 한 줄로 노출한 것과 대비하면, 이 보고서는 비용 차원을 분석
 프레임으로 격상시키지 못한 셈이다.
 
@@ -143,7 +143,7 @@ OpenHands의 “event-sourced 상태 + deterministic replay”는 이벤트 소�
 아키텍처를 그대로 가져온 것이며, Aider의 “git-as-state”는 버전 관리 시스템을
 에이전트 상태 저장소로 전용(轉用)한 것이다. 에이전트 하니스는 새로운 분야가
 아니라, **분산 시스템·DB·VCS의 검증된 패턴을 LLM 루프에 이식하는 작업**이다.
-[장기 실행 에이전트](./long-running-agents.md)에서 Anthropic의 Brain·Hands·Session
+[장기 실행 에이전트](long-running-agents.md)에서 Anthropic의 Brain·Hands·Session
 구조가 명시적으로 이벤트 소싱 패턴을 차용해 “time-to-first-token p50 60%, p95
 90% 감소”라는 실측 성과를 낸 것이 이 동형성을 가장 분명하게 보여주는 사례다.
 
@@ -205,7 +205,7 @@ self-verification의 신뢰성 문제 — “판정자 모델이 생성자 모�
 여부를 신뢰성 있게 판정하는 계층을 표준화하는 자 — 가 다음 시대의 해자를
 가진다. 이것이 §4.4의 마지막 열린 질문(“누가 behaviour harness 표준을
 쥘까”)이 단순한 호기심이 아니라 산업 판도를 가르는 질문인 이유다.
-[하네스 엔지니어링 책](./harness-engineering-book.md)의 PGE 모델이 Evaluator를
+[하네스 엔지니어링 책](harness-engineering-book.md)의 PGE 모델이 Evaluator를
 별도 역할로 격상시키고 validation.md를 Sprint 시작 전에 잠그는 구조도 같은
 방향의 한 시도다 — 자연어 요구사항을 사전 합의된 판정 기준으로 컴파일하는
 프로토콜을 매개체 시스템으로 표준화하려는 노력이다.
