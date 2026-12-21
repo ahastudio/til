@@ -358,6 +358,7 @@ everywhere it is called for.
 | decode | English | none | The phase in which an LLM generates output tokens one by one, as opposed to prefill. Candidate: 디코드. Provisional. |
 | dedicated worker | English | none | A Web Worker used by a single script. Candidate: 전용 워커. Provisional. |
 | Deep Blue | English | none | The name Willison and an Oxide and Friends host gave to the existential sadness of seeing one's skills encroached on by AI, after the 1997 chess computer. Keep the form. Provisional. |
+| deep research | English | none | A Slackbot mode that searches internal data and the web and writes a cited report. Candidate: 심층 조사. Provisional. |
 | defense in depth | English | none | Layering several independent safeguards so that one failing does not leave the system open. Candidate: 심층 방어. Provisional. |
 | DeFi | English | none | Decentralized finance. Keep the abbreviation. Provisional. |
 | Deletion Tuning | English | none | A post-training method that learns a binary mask which zeroes fewer than 0.05% of the gate-projection weights instead of updating them (Lu et al.). Candidate: 삭제 튜닝. Provisional. |
@@ -462,6 +463,7 @@ everywhere it is called for.
 | fitness function | English | none | A measurable definition of better that a system is optimized against. Provisional. |
 | fixed layout | English | none | A document format whose line and page breaks are the same for every reader, unlike reflowing HTML. Candidate: 고정 레이아웃. Provisional. |
 | flaky test | English | none | A test that sometimes fails and sometimes passes on the same code. Candidate: 불안정한 테스트. Provisional. |
+| Flex Credits | English | none | Salesforce's pay-as-you-go credits that cover Slackbot use beyond a plan's limits, charged by a rate card. Keep the product name. Provisional. |
 | flow matching | English | none | Training a model to predict the velocity of a path from noise to data. Candidate: 플로 매칭. Provisional. |
 | fluctuation-dissipation theorem | English | none | The relation between a system's fluctuations and its response, valid in equilibrium. Candidate: 요동-소산 정리. Provisional. |
 | flywheel | English | none | A loop in which usage, data and revenue reinforce each other. Candidate: 플라이휠. Provisional. |
@@ -1098,6 +1100,7 @@ everywhere it is called for.
 | tiny team | English | none | The source's own term for a company with more than $1M in revenue per employee. Candidate: 초소형 팀. Provisional. |
 | token budget | English | none | The amount of AI model tokens a person or team may spend. Candidate: 토큰 예산. Provisional. |
 | token factory | English | none | A facility that supplies AI computing resources (tokens) to creators, as in Beijing's development area. Candidate: 토큰 공장. Provisional. |
+| tokenless AI | English | none | Slack's name for Slackbot's flat per-person Enterprise+ pricing with no per-token or per-request charge; it describes the price, not the technology. Candidate: 토큰 없는 AI. Provisional. |
 | tokenmaxxing | English | none | Pushing AI token consumption as the goal itself. Never 토큰맥싱. Provisional. |
 | tokenpocalypse | English | none | The source's own term for the collapse of affordable token pricing. Provisional. |
 | top-up | English | none | Adding prepaid credit to a subscription, manually or automatically. Candidate: 충전. Provisional. |
