@@ -1,6 +1,6 @@
 # Oracle Cloud 완전 무료 티어로 백엔드 구축하기
 
-<https://yoramilji.kr/blog/394765fe-8b67-81a9-94b6-ceb34a4c353c>
+<https://codaloft.com/blog/394765fe-8b67-81a9-94b6-ceb34a4c353c>
 
 ## 요약
 
