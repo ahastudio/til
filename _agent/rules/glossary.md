@@ -674,6 +674,7 @@ everywhere it is called for.
 | Merkle Tree Certificates | English | none | A post-quantum certificate design built on Merkle trees; abbreviated MTC. Never 머클 트리 인증서. Provisional. |
 | MERV | English | none | Minimum efficiency reporting value: a rating of HVAC filters. Keep the abbreviation. Provisional. |
 | message bus | English | none | Coordination pattern in which agents publish and subscribe to events through a router. Provisional. |
+| meta-harness | English | none | Anthropic's term for Managed Agents: a system of general interfaces that accepts many different harnesses. Candidate: 메타 하네스. Provisional. |
 | meta-stability | English | none | The source's goal for a loop system: adaptable over time instead of strictly correct at one moment. Candidate: 준안정성. Provisional. |
 | Metals-as-a-Service | English | none | A model in which a user leases metal while the owner keeps it and recovers it; abbreviated MaaS. Provisional. |
 | microbiome | English | none | The microbes of a body site and their genes. Candidate: 마이크로바이옴. Provisional. |
@@ -761,6 +762,7 @@ everywhere it is called for.
 | orthogonality | English | none | The design property that language constructs can be combined freely without special-case restrictions. Candidate: 직교성. Provisional. |
 | OT | English | none | Operational technology: the equipment and networks that run physical processes such as factories. Keep the abbreviation. Provisional. |
 | outcome machine | English | none | Hashimoto's term for the system, culture and process that keeps producing good outcomes, as opposed to a single outcome. Provisional. |
+| Outcomes | English | none | Claude Managed Agents' feature in which a grader scores output and sends it back for revision until it meets a bar. Keep the product feature name. Provisional. |
 | OV certificate | English | none | Organization Validation code signing certificate. Keep the abbreviation. Provisional. |
 | overfitting | English | none | Turning a few cases into a general rule that fails on new cases. Candidate: 과적합. Provisional. |
 | overscan | English | none | Extra image area beyond the visible frame so that moving layers never show their edges. Candidate: 오버스캔. Provisional. |
@@ -795,6 +797,7 @@ everywhere it is called for.
 | persistent reasoning | English | none | OpenAI's mode in which a model works on one task against a deadline, up to 24 hours, instead of an effort level. Candidate: 지속 추론. Provisional. |
 | Personalized PageRank | English | none | A graph ranking that scores nodes by closeness to a chosen starting set; abbreviated PPR. Provisional. |
 | perturbation | English | none | A deliberate change to a cell such as a drug or a gene edit. Candidate: 교란. Provisional. |
+| pets vs cattle | English | none | The infrastructure analogy of a named, hand-tended server you cannot lose versus interchangeable ones. Keep the form. Provisional. |
 | PGP | English | none | Pretty Good Privacy: the key pair and signed-message system the blog's author used to prove who wrote a post. Keep the abbreviation. Provisional. |
 | physical AI | English | none | AI that senses and acts in the physical world through cameras, microphones and robots. Candidate: 피지컬 AI. Provisional. |
 | physical task horizon | English | none | Physical Intelligence's measure: the length of task, in expert teleoperation time, that a robot model completes with at least 50% task progress, after METR's time horizon. Candidate: 물리 작업 지평. Provisional. |
@@ -1128,6 +1131,7 @@ everywhere it is called for.
 | trusted computing base | English | none | The parts of a system that must be trusted to be correct because nothing else checks them; abbreviated TCB. Candidate: 신뢰 컴퓨팅 기반. Provisional. |
 | trusted host | English | none | A Fortinet administrator setting that limits which source IPs may log in. Keep the product term. Provisional. |
 | trustee | English | none | The court-appointed person who manages a bankrupt estate. Candidate: 관재인. Provisional. |
+| TTFT | English | none | Time-to-first-token: how long a session waits between accepting work and producing its first response token. Keep the abbreviation. Provisional. |
 | TUI | English | none | Text-based user interface drawn inside a terminal. Keep the abbreviation. Provisional. |
 | tutor-marked assignment | English | none | A coursework assignment that a tutor marks; abbreviated TMA. Candidate: 튜터 채점 과제. Provisional. |
 | tweet | Korean | 트윗 | A long tweet is still a 트윗. Write 스레드 only when the user says so. Decided by the user. |
@@ -1149,6 +1153,7 @@ everywhere it is called for.
 | usage pool | English | none | The allowance of usage a plan includes, shared across Grok products and refreshed weekly. Candidate: 사용량 풀. Provisional. |
 | username | English | none | A unique public @name tied to one account, as on Claude profiles. Candidate: 사용자 이름. Provisional. |
 | VAD | English | none | Voice activity detection: deciding whether audio contains speech. Keep the abbreviation. Provisional. |
+| Vaults | English | none | Claude Managed Agents' feature that adds secrets at the network boundary so agents only handle placeholders. Keep the product feature name. Candidate: 볼트. Provisional. |
 | verification loop | English | none | A setup in which an agent can run and measure its own work, with real data, simulators and benchmarks, until a goal is met. Candidate: 검증 루프. Provisional. |
 | verification ritual | English | none | A fixed prompt instruction to check work again, such as "double-check your work". Candidate: 검증 의식. Provisional. |
 | verified account | Korean | 인증된 계정(verified account) | A Claude Ultra account that Anthropic has checked automatically from account and payment history, which removes the five-hour limit. Write the English alongside at first use. Decided by the user. |
@@ -1207,6 +1212,7 @@ everywhere it is called for.
 | xhard | English | none | The Requesty Coding Benchmark's second-highest difficulty tier, above hard; xtreme is the top tier. Keep the source's labels. Provisional. |
 | XPC | English | none | Apple's inter-process communication mechanism for services such as siriactionsd. Keep the abbreviation. Provisional. |
 | zero data retention | English | none | A policy under which an AI provider keeps none of the data sent to it; abbreviated ZDR. Provisional. |
+| Zero Data Retention | English | none | Anthropic's data-handling status in which prompts and outputs are not stored after the request; abbreviated ZDR. Candidate: 데이터 무보관. Provisional. |
 | zero trust | English | none | A security model that trusts no user or device by default and limits each one's access. Candidate: 제로 트러스트. Provisional. |
 | zero-copy cloning | English | none | Creating a copy of data without physically copying it, so it shares storage with its source. Candidate: 제로 카피 복제. Provisional. |
 | zero-day | English | none | A vulnerability that is exploitable before the vendor has issued a patch. Never 제로데이 alone in headings. Candidate: 제로데이. Provisional. |
