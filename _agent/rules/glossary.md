@@ -651,6 +651,7 @@ everywhere it is called for.
 | lock manager | English | none | The per-storage-bucket object that holds the state of held locks and pending lock requests in the Web Locks API. Candidate: 잠금 관리자. Provisional. |
 | lock mode | English | none | The access mode of a Web Locks request, either exclusive or shared. Candidate: 잠금 모드. Provisional. |
 | logical volume group | English | none | CoreStorage's pool of physical volumes from which logical volumes are carved. Candidate: 논리 볼륨 그룹. Provisional. |
+| Look around | English | none | Orca bot's read-only scheduled run that scans Slack, Linear, GitHub and projects and lists next steps under Suggestions. Keep the UI name. Provisional. |
 | loopback test | English | none | A benchmark in which the client and the server run on the same computer, so it times the programs and not the internet connection. Candidate: 루프백 테스트. Provisional. |
 | LoRa | English | none | A low-power long-range radio modulation for IoT. Keep the casing LoRa, never LoRA. Provisional. |
 | LoRA | English | none | Low-rank adaptation: fine-tuning by learning a small adapter that is added to the weight matrices. Keep the casing LoRA; the radio LoRa is a separate row. Provisional. |
@@ -726,6 +727,7 @@ everywhere it is called for.
 | n-gram embedding | English | none | A lookup table of vectors for short token sequences (bigrams, trigrams) that adds parameters without adding compute. Candidate: n-그램 임베딩. Provisional. |
 | native app | English | none | An app built with the operating system's own UI framework, as opposed to a web app inside a wrapper. Candidate: 네이티브 앱. Provisional. |
 | nearest-neighbor | English | none | Enlarging by copying each pixel into a block without blending. Candidate: 최근접 이웃. Provisional. |
+| Needs you | English | none | Orca's list of bot requests that wait for a decision, sign-in or approval from the owner. Keep the UI name. Provisional. |
 | negativity bias | Korean | 부정성 편향(negativity bias) | The tendency to remember negative events and feelings more sharply than positive ones. Write the English alongside at first use. Decided by the user. |
 | NemoChonk | English | none | Mistral's own name for the Mistral 5 models made with NVIDIA's Nemotron Coalition. Keep the name. Provisional. |
 | neocloud | English | none | A cloud provider built around GPU capacity, such as CoreWeave, Nebius and IREN. Candidate: 네오클라우드. Provisional. |
@@ -1211,7 +1213,7 @@ everywhere it is called for.
 | work in progress | English | none | The amount of started but unfinished work, abbreviated WIP (the Kanban sense). Write WIP(work in progress) at first use in a document, then WIP; never 진행 중인 작업 for this sense. Plain "a task in progress" is not this term. Decided by the user. |
 | work item | English | none | Jira's current name for an issue: a task, bug or story that a ticket tracks. Candidate: 작업 항목. Provisional. |
 | work stealing | English | none | A scheduling scheme in which an idle thread takes tasks from another thread's queue. Candidate: 작업 훔치기. Provisional. |
-| worker | Korean | 워커 | An agent that a supervisor or orchestrator assigns subtasks to. Provisional. |
+| worker | English | none | In Orca bots, a Claude Code or Codex session that a bot starts in its own git worktree to do code work. Candidate: 워커. Provisional. |
 | workload identity | English | none | A short-lived certificate that identifies an agent or server wherever it runs. Candidate: 워크로드 아이덴티티. Provisional. |
 | worktree | Korean | 워크트리 | git worktree. Write 워크트리 as a common noun in prose. Decided by the user. |
 | World Action Model | English | none | A robot policy that predicts future actions jointly with future video; abbreviated WAM. Candidate: 세계 행동 모델. Provisional. |
