@@ -121,6 +121,7 @@ everywhere it is called for.
 | agent loop | Korean | 에이전트 루프(agent loop) | The cycle in which a model reasons, calls tools and reads results until a task ends. Write the English alongside at first use in a document. Decided by the user. |
 | agent teams | Korean | 에이전트 팀 | Anthropic's coordination pattern of persistent workers claiming tasks from a shared queue. Write the English alongside in headings and at first use. Provisional. |
 | agentic engineering | English | none | Engineering in which a person directs coding agents and stays responsible for design and review. Candidate: 에이전트 기반 엔지니어링. Provisional. |
+| agentic swarm | English | none | Many agents working together on one task as a default mode, as in Elad Gil's forecast. Candidate: 에이전트 무리. Provisional. |
 | aggregator | English | none | A platform that lists many sellers' options, prices and booking tools in one place, such as Expedia. Candidate: 애그리게이터. Provisional. |
 | AI factory | English | none | The source's own term for an automated workflow that chains agents to build software. Never 에이전트 공장. Provisional. |
 | AI mania | English | none | Simon Willison's name for being unable to stop building with AI, losing sleep over one more prompt; distinct from AI psychosis. Keep the form. Provisional. |
