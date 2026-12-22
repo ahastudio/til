@@ -120,6 +120,7 @@ everywhere it is called for.
 | agent cluster | English | none | A group of ECMAScript agents (windows, iframes, workers) that can share memory, which some browsers run as one process; in the Web Locks spec, locks span agents that share a storage bucket even across clusters. Never 에이전트 클러스터 alone. Provisional. |
 | agent loop | Korean | 에이전트 루프(agent loop) | The cycle in which a model reasons, calls tools and reads results until a task ends. Write the English alongside at first use in a document. Decided by the user. |
 | agent teams | Korean | 에이전트 팀 | Anthropic's coordination pattern of persistent workers claiming tasks from a shared queue. Write the English alongside in headings and at first use. Provisional. |
+| agent trace | English | none | The full log of a coding agent session, as collected by commontraces. Distinct from the observability sense of trace. Candidate: 작업 기록. Provisional. |
 | agentic engineering | English | none | Engineering in which a person directs coding agents and stays responsible for design and review. Candidate: 에이전트 기반 엔지니어링. Provisional. |
 | agentic swarm | English | none | Many agents working together on one task as a default mode, as in Elad Gil's forecast. Candidate: 에이전트 무리. Provisional. |
 | aggregator | English | none | A platform that lists many sellers' options, prices and booking tools in one place, such as Expedia. Candidate: 애그리게이터. Provisional. |
@@ -157,6 +158,7 @@ everywhere it is called for.
 | ASI | English | none | Artificial super-intelligence: models that outperform human beings, as the Rebel Playbook defines it. Keep the abbreviation. Provisional. |
 | ASR | English | none | Automatic speech recognition: turning speech into text. Keep the abbreviation. Provisional. |
 | atomic task | English | none | A small task that can finish independently within one context window. Candidate: 원자적 작업. Provisional. |
+| ATS | English | none | Applicant tracking system: the software employers use to collect and filter job applications. Keep the abbreviation. Provisional. |
 | attribution | English | none | Assigning credit for a conversion to an ad or channel. Never 어트리뷰션. Decided by the user. |
 | authentication identity | English | none | The identity tied to the credentials in a SASL exchange, abbreviated authcid in PLAIN. Candidate: 인증 신원. Provisional. |
 | authorization identity | English | none | The identity the client asks to act as in a SASL exchange, abbreviated authzid. Candidate: 권한 부여 신원. Provisional. |
@@ -435,6 +437,7 @@ everywhere it is called for.
 | EPP code | English | none | The authorization code (Auth Code) that a registrar gives the owner to move a domain to another registrar. Candidate: EPP 코드. Provisional. |
 | erratum | English | none | A documented hardware bug listed in a CPU vendor's specification update. Candidate: 정오표 항목. Provisional. |
 | error tracking | English | none | Automatically capturing and grouping application errors so that they can be reviewed. Provisional. |
+| escape analysis | English | none | The Go compiler's check of whether a variable's address leaves its function, which moves it to the heap. Candidate: 탈출 분석. Provisional. |
 | estate | English | none | The assets a bankrupt party leaves for repaying creditors. Candidate: 파산재단. Provisional. |
 | European Citizens' Initiative | English | none | The EU mechanism by which one million signatures from several member states make the Commission consider a law; abbreviated ECI. Candidate: 유럽 시민 발의. Provisional. |
 | EV certificate | English | none | Extended Validation code signing certificate, issued after a stricter identity check than OV. Keep the abbreviation. Provisional. |
@@ -451,6 +454,8 @@ everywhere it is called for.
 | eyebrow | English | none | A small label placed above a heading or card title. Candidate: 아이브로. Provisional. |
 | faceted classification | English | none | Ranganathan's 1933 scheme that describes an item by separate attributes such as subject, place and time. Candidate: 분면 분류. Provisional. |
 | failover | English | none | Never transliterate to `페일오버`. Decided by the user. |
+| Fair Core License | English | none | The Fair Source license FCL-1.0-ALv2 that Teamcp uses: non-competing use allowed, each version turns Apache 2.0 after two years. Keep the name. Provisional. |
+| Fair Source | English | none | A software licensing approach that publishes the source, limits competing use and converts to open source after a delay, as in Teamcp. Keep the form. Provisional. |
 | fair use | Korean | 공정 이용 | The US copyright doctrine that allows some uses without permission. Decided by the user. |
 | false positive | English | none | A human-written text that a detector labels as AI-made. Candidate: 오탐. Provisional. |
 | fantasy console | English | none | A made-up small computer with fixed limits, such as PICO-8. Candidate: 가상 콘솔. Provisional. |
@@ -463,6 +468,7 @@ everywhere it is called for.
 | film grain | English | none | A post-processing layer that adds fine noise like photographic film. Candidate: 필름 그레인. Provisional. |
 | fine-tuning | English | none | Further training of an existing model on added data; a fine-tune is the result. Candidate: 파인튜닝. Provisional. |
 | Firestorm | English | none | The name of the M1's four high-performance CPU cores; its efficiency cores are Icestorm. Keep the name. Provisional. |
+| fit score | English | none | Switchly's AI percentage that says how well a resume matches a job description. Candidate: 적합도 점수. Provisional. |
 | fitness function | English | none | A measurable definition of better that a system is optimized against. Provisional. |
 | fixed layout | English | none | A document format whose line and page breaks are the same for every reader, unlike reflowing HTML. Candidate: 고정 레이아웃. Provisional. |
 | flaky test | English | none | A test that sometimes fails and sometimes passes on the same code. Candidate: 불안정한 테스트. Provisional. |
@@ -979,6 +985,7 @@ everywhere it is called for.
 | seedbox | English | none | A rented or home server that stays online to seed torrents. Candidate: 시드박스. Provisional. |
 | seeder | English | none | A node that serves files it already holds to other BitTorrent peers. Candidate: 시더. Provisional. |
 | seeding | English | none | Keeping a downloaded torrent online so that other peers can download it from you. Candidate: 시딩. Provisional. |
+| self-host | English | none | Running a vendor's software on the customer's own server instead of the vendor's cloud. Never 자체 호스팅 for this sense. Candidate: 직접 운영. Provisional. |
 | self-hosting | English | none | A compiler written in the language it compiles. Candidate: 자체 호스팅. Provisional. |
 | self-improving software | English | none | The source's own term for software that reads its own production signals, changes its code and checks the result. Provisional. |
 | self-operating software | English | none | The source's own term for software that watches, triages and fixes itself and escalates to a human only for novel cases. Provisional. |
@@ -1121,6 +1128,7 @@ everywhere it is called for.
 | tokenless AI | English | none | Slack's name for Slackbot's flat per-person Enterprise+ pricing with no per-token or per-request charge; it describes the price, not the technology. Candidate: 토큰 없는 AI. Provisional. |
 | tokenmaxxing | English | none | Pushing AI token consumption as the goal itself. Never 토큰맥싱. Provisional. |
 | tokenpocalypse | English | none | The source's own term for the collapse of affordable token pricing. Provisional. |
+| tool poisoning | English | none | A compromised or untrusted MCP server returning manipulated tool definitions or responses to steer the model. Candidate: 도구 오염. Provisional. |
 | top-up | English | none | Adding prepaid credit to a subscription, manually or automatically. Candidate: 충전. Provisional. |
 | topical authority | English | none | Authority on one subject rather than general fame, as in Garfield's citation index. Candidate: 주제 권위. Provisional. |
 | topology | English | none | How the joints of a skeleton connect to each other, as in UniMate's topology-aware attention. Candidate: 토폴로지. Provisional. |
