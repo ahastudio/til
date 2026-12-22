@@ -194,6 +194,7 @@ everywhere it is called for.
 | BLUF | English | none | Bottom line up front: the US military writing rule of putting the conclusion first. Keep the abbreviation. Provisional. |
 | BM | English | none | Business model: how a game earns money, meaning prices and the free currency given out. Keep the abbreviation. Provisional. |
 | BM25 | English | none | A probabilistic ranking formula for keyword search, the default of Elasticsearch. Keep the name. Provisional. |
+| BOM sniffing | English | none | Reading a file's first bytes to detect a UTF-16 byte order mark and then transcoding it. Candidate: BOM 감지. Provisional. |
 | booster | Korean | 부스터 | An emphasis word such as IMPORTANT, MUST or CRITICAL added to a prompt to push a model's effort. Decided by the user. |
 | bootloader | English | none | The first program a device runs, which loads the operating system; unlocking it lets the owner install another system. Candidate: 부트로더. Provisional. |
 | bootstrap | English | none | Seeding a client SDK with values computed elsewhere, usually by a server SDK. Never 부트스트랩. Provisional. |
@@ -589,6 +590,7 @@ everywhere it is called for.
 | information scent | English | none | Cues such as search snippets or table names that tell a searcher where to look next. Never 정보 냄새. Provisional. |
 | ingest | English | none | Reading source material and turning it into notes or wiki pages. Never 인제스트. Provisional. |
 | inline cache | English | none | A per-call-site cache of the method lookup result that speeds up repeated calls; monomorphic holds one class, polymorphic several. Candidate: 인라인 캐시. Provisional. |
+| inner literal | English | none | A fixed string that every match of a regex must contain, taken from the middle of the pattern and used as a fast prefilter. Candidate: 내부 리터럴. Provisional. |
 | inpainting | Korean | 인페인팅(inpainting) | Regenerating a selected region of an image while the rest stays. Write the English alongside at first use. Decided by the user. |
 | insurable | English | none | Acceptable to insurers for underwriting. Candidate: 보험 가입 가능한. Provisional. |
 | INT4 | English | none | A 4-bit integer weight format; Muse Glimmer 1.5's checkpoint for Apple Silicon, older NVIDIA, AMD and Intel GPUs and CPUs. Keep the abbreviation. Provisional. |
@@ -596,6 +598,7 @@ everywhere it is called for.
 | intent layer | English | none | The source's own term for a layer that captures, reconciles and checks human goals and taste for autonomous agents. Provisional. |
 | intentionality | English | none | A self-reported measure of how deliberate someone's AI use is, as opposed to habitual. Candidate: 의도성. Provisional. |
 | interdiff | English | none | The diff between two revisions of the same change, used to review what changed between rounds. Provisional. |
+| internal iteration | English | none | The push model in which the matcher drives the search and calls the caller's callback on each match. Candidate: 내부 반복. Provisional. |
 | interstitial | English | none | A full-page warning a browser shows before a site loads. Never 인터스티셜. Candidate: 전체 화면 경고. Provisional. |
 | inverted pyramid | English | none | The journalism structure that puts the most important facts first. Candidate: 역피라미드 구조. Provisional. |
 | IOMMU | English | none | Hardware unit that controls device access to memory. Never 아이오엠엠유. Provisional. |
@@ -828,6 +831,7 @@ everywhere it is called for.
 | predicate | English | none | A true-or-false question that returns a probability, as in the Decisions API. Candidate: 참·거짓 질문. Provisional. |
 | preferred source | English | none | Google's setting that lets people mark sites they want to see more often, shown as a badge in AI answers. Keep the form. Provisional. |
 | prefill | English | none | The phase in which an LLM reads the whole prompt before generating; its speed is measured apart from decode. Candidate: 프리필. Provisional. |
+| prefilter | English | none | A fast first scan for a required literal that narrows where the full regex has to run. Candidate: 사전 필터. Provisional. |
 | prefix caching | English | none | Reusing the stored computation for an identical prompt prefix, as in DeepSeek's cache. Candidate: 접두사 캐싱. Provisional. |
 | preload script | English | none | Electron code that runs in a renderer before its page loads and can expose chosen APIs to the page. Candidate: 프리로드 스크립트. Provisional. |
 | prepaid credit | English | none | Balance bought in advance on The X Subscription that pays for third-party models and for usage beyond the weekly pool. Candidate: 선결제 크레딧. Provisional. |
@@ -1009,6 +1013,7 @@ everywhere it is called for.
 | signed distance function | English | none | A function that returns the distance from a point to a shape's surface, negative inside. Never 부호 있는 거리 함수 alone. Provisional. |
 | simulated annealing | English | none | A randomized search that sometimes accepts worse candidates early on to explore more. Candidate: 모의 담금질. Provisional. |
 | single source of truth | English | none | One store treated as the authoritative copy of the data. Provisional. |
+| sink | English | none | The searcher's output interface that receives matches and context lines, as in the Sink trait of grep-searcher. Candidate: 싱크. Provisional. |
 | SIP | English | none | System Integrity Protection: the macOS protection that blocks changes to system locations even by root. Keep the abbreviation. Provisional. |
 | SIP trunk | English | none | A connection that carries a company's or service's phone calls to the telephone network over SIP (Session Initiation Protocol, the standard for setting up voice calls over IP). Candidate: SIP 트렁크. Provisional. |
 | skill | Korean | 스킬 | An agent skill. Write 스킬. Decided by the user. |
@@ -1020,6 +1025,7 @@ everywhere it is called for.
 | slop | English | none | Low-effort generic AI-made output, here in UI and copy. Never 슬롭. Candidate: 저품질 생성물. Provisional. |
 | slop creep | English | none | The source's own term for a codebase decaying through many individually reasonable changes. Never 슬롭 크립. Provisional. |
 | slopfork | English | none | The source's own word for a fork made largely by AI agents, here of Rust's compiler. Never 슬롭포크. Provisional. |
+| smart case | English | none | Ignoring case unless the pattern has an uppercase letter, the -S flag. Candidate: 스마트 케이스. Provisional. |
 | smart routing | English | none | Amazon Bedrock's feature that picks a model per request by complexity. Candidate: 스마트 라우팅. Provisional. |
 | smell | English | none | A recurring sign of poor quality in LLM-made output, as in code smell and UI smell. Candidate: 냄새. Provisional. |
 | SMT | English | none | Surface-mount technology: placing components onto the surface of a PCB by machine. Keep the abbreviation. Provisional. |
@@ -1204,6 +1210,7 @@ everywhere it is called for.
 | word error rate | English | none | Share of words a speech model gets wrong; abbreviated WER. Candidate: 단어 오류율. Provisional. |
 | work in progress | English | none | The amount of started but unfinished work, abbreviated WIP (the Kanban sense). Write WIP(work in progress) at first use in a document, then WIP; never 진행 중인 작업 for this sense. Plain "a task in progress" is not this term. Decided by the user. |
 | work item | English | none | Jira's current name for an issue: a task, bug or story that a ticket tracks. Candidate: 작업 항목. Provisional. |
+| work stealing | English | none | A scheduling scheme in which an idle thread takes tasks from another thread's queue. Candidate: 작업 훔치기. Provisional. |
 | worker | Korean | 워커 | An agent that a supervisor or orchestrator assigns subtasks to. Provisional. |
 | workload identity | English | none | A short-lived certificate that identifies an agent or server wherever it runs. Candidate: 워크로드 아이덴티티. Provisional. |
 | worktree | Korean | 워크트리 | git worktree. Write 워크트리 as a common noun in prose. Decided by the user. |
