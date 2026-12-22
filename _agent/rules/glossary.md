@@ -564,6 +564,7 @@ everywhere it is called for.
 | hybrid search | English | none | Search that combines keyword (lexical) and vector (semantic) retrieval. Candidate: 하이브리드 검색. Provisional. |
 | hydration | Korean | 하이드레이션 | Attaching client code to server-rendered HTML. Write 하이드레이션(hydration) at first use in a document. Decided by the user. |
 | hyperscaler | English | none | A very large cloud provider; the report counts Amazon, Alphabet and Microsoft. Candidate: 하이퍼스케일러. Provisional. |
+| hysteresis | English | none | A margin that keeps a switch from flipping back and forth near a threshold, as in claude-swap's auto-switch. Candidate: 히스테리시스. Provisional. |
 | i18n | English | none | Internationalization: making a screen show several languages. Keep the abbreviation. Provisional. |
 | IaC | English | none | Infrastructure as code: describing infrastructure in files that tools apply. Keep the abbreviation. Provisional. |
 | IAM | English | none | Identity and access management: accounts, access keys, policies, roles. Provisional. |
@@ -980,8 +981,10 @@ everywhere it is called for.
 | SERP | English | none | Search engine results page. Keep the abbreviation. Provisional. |
 | serverless-native | English | none | LambdaDB's term for a design built only from stateless functions and serverless services, with no compute servers. Provisional. |
 | services-as-software | English | none | Selling the finished work of outsourced services (call centers, consulting, law) as software that agents deliver. Provisional. |
+| session mode | English | none | claude-swap's `cswap run`, which launches Claude Code as one account in the current terminal only. Candidate: 세션 모드. Provisional. |
 | session replay | English | none | A recording of a user's session on a site or app that can be played back. Candidate: 세션 리플레이. Provisional. |
 | Set-of-Mark | English | none | A grounding method that overlays numbered marks on screen elements so a model can refer to them; abbreviated SoM. Keep the form. Provisional. |
+| setup-token | English | none | The long-lived inference-only OAuth token that `claude setup-token` creates. Keep the form. Provisional. |
 | SFT | English | none | Supervised fine-tuning: training on example inputs and target outputs. Keep the abbreviation. Provisional. |
 | shader | Korean | 셰이더 | Write 셰이더, never 쉐이더. Decided by the user. |
 | shadow IT | English | none | Software and tools that people build or adopt without the IT department's approval. Candidate: 그림자 IT. Provisional. |
