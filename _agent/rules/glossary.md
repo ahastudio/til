@@ -182,6 +182,7 @@ everywhere it is called for.
 | bastion host | Korean | 배스천 호스트(bastion host) | A hardened jump server through which administrators reach protected systems. Write the English alongside at first use. Decided by the user. |
 | bead | English | none | The source's own term for one unit of work in an agent backlog. Never 비드. Provisional. |
 | bearer token | English | none | A token that grants access to whoever holds it. Candidate: 소지자 토큰. Provisional. |
+| behavioral audit | English | none | Anthropic's automated test that runs a model through many scenarios and scores transcripts for misaligned behavior. Write 행동 감사 only as a gloss. Candidate: 행동 감사. Provisional. |
 | benchmark contamination | English | none | Test answers leaking into a model's training data and inflating its score. Candidate: 벤치마크 오염. Provisional. |
 | benchmaxxing | English | none | Tuning a model to score high on benchmarks beyond its real ability. Never 벤치맥싱. Candidate: 벤치마크 최적화. Provisional. |
 | binary diff | English | none | An update file that holds only the bytes that changed between two releases, as in Electrobun's updater. Candidate: 바이너리 차분. Provisional. |
@@ -525,6 +526,7 @@ everywhere it is called for.
 | grug brain | English | none | The essay's term for the plain, predictability-seeking side of the mind, from the grug brain developer meme. Keep the form. Provisional. |
 | guardrail | English | none | Runtime control that filters or blocks an agent's actions. Provisional. |
 | guest checkout | English | none | Paying without creating or logging in to an account. Candidate: 비회원 결제. Provisional. |
+| guest pass | English | none | A Claude pass that lets a subscriber give a friend new to paid plans a short Pro trial. Candidate: 게스트 패스. Provisional. |
 | GVL | English | none | Global VM lock: the CRuby lock that lets one thread run Ruby code at a time. Keep the abbreviation. Provisional. |
 | halation | English | none | The glow around bright parts of a screen image, as in the CRT look the Original theme imitates. Candidate: 헐레이션. Provisional. |
 | hallucination rate | English | none | Share of solutions a model claims are complete that contain errors or gaps. Candidate: 환각 비율. Provisional. |
@@ -840,6 +842,7 @@ everywhere it is called for.
 | prepared statement | English | none | A SQL statement parsed once on the server and run later by name. Candidate: 준비된 구문. Provisional. |
 | prepping | English | none | Preparing yourself for a disruption of services; the source's own term in `AI prepping`. Candidate: 대비. Provisional. |
 | prerendering | English | none | Loading and executing a page before the user navigates to it. Candidate: 사전 렌더링. Provisional. |
+| preserved thinking | English | none | Claude API's way of keeping a model's earlier thinking blocks across turns, listed for Opus 5.6 and Sonnet 5.6. Candidate: 사고 보존. Provisional. |
 | presigned URL | English | none | A URL that carries signed, time-limited permission to read one object. Candidate: 사전 서명 URL. Provisional. |
 | pretraining | English | none | The first, large-scale stage of training a language model on broad text before post-training. Candidate: 사전 학습. Provisional. |
 | primer | English | none | A short context file that tells every agent session the canonical plan. Never 프라이머. Provisional. |
@@ -1161,6 +1164,7 @@ everywhere it is called for.
 | upscaling | Korean | 화질 개선 (images); 업스케일링 (servers and infrastructure) | For an image, raising its resolution and detail: write 화질 개선. For servers and other infrastructure, moving to larger resources: write 업스케일링. Decided by the user. |
 | urban mine | English | none | Metal already in use in buildings, grids and equipment. Candidate: 도시 광산. Provisional. |
 | URL fragment | English | none | The part of a link after `#`, which browsers never send to the server. Candidate: URL 조각. Provisional. |
+| usage credit | English | none | Claude's separately billed credit for usage beyond plan limits or for models a plan does not include. Candidate: 사용 크레딧. Provisional. |
 | usage pool | English | none | The allowance of usage a plan includes, shared across Grok products and refreshed weekly. Candidate: 사용량 풀. Provisional. |
 | username | English | none | A unique public @name tied to one account, as on Claude profiles. Candidate: 사용자 이름. Provisional. |
 | VAD | English | none | Voice activity detection: deciding whether audio contains speech. Keep the abbreviation. Provisional. |
