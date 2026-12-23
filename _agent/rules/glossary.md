@@ -446,10 +446,12 @@ everywhere it is called for.
 | event sourcing | Korean | 이벤트 소싱 | Storing state changes as an append-only sequence of events. Write 이벤트 소싱(event sourcing) at first use in a document. Decided by the user. |
 | evil maid | English | none | Attack by someone with brief physical access to an unattended device. Never 이블 메이드. Provisional. |
 | example-based testing | Korean | 예시 기반 테스트(example-based testing) | Testing that pairs one chosen input with one expected output. Write the English alongside at first use in a document. Decided by the user. |
+| execution provider | English | none | The ONNX Runtime backend that runs a model on a given piece of hardware, such as CPU or CUDA. Candidate: 실행 제공자. Provisional. |
 | executor | English | none | The scheduler that runs a framework's foreground and background tasks, as in GPUI. Candidate: 실행기. Provisional. |
 | EXIF | English | none | The metadata block of camera settings, date and GPS position in a JPEG photo. Keep the abbreviation. Provisional. |
 | exokernel | English | none | An OS design that exposes hardware resources so each application manages its own. Never 엑소커널. Provisional. |
 | extension pack | English | none | VirtualBox's closed-source add-on package, which now holds only the Intel PXE ROM and the OCI integration. Keep the form. Provisional. |
+| external data | English | none | Tensor data that ONNX stores in files beside the model file. Candidate: 외부 데이터. Provisional. |
 | extractor | English | none | The Projections part that turns a codebase into a structured JSON extraction. Never 추출기. Provisional. |
 | eyebrow | English | none | A small label placed above a heading or card title. Candidate: 아이브로. Provisional. |
 | faceted classification | English | none | Ranganathan's 1933 scheme that describes an item by separate attributes such as subject, place and time. Candidate: 분면 분류. Provisional. |
@@ -766,6 +768,7 @@ everywhere it is called for.
 | open-weight | English | none | A model whose trained weights are published. Candidate: 오픈 웨이트. Provisional. |
 | operator | English | none | A Kubernetes controller that installs and runs an application, as in Peat. Candidate: 오퍼레이터. Provisional. |
 | OPFS | English | none | Origin private file system: the browser's private per-site file storage. Keep the abbreviation. Provisional. |
+| opset | English | none | A versioned set of operator definitions that an ONNX model imports. Candidate: 연산자 집합. Provisional. |
 | optionality | English | none | Keeping as many futures open as possible, such as selling, keeping the company or merging, instead of betting on one. Candidate: 선택지 확보. Provisional. |
 | oracle | English | none | The rule that decides whether a test result is correct. Never 오라클 alone in prose where it could be read as the company. Provisional. |
 | oracle problem | Korean | 오라클 문제(oracle problem) | The testing problem that no cheap rule exists to tell whether an output is correct. Write the English alongside at first use in a document. Decided by the user. |
@@ -777,6 +780,7 @@ everywhere it is called for.
 | originality | English | none | Distinctiveness of a game that makes its experience irreplaceable. Candidate: 독창성. Provisional. |
 | orthogonality | English | none | The design property that language constructs can be combined freely without special-case restrictions. Candidate: 직교성. Provisional. |
 | OT | English | none | Operational technology: the equipment and networks that run physical processes such as factories. Keep the abbreviation. Provisional. |
+| out-of-bounds | English | none | Reading or writing outside an allocated buffer. Candidate: 범위 밖 접근. Provisional. |
 | outcome machine | English | none | Hashimoto's term for the system, culture and process that keeps producing good outcomes, as opposed to a single outcome. Provisional. |
 | Outcomes | English | none | Claude Managed Agents' feature in which a grader scores output and sends it back for revision until it meets a bar. Keep the product feature name. Provisional. |
 | OV certificate | English | none | Organization Validation code signing certificate. Keep the abbreviation. Provisional. |
@@ -1011,6 +1015,7 @@ everywhere it is called for.
 | shadow mode | English | none | Running a new component on live traffic without acting on its output. Candidate: 섀도 모드. Provisional. |
 | shadow root | English | none | The DOM subtree that a web component attaches to an element; a closed one cannot be read by the page's own JavaScript. Keep the form. Provisional. |
 | shadow software | English | none | The author's extension of shadow IT: tools that non-engineers build outside any organization. Candidate: 그림자 소프트웨어. Provisional. |
+| shape inference | English | none | Deriving the shapes and types of intermediate values of a graph without running it. Candidate: 셰이프 추론. Provisional. |
 | shard | English | none | One slice of a test suite that runs on its own machine in parallel with the others. Candidate: 샤드. Provisional. |
 | sharding | English | none | Splitting a database's data across many machines. Candidate: 샤딩. Provisional. |
 | share of voice | English | none | A brand's share of mentions among competitors, as in Ahrefs' AI Share of Voice. Candidate: 점유율. Provisional. |
