@@ -31,6 +31,21 @@ verification)이 정확하고 안전한 소프트웨어 개발의 핵심 기술�
 더 똑똑한 모델이 더 복잡한 구현의 증명을
 기계적으로 만들어 주리라는 전제로 설계했다고 한다.
 
+## 문서 지도
+
+| 문서                          | 내용                                 |
+| ----------------------------- | ------------------------------------ |
+| [언어 문법](language.md)      | Rust와 다른 점, 타입, 동시성, macro  |
+| [증명 작성](proofs.md)        | contract, invariant, tactic, 손 증명 |
+| [AnTT](antt.md)               | proof assistant와 커널               |
+| [컴파일러](compiler.md)       | borrow checker, backend, bootstrap   |
+| [위협 모델](threat-model.md)  | 보장, 신뢰 기반, 알려진 구멍         |
+| [검증 예제](examples.md)      | 컴파일러, zlib, ray tracer           |
+| [x86 모델](x86-model.md)      | 증명이 끝나는 기계 모델              |
+| [parser 버그](parser-bugs.md) | 검증된 parser에서 찾은 버그 셋       |
+| [ML 제약 논란](ml-audit.md)   | 감사 글과 저자 답변                  |
+| [커뮤니티](ecosystem.md)      | 외부 프로젝트와 반응                 |
+
 ## 구성
 
 저장소는 세 덩어리다.
@@ -56,7 +71,7 @@ README의 예로, `Vec`의 접근자는 경계 검사가 없다.
 
 컴파일러는 contract를 컴파일러의 중간 표현인 MIR 위의
 proof obligation으로 바꾼다.
-상투적인 proof obligation은 빌림 검사기(borrow checker)가 처리하고,
+상투적인 proof obligation은 borrow checker가 처리하고,
 나머지는 tactic이나 손으로 쓴 증명이 맡는다.
 `unsafe` 블록도 함께 검증하므로 외부 코드가 없는
 검증된 프로그램에는 undefined behavior가 없다.
@@ -171,7 +186,7 @@ README는 해결하지 못한 문제 열 가지를 열린 질문으로 적는다
 README는 가장 큰 빚을 진 연구를 갈래별로 밝힌다.
 
 Rust에서는 문법, 타입 시스템, MIR, 표준 라이브러리를 따르고,
-빌림 검사기(borrow checker)는 Polonius를 따른다.
+borrow checker는 Polonius를 따른다.
 pinning 설계는 withoutboats의 Pinned Places 글에서 가져왔다.
 프로그램 논리는 Iris, RustBelt, RustHornBelt,
 RefinedRust, Nola 같은 RustBelt 계열 연구 위에 있다.

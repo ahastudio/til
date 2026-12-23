@@ -647,6 +647,7 @@ everywhere it is called for.
 | lineage | English | none | The trace of where data came from and where it is used. Candidate: 계보. Provisional. |
 | linear attention | English | none | Attention whose cost grows linearly with length by compressing history into a fixed-size state. Candidate: 선형 어텐션. Provisional. |
 | linear memory | English | none | The single contiguous byte array that a WebAssembly module reads and writes. Keep the term. Provisional. |
+| linear type | English | none | A type whose value must be consumed exactly once, as by default in Rattle. Candidate: 선형 타입. Provisional. |
 | LiteRT | English | none | Google's successor runtime to TensorFlow Lite for on-device ML. Keep the product name. Provisional. |
 | live accompaniment | English | none | Music a model plays in real time to follow a performer's live audio. Candidate: 실시간 반주. Provisional. |
 | liveness | English | none | The property that something good eventually happens, such as a thread making progress; Rattle can prove termination but not liveness. Candidate: 활성. Provisional. |
@@ -868,6 +869,7 @@ everywhere it is called for.
 | prompt optimization | English | none | Searching over prompt versions in a loop and keeping the best scorer on an eval set. Candidate: 프롬프트 최적화. Provisional. |
 | proof assistant | English | none | Software that checks formal proofs, such as Lean. Candidate: 증명 보조기. Provisional. |
 | proof checker | English | none | A small program that checks that a formal proof is valid, such as Lean's kernel, con-leche and con-ron. Candidate: 증명 검사기. Provisional. |
+| proof obligation | English | none | A statement a verifier requires to be proved before code is accepted. Candidate: 증명 의무. Provisional. |
 | proof of concept | English | none | A quick demo that tests whether an idea is worth building; abbreviated POC. Candidate: 개념 증명. Provisional. |
 | property-based testing | English | none | Testing that checks a stated property on many generated inputs. Never 속성 기반 테스트 alone. Provisional. |
 | Psychoscript | English | none | The plain-JavaScript plugin runtime with a plugin.toml manifest that OpenCode Desktop 2.6.0 uses for GUI plugins. Keep the name. Provisional. |
@@ -1098,6 +1100,7 @@ everywhere it is called for.
 | system of record | English | none | The system that holds the authoritative copy of a kind of data. Candidate: 기록 시스템. Provisional. |
 | System One model | English | none | A small model that answers fixed-type questions with probabilities and generates no text, such as Jev and Laya. Never 시스템 원 모델. Provisional. |
 | system webview | English | none | The web rendering component the operating system already provides, such as WebView2 on Windows and WKWebView on macOS. Candidate: 시스템 웹뷰. Provisional. |
+| tactic | English | none | A program or command in a proof assistant that builds part of a proof. Candidate: 전술. Provisional. |
 | tag | English | none | An immutable named reference to a committed snapshot, as in LambdaDB. Candidate: 태그. Provisional. |
 | tag manager | English | none | A script container that lets marketing add tracking scripts to a site without code review. Never 태그 매니저. Candidate: 태그 관리자. Provisional. |
 | taints and tolerations | English | none | Kubernetes rules that keep pods off certain nodes unless they tolerate the node's taint. Keep the form. Provisional. |
