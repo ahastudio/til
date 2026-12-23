@@ -105,6 +105,10 @@ API로 만든 작업의 산출물은 Tripo 서버에 7일간만 보관되고
 
 ### 에이전트 연동: MCP와 CLI
 
+**Studio 구독이 있다면 먼저 볼 것은 [Tripo Studio MCP](tripo.md)다.** API 키
+없이 OAuth로 연결하고 Studio 크레딧을 쓰는 공식 원격 MCP 서버다.[^studio-mcp]
+아래의 CLI는 developer platform 계정의 별도 API 크레딧을 쓴다.
+
 홈페이지는 에이전트에게 설치를 맡기는 프롬프트를 제공한다.
 내용은 Node.js 20 이상을 확인하고 `npm install -g tripo-cli`를 실행한 뒤
 `tripo login`으로 로그인하고 `tripo doctor`로 환경을 점검하라는 것이며,
@@ -244,3 +248,5 @@ Tripo를 부르는 중개 서비스 [Genex](../game/genex.md)의 문서도 있�
 [^mcp]: Tripo, [Tripo MCP & CLI — Tripo Developers](https://developers.tripo3d.ai/en/mcp), 2026-12-19
 
 [^cli]: Tripo, [Tripo CLI — Tripo Developers](https://developers.tripo3d.ai/en/docs/cli), 2026-12-19
+
+[^studio-mcp]: Tripo, [Tripo Studio MCP: Create 3D in Your AI Agent](https://www.tripo3d.ai/blog/tripo-studio-mcp), 2026-12-17

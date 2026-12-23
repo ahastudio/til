@@ -157,6 +157,7 @@ everywhere it is called for.
 | artifact | Korean | 아티팩트(artifact) | A page or app Claude makes that can be shared by link and added to a Claude profile. Write the English alongside at first use. Decided by the user. |
 | ASI | English | none | Artificial super-intelligence: models that outperform human beings, as the Rebel Playbook defines it. Keep the abbreviation. Provisional. |
 | ASR | English | none | Automatic speech recognition: turning speech into text. Keep the abbreviation. Provisional. |
+| asset | English | none | A model, texture, sound or other content file used in a game. Never 자산 for this sense. Candidate: 에셋. Provisional. |
 | atomic task | English | none | A small task that can finish independently within one context window. Candidate: 원자적 작업. Provisional. |
 | ATS | English | none | Applicant tracking system: the software employers use to collect and filter job applications. Keep the abbreviation. Provisional. |
 | attribution | English | none | Assigning credit for a conversion to an ad or channel. Never 어트리뷰션. Decided by the user. |
