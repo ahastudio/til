@@ -676,6 +676,7 @@ everywhere it is called for.
 | LoRA | English | none | Low-rank adaptation: fine-tuning by learning a small adapter that is added to the weight matrices. Keep the casing LoRA; the radio LoRa is a separate row. Provisional. |
 | lossless | English | none | Compression that restores the original exactly. Never 로스리스. Candidate: 무손실. Provisional. |
 | lossy | English | none | Compression that discards information. Never 로시. Candidate: 손실 압축. Provisional. |
+| low poly | English | none | A 3D style built from few, large polygons, as in late-1990s console games. Candidate: 로우 폴리곤. Provisional. |
 | LPDDR5X | English | none | A generation of low-power DRAM used in phones and modems. Keep the name. Provisional. |
 | LTV | English | none | Customer lifetime value. Keep the abbreviation. Provisional. |
 | magnet link | English | none | A link that identifies a torrent by its hash instead of pointing to a file. Candidate: 마그넷 링크. Provisional. |
