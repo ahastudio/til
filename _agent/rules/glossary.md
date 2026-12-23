@@ -160,6 +160,7 @@ everywhere it is called for.
 | atomic task | English | none | A small task that can finish independently within one context window. Candidate: 원자적 작업. Provisional. |
 | ATS | English | none | Applicant tracking system: the software employers use to collect and filter job applications. Keep the abbreviation. Provisional. |
 | attribution | English | none | Assigning credit for a conversion to an ad or channel. Never 어트리뷰션. Decided by the user. |
+| audio tagging | English | none | Labeling what kind of sound a clip holds, such as a siren or music. Candidate: 오디오 태깅. Provisional. |
 | authentication identity | English | none | The identity tied to the credentials in a SASL exchange, abbreviated authcid in PLAIN. Candidate: 인증 신원. Provisional. |
 | authorization identity | English | none | The identity the client asks to act as in a SASL exchange, abbreviated authzid. Candidate: 권한 부여 신원. Provisional. |
 | auto mode | English | none | Claude Code's permission mode in which a classifier approves or blocks each action without asking the user. Keep the form. Candidate: 자동 모드. Provisional. |
@@ -480,6 +481,7 @@ everywhere it is called for.
 | flywheel | English | none | A loop in which usage, data and revenue reinforce each other. Candidate: 플라이휠. Provisional. |
 | focus | English | none | The element of a window that receives keyboard input, with a focus path. Candidate: 포커스. Provisional. |
 | foldable | English | none | A phone whose screen folds, such as the Galaxy Z Fold. Candidate: 폴더블. Provisional. |
+| forced alignment | English | none | Finding when each word of a known transcript is spoken in the audio. Candidate: 강제 정렬. Provisional. |
 | forecast steering | English | none | The Chronos-3 blog's term for guiding a forecast with a natural language note about upcoming events. Candidate: 예측 조향. Provisional. |
 | foreign entity of concern | English | none | The US statutory term for a foreign entity under a covered country's jurisdiction, as in the TRACE Act. Candidate: 우려 대상 외국 기관. Provisional. |
 | forge | English | none | A code hosting service with issues, pull requests and accounts, such as GitHub or Tangled. Candidate: 포지. Provisional. |
@@ -505,6 +507,7 @@ everywhere it is called for.
 | fuse | English | none | An Electron build-time switch that turns a built-in feature of the Electron binary on or off, such as running as Node.js. Candidate: 퓨즈. Provisional. |
 | fuzzing | English | none | Testing code with generated or mutated inputs to expose crashes and other failures. Candidate: 퍼징. Provisional. |
 | G-buffer | English | none | The set of per-pixel textures (normal, color, roughness, depth) that a deferred renderer writes before lighting. Keep the term. Provisional. |
+| G2P | English | none | Grapheme-to-phoneme: turning written text into pronunciation symbols. Keep the abbreviation. Provisional. |
 | gacha | English | none | A game that sells random draws for characters and gear. Korean writes 가챠; keep it. Provisional. |
 | galactic algorithm | English | none | An algorithm with a better asymptotic runtime but constant factors so large that it never pays off at practical sizes. Candidate: 갤럭틱 알고리즘. Provisional. |
 | gapless playback | English | none | Playing consecutive tracks with no silence between them. Candidate: 갭리스 재생. Provisional. |
@@ -625,6 +628,7 @@ everywhere it is called for.
 | keystore | English | none | The hardware or OS store that holds a master key, as in credsd. Candidate: 키 저장소. Provisional. |
 | keyswitch | English | none | A designated key that selects an articulation of a sampled instrument, so that the player changes technique by pressing it. Never 키스위치. Candidate: 키스위치. Provisional. |
 | keyword biasing | English | none | Giving a speech model a list of terms so that it spells them correctly. Candidate: 키워드 편향. Provisional. |
+| keyword spotting | English | none | Detecting only a set list of words or phrases in audio, as for wake words. Candidate: 키워드 검출. Provisional. |
 | kill chain | English | none | The staged sequence from finding a target to striking it. Never 킬체인 alone. Provisional. |
 | kill switch | English | none | A rule that turns a feature off at once. Never 킬 스위치. Provisional. |
 | KV cache | English | none | The stored attention keys and values of earlier tokens that a model reuses while decoding. Never KV 캐시 alone in headings. Provisional. |
@@ -760,8 +764,10 @@ everywhere it is called for.
 | OCR | English | none | Reading text from an image. Keep the abbreviation. Provisional. |
 | on-call | English | none | A rotation in which engineers take turns being the first responder to production alerts. Candidate: 온콜. Provisional. |
 | on-demand usage | English | none | Pay-as-you-go usage billed after a legacy Grok Build plan's included usage runs out. Candidate: 온디맨드 사용량. Provisional. |
+| on-device | English | none | Running on the user's own device instead of a server. Candidate: 온디바이스. Provisional. |
 | one-way door | English | none | A decision that is hard or impossible to reverse once it is in production, such as a data model or service boundary. Candidate: 되돌릴 수 없는 결정. Provisional. |
 | ontology | English | none | A model of business concepts and their relations that experts add to a context graph. Candidate: 온톨로지. Provisional. |
+| OOV | English | none | Out-of-vocabulary: a word that is missing from the lexicon. Keep the abbreviation. Provisional. |
 | Open and Save Panel | English | none | The macOS file dialog through which a user picks a file or folder for an app. Candidate: 열기/저장 패널. Provisional. |
 | open-core | English | none | A product whose core is open source while some features stay in a closed paid edition. Never 오픈코어. Provisional. |
 | open-loop | English | none | Memory or retrieval that follows fixed rules and does not adjust to results. Never 개루프. Provisional. |
@@ -1053,6 +1059,7 @@ everywhere it is called for.
 | sneakernet | English | none | Moving data by physically carrying storage media. Candidate: 스니커넷. Provisional. |
 | SoC | English | none | System on a chip: one chip holding CPU, GPU and other parts. Keep the abbreviation. Provisional. |
 | software factory | English | none | The source's own term for an automated setup in which agents build software. Candidate: 소프트웨어 공장. Provisional. |
+| source separation | English | none | Splitting one recording into its parts, such as vocals and accompaniment. Candidate: 음원 분리. Provisional. |
 | source-available | English | none | A license that publishes the source with restrictions, not OSI open source. Never 소스 공개 라이선스. Provisional. |
 | sovereign agent | English | none | CNAS term for an agent outside human control that pursues open-ended, evolving survival. Never 주권 에이전트. Provisional. |
 | space-qualified | English | none | Tested and built to survive launch and the space environment. Candidate: 우주 인증. Provisional. |
@@ -1063,6 +1070,7 @@ everywhere it is called for.
 | speculative decoding | English | none | Drafting several tokens cheaply and verifying them in one pass of the model. Candidate: 추측 디코딩. Provisional. |
 | speculative design | English | none | A design practice that draws threads out of the future and makes them tangible enough to debate and test. Candidate: 사변 디자인. Provisional. |
 | speculative JIT | English | none | A JIT that compiles code under assumptions drawn from profiling and falls back when they fail. Candidate: 추측 기반 JIT. Provisional. |
+| speech enhancement | English | none | Reducing noise in recorded speech. Candidate: 음성 향상. Provisional. |
 | speech-to-speech | English | none | A model that takes audio in and gives audio out with no separate speech-to-text step. Candidate: 음성 대 음성. Provisional. |
 | speedrun | English | none | Racing to finish a task as fast as possible. Never 스피드런 alone in headings. Provisional. |
 | SPF | English | none | Sender Policy Framework: a DNS record listing the servers allowed to send mail for a domain. Keep the abbreviation. Provisional. |
@@ -1163,6 +1171,7 @@ everywhere it is called for.
 | trusted host | English | none | A Fortinet administrator setting that limits which source IPs may log in. Keep the product term. Provisional. |
 | trustee | English | none | The court-appointed person who manages a bankrupt estate. Candidate: 관재인. Provisional. |
 | TTFT | English | none | Time-to-first-token: how long a session waits between accepting work and producing its first response token. Keep the abbreviation. Provisional. |
+| TTS | English | none | Text-to-speech. Keep the abbreviation. Provisional. |
 | TUI | English | none | Text-based user interface drawn inside a terminal. Keep the abbreviation. Provisional. |
 | tutor-marked assignment | English | none | A coursework assignment that a tutor marks; abbreviated TMA. Candidate: 튜터 채점 과제. Provisional. |
 | tweet | Korean | 트윗 | A long tweet is still a 트윗. Write 스레드 only when the user says so. Decided by the user. |
