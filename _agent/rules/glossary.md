@@ -404,6 +404,7 @@ everywhere it is called for.
 | dormant black hole | English | none | A black hole that does not feed on surrounding material and is found by the wobble of its companion star. Candidate: 휴면 블랙홀. Provisional. |
 | double step | English | none | The Enigma stepping quirk in which the middle rotor moves on two consecutive key presses. Candidate: 이중 스텝. Provisional. |
 | downgrade attack | English | none | An active attacker forcing the use of the weakest mechanism or feature both sides support. Candidate: 다운그레이드 공격. Provisional. |
+| draft | English | none | Card game format in which players take turns picking cards from passed packs and build a deck. Candidate: 드래프트. Provisional. |
 | dreaming | English | none | Claude's idle-time reflection that updates an agent's memory store. Never 꿈꾸기. Provisional. |
 | DRM | English | none | Digital rights management: technical locks on purchased media such as Kindle books. Keep the abbreviation. Provisional. |
 | drop bear | English | none | The Australian tourist joke creature. Provisional. |
@@ -596,6 +597,7 @@ everywhere it is called for.
 | in-betweening | English | none | Generating the frames between given keyframes, here a motion between fixed poses. Candidate: 인비트위닝. Provisional. |
 | in-context learning | English | none | Putting the history into the model's context instead of storing it elsewhere; abbreviated ICL. Provisional. |
 | incremental build | English | none | A rebuild that recompiles only what changed after a small edit. Candidate: 증분 빌드. Provisional. |
+| incremental game | English | none | A genre in which numbers keep growing through upgrades, automation and resets. Candidate: 방치형 게임. Provisional. |
 | indicator of compromise | English | none | A known sign of an intrusion such as a malicious IP address or file hash; abbreviated IOC. Candidate: 침해 지표. Provisional. |
 | indiecard | English | none | The author's made-up name for a small JSON profile stored inside a PNG, a GIF or an SVG. Keep the form. Provisional. |
 | indistinguishability obfuscation | Korean | 구별불가능성 난독화(indistinguishability obfuscation, iO) | A cryptographic construction that makes equivalent programs look the same. Write the English and the abbreviation alongside at first use. Decided by the user. |
@@ -949,6 +951,7 @@ everywhere it is called for.
 | right-handed coordinate system | Korean | 오른손 좌표계 | Axis arrangement whose axes follow the right hand (Three.js, Blender). Decided by the user. |
 | RL post-training | English | none | Training a model with reinforcement learning after pretraining, here to use search tools. Provisional. |
 | RLHF | English | none | Reinforcement learning from human feedback; abbreviated RLHF. Keep the abbreviation. Provisional. |
+| roguelike | English | none | A genre of games with permanent death and a new randomized run each time. Candidate: 로그라이크. Provisional. |
 | rollback multiplayer | English | none | Multiplayer in which players exchange only inputs and each machine simulates the world, rewinding and replaying when a late input arrives. Candidate: 롤백 멀티플레이. Provisional. |
 | rotor | English | none | The wired drum of an Enigma that changes the substitution at every key press. Candidate: 회전자. Provisional. |
 | round-robin | English | none | Load balancing that sends each request to the next server in a fixed rotation. Candidate: 라운드 로빈. Provisional. |
@@ -985,6 +988,7 @@ everywhere it is called for.
 | SDD | English | none | Spec-driven development: writing the specification first and having a coding agent follow it. Keep the abbreviation. Provisional. |
 | SDK | English | none | Software development kit. Keep the abbreviation. Provisional. |
 | SDLC | English | none | Software development lifecycle. Keep the abbreviation. Provisional. |
+| sealed | English | none | Card game format in which each player builds a deck from packs they open. Candidate: 실드. Provisional. |
 | Sealed System Volume | English | none | The macOS system volume whose cryptographic seal is verified at boot; abbreviated SSV. Candidate: 봉인된 시스템 볼륨. Provisional. |
 | search smuggling | English | none | Shapiro's term for an AI agent guessing an answer and then searching for pages that support the guess. Never 검색 밀반입. Provisional. |
 | seat | English | none | One member's paid place on a Teams plan. Candidate: 좌석. Provisional. |
