@@ -112,7 +112,6 @@ Wiz 글에는 노출된 인스턴스 수, 벤더 권고 링크(nginx.org 보안 
 ### 외부 반응
 
 HN 글 제목은 「Unauthenticated remote code execution in Nginx」이다. 댓글의 한 갈래는 AI가 인터넷을 불태운다는 우려와 AI가 인터넷을 지킨다는 반론이었다.[^fn-mote][^jacobgold]
-Lobste.rs의 `wiz.io` 도메인에는 13건이 있으나 이 글은 없었다.
 
 ## 기억할 원칙
 

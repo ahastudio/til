@@ -15,11 +15,6 @@ Remotion은 React로 비디오를 프로그래밍 방식으로 제작하는 프�
 GitHub Unwrapped(GitHub 연간 리뷰 개인화 비디오), Fireship의 유튜브 콘텐츠 등
 프로덕션 레벨의 사용 사례로 검증됐다.
 
-저장소가 홈페이지로 등록한 주소는 www.remotion.dev이다.
-읽은 시점(2026년 11월 18일)에 열어
-첫 화면 제목이 “Remotion | Make videos programmatically”임을 확인했다.
-사이트 본문은 읽지 않았고, 사이트의 설명은 제작자의 주장이다.
-
 ## 아키텍처
 
 Remotion의 핵심은 React 컴포넌트를 비디오 프레임으로 변환하는 파이프라인이다.

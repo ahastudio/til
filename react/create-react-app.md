@@ -20,11 +20,6 @@ BROWSER=none
 참고:
 [Disabling opening of the browser in server start](https://github.com/facebookincubator/create-react-app/issues/873)
 
-저장소가 홈페이지로 등록한 주소는 create-react-app.dev이다.
-읽은 시점(2026년 11월 18일)에 열어
-첫 화면 제목이 “Create React App is deprecated.”임을 확인했다.
-사이트 본문은 읽지 않았고, 사이트의 설명은 제작자의 주장이다.
-
 ## Heroku로 배포
 
 <https://github.com/ahastudio/til/tree/main/heroku#create-react-app>

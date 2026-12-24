@@ -12,11 +12,6 @@ GoModel은 Go로 작성된 경량 AI 게이트웨이로, 여러 LLM 프로바이
 LiteLLM의 경량 대안으로 포지셔닝되며, 옵저버빌리티, 가드레일, 스트리밍 지원, 사용량 추적을 내장한다.
 단일 Go 바이너리로 배포되는 단순함이 특징이다.
 
-저장소가 홈페이지로 등록한 주소는 gomodel.enterpilot.io이다.
-읽은 시점(2026년 11월 18일)에 열어
-첫 화면 제목이 “GoModel - Open-Source AI Gateway with Workflows, Aliase…”임을 확인했다.
-사이트 본문은 읽지 않았고, 사이트의 설명은 제작자의 주장이다.
-
 ## 지원 프로바이더
 
 OpenAI, Anthropic, Google Gemini, DeepSeek, Groq, OpenRouter, Z.ai, xAI(Grok), Azure OpenAI, Oracle, Ollama, vLLM 등 11개 이상의 프로바이더를 지원한다.

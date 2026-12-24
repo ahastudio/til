@@ -259,7 +259,6 @@ zquzra의 회고 — 다이얼업으로 190ms 핑에 Nirvana를 들으며 밤새
 ---
 
 [^ColdStream-price]: <https://news.ycombinator.com/item?id=49202995>
-[^ColdStream-price]: <https://news.ycombinator.com/item?id=49202995>
 [^ZiiS]: <https://news.ycombinator.com/item?id=49202395>
 [^thecrumb]: <https://news.ycombinator.com/item?id=49202277>
 [^bsimpson]: <https://news.ycombinator.com/item?id=49202364>

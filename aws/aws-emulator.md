@@ -15,7 +15,7 @@ AWS 계정 없이, 실제 AWS를 호출하지 않고 개발 머신이나 개발 
 시험하는 용도이다.
 요청은 AWS가 아니라 에뮬레이터로 가고, 만들어지는 것도 실제 리소스가 아니라 에뮬레이트된
 리소스이다.
-추가 서비스 요금은 없고, AWS에 배포할 때의 리소스 요금만 낸다.[^what-is]
+추가 서비스 요금은 없고, AWS에 배포할 때의 리소스 요금만 낸다.
 저장소는 AWS가 직접 운영하는 `aws/aws-emulator`이고 Rust로 쓰였다.
 라이선스는 CC0 1.0이고, `vendor/` 아래의 프레임워크 코드만 Apache License 2.0이다.
 
@@ -36,7 +36,7 @@ Rust 테스트에서 에뮬레이터를 개발 의존성으로 추가하면 테�
 이 명령은 AWS CLI 2.35.0 이상이 필요하다.
 
 용도는 로컬 테스트, 계정 없는 CI/CD 통합 테스트, AI 코딩 에이전트와의 로컬 프로토타이핑이
-다.[^what-is]
+다.
 빌드와 테스트용이고 운영 워크로드나 보안 시험에는 쓰지 말라고 README가 먼저 밝힌다.
 
 ### 저장소의 구성
@@ -55,7 +55,7 @@ Rust 테스트에서 에뮬레이터를 개발 의존성으로 추가하면 테�
 
 ### 한계
 
-문서는 한계를 직접 적는다.[^what-is]
+문서는 한계를 직접 적는다.
 IAM 정책과 리소스 기반 정책을 AWS처럼 평가하지 않는다.
 리전과 계정을 하나만 쓰는 것을 전제로 하고, 임의의 리전과 계정 ID를 받아 주지만
 리소스를 리전과 계정별로 나누어 보관하지 않는다.
@@ -64,7 +64,7 @@ IAM 정책과 리소스 기반 정책을 AWS처럼 평가하지 않는다.
 미국 동부(버지니아 북부, us-east-1)에서 대조한다.
 리소스는 모두 메모리에 있고 에뮬레이터를 멈추면 사라진다.
 장시간 사용이나 부하 시험은 시험해 보지 않았고, 테스트 때만 띄우고 끝나면 멈추거나
-`--idle-timeout`으로 스스로 멈추게 하라고 한다.[^what-is]
+`--idle-timeout`으로 스스로 멈추게 하라고 한다.
 
 소스에서 빌드하려면 Rust 툴체인과 C 컴파일러와 `target/`용 100GB 이상의 여유 디스크가
 필요하다.
@@ -74,11 +74,6 @@ IAM 정책과 리소스 기반 정책을 AWS처럼 평가하지 않는다.
 README는 `CARGO_TARGET_DIR`을 프로젝트 사이에 공유하고, CI에서 `target/`을 캐시하거나
 sccache를 쓰고, 에뮬레이터를 릴리스 커밋에 고정하라고 권한다.
 PR은 받지 않고 버그와 충실도 차이는 Issues로만 받는다.
-
-저장소가 홈페이지로 등록한 주소는 docs.aws.amazon.com이다.
-읽은 시점(2026년 11월 18일)에 열어
-첫 화면 제목이 “What is AWS Emulator? - AWS Emulator”임을 확인했다.
-사이트 본문은 읽지 않았고, 사이트의 설명은 제작자의 주장이다.
 
 ## 만든 방식
 
@@ -144,7 +139,7 @@ AWS 양쪽에 직접 테스트를 돌려 비교한다.[^check-project]
 ### 릴리스 속도
 
 에뮬레이터는 AI 에이전트가 AWS 변화에 맞춰 계속 갱신하고, 하루에 여러 번 업데이트가
-나간다고 문서가 밝힌다.[^what-is]
+나간다고 문서가 밝힌다.
 릴리스 기록도 이 속도를 보여 준다.
 v1.0.292가 2026년 11월 10일 12:38(UTC), v1.0.293이 같은 날 14:02, v1.0.322가 11월 11일
 00:32에 나왔고, 가장 오래된 목록 항목인 v1.0.250은 11월 7일이다.[^releases]
@@ -285,7 +280,7 @@ PR을 받지 않으므로 사용자가 고칠 수 있는 길은 이슈를 올리
 
 동작은 us-west-2에서만 AWS와 대조한다고 문서가 밝히고,
 충실도 테스트도 같은 조직이 관리하는 저장소에 있다.
-리전별로 서비스와 기능의 제공 범위가 다른 점도 반영되지 않는다.[^what-is]
+리전별로 서비스와 기능의 제공 범위가 다른 점도 반영되지 않는다.
 
 ### 반응: 사람이 읽지 않은 코드와 유지보수 약속
 
@@ -325,7 +320,7 @@ solatic은 소스 VPC 엔드포인트나 EKS Pod Identity나 웹 ID 공급자에
 연쇄 같은 IAM 조건은 로컬에서 흉내 내기 어렵다고 말했다.[^scriptsmith][^solatic]
 jbmchuck은 프로세스를 다시 시작하는 것 말고는 상태를 빨리 초기화할 방법이 없어
 moto처럼 테스트마다 상태를 리셋하는 용도에는 맞지 않을 수 있다고 했다.[^jbmchuck]
-문서도 재시작이 깨끗한 상태를 준다고 적으므로 이 지적은 문서와 맞는다.[^what-is]
+문서도 재시작이 깨끗한 상태를 준다고 적으므로 이 지적은 문서와 맞는다.
 
 ### 반응: 기존 에뮬레이터와 AWS의 속셈
 
@@ -401,8 +396,6 @@ IAM과 리전과 계정 분리 같은 지금의 한계가 문서의 한계 목�
 ---
 
 [^about-amazon]: Matthew Goldberg, [AWS Emulator: a local emulator built 100% by autonomous AI agents](https://www.aboutamazon.com/news/aws/how-autonomous-ai-agents-built-aws-emulator), 2026-11-11
-
-[^what-is]: Amazon Web Services, [What is AWS Emulator?](https://docs.aws.amazon.com/emulator/latest/userguide/what-is-service.html)
 
 [^check-project]: Amazon Web Services, [Checking whether your project works with AWS Emulator](https://docs.aws.amazon.com/emulator/latest/userguide/check-project.html)
 

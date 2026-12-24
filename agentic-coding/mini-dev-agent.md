@@ -418,7 +418,6 @@ HTML을 정상 콘텐츠로 받는다.
 ## 참고
 
 - 관련 문서: [Ralph](ralph.md), [그래프 엔지니어링](graph-engineering.md), [멀티 에이전트 패턴](multi-agent-patterns.md), [LLM Eval의 핵심은 오류 분석이다](../llm/llm-evals.md), [에이전트 시대에 기본기가 더 중요해진다](../software-engineering/fundamentals-matter.md)
-- Hacker News와 Lobste.rs 모두 이 저장소의 제출 기록이 없어 커뮤니티 반응은 반영하지 않았다.
 
 ---
 

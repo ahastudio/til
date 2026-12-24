@@ -33,11 +33,6 @@ SDK의 핵심은 Playwright `page` 객체에 네 가지 AI 커맨드를 추가�
 기록하고 있다.
 클라우드 버전은 안티봇 감지 우회, 프록시 네트워크, CAPTCHA 해결 기능을 번들로 제공한다.
 
-저장소가 홈페이지로 등록한 주소는 www.skyvern.com이다.
-읽은 시점(2026년 11월 18일)에 열어
-첫 화면 제목이 “Skyvern: AI-Powered Browser Automation for Any Website”임을 확인했다.
-사이트 본문은 읽지 않았고, 사이트의 설명은 제작자의 주장이다.
-
 ## 분석
 
 ### Playwright 확장으로서의 설계 철학

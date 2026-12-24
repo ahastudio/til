@@ -27,11 +27,6 @@ Android, iOS, Windows, macOS, Linux 네이티브 앱을 제공한다.
 기본 기능은 오픈소스(MIT)이고, 고급 보안/컴플라이언스/엔터프라이즈 기능은
 유료 구독(Professional, Enterprise)으로 제공된다.
 
-저장소가 홈페이지로 등록한 주소는 mattermost.com이다.
-읽은 시점(2026년 11월 18일)에 열어
-첫 화면 제목이 “Mattermost | Operational and AI Sovereignty for Critica…”임을 확인했다.
-사이트 본문은 읽지 않았고, 사이트의 설명은 제작자의 주장이다.
-
 ## 분석
 
 ### DevOps 워크플로 통합이 일반 채팅과의 차별점이다

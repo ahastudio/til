@@ -39,7 +39,6 @@ Linux에서 네이티브로 돈다.
 그는 가장 최근 기능인 에이전트 편집이 UI가 항상 투명성을 주기
 때문에 유용하다고 적었다.
 
-나는 Audionaut를 설치하거나 실행하지 않았다.
 아래 내용은 홈페이지, README, `docs/features.md`, 사용자 매뉴얼 11장,
 `audionaut-mcp` README, 릴리스 노트, HN 토론에서 확인한 것이다.
 

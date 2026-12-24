@@ -32,11 +32,6 @@ AI 기반 운동 추천, 공유 가능한 사용자 배지 생성,
 Symfony 프레임워크 구성 요소, webpack 번들링,
 PHPUnit과 codecov 통합을 통한 테스트 인프라를 갖추고 있다.
 
-저장소가 홈페이지로 등록한 주소는 dreeve.app이다.
-읽은 시점(2026년 11월 18일)에 열어
-첫 화면 제목이 “Dreeve - Self-hosted, open-source dashboard for your sp…”임을 확인했다.
-사이트 본문은 읽지 않았고, 사이트의 설명은 제작자의 주장이다.
-
 ## 분석
 
 ### 이 프로젝트의 핵심은 데이터 소유권의 회복이다

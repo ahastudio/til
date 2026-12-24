@@ -24,11 +24,6 @@ Captain은 Chatwoot에 내장된 AI 에이전트로, 반복적인 문의를 자�
 Telegram, Line, SMS 등이다.
 Slack 통합, Dialogflow 챗봇, Shopify, Google Translate, Linear 이슈 트래커 연동도 지원한다.
 
-저장소가 홈페이지로 등록한 주소는 www.chatwoot.com이다.
-읽은 시점(2026년 11월 18일)에 열어
-첫 화면 제목이 “Chatwoot Help Center and Product Documentation”임을 확인했다.
-사이트 본문은 읽지 않았고, 사이트의 설명은 제작자의 주장이다.
-
 ## 분석
 
 ### 셀프호스팅 고객 지원 플랫폼의 현실적 수요

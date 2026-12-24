@@ -166,7 +166,6 @@ Vite 템플릿을 고를 때만 개발과 빌드 단계에서 Node.js와 npm이 
 `--template react-ts`처럼 React, Vue, Svelte, Solid, Preact, Lit, Alpine
 템플릿을 고를 수 있고, 패키지 매니저는 npm, pnpm, yarn, bun, Vite+ 중에서
 고른다.
-나는 tinyjs를 직접 설치하거나 실행해 보지 않았다.
 
 ### 프로젝트 구조와 설정
 

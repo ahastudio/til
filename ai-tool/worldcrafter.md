@@ -36,7 +36,6 @@ WorldCrafter는 지나간 장면을 따로 기억해 두었다가,
 Hugging Face 오픈소스 팀의 Apolinario가 ZeroGPU 위에 데모 Space를 만들어
 저자에게 넘겼고, 지금은 `Drexubery/worldcrafter-demo`에서 돌아간다.
 
-모델과 데모는 직접 실행하지 않았다.
 아래의 품질, 속도 수치는 모두 논문과 문서가 밝힌 값이다.
 
 ## 동작 방식

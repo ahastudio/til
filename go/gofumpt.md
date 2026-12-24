@@ -20,11 +20,6 @@ Go 1.25 이상이 필요하며, Go 1.26.0 기준의 `gofmt` 코드를 포크해 
 go install mvdan.cc/gofumpt@latest
 ```
 
-저장소가 홈페이지로 등록한 주소는 pkg.go.dev이다.
-읽은 시점(2026년 11월 18일)에 열어
-첫 화면 제목이 “gofumpt command - mvdan.cc/gofumpt - Go Packages”임을 확인했다.
-사이트 본문은 읽지 않았고, 사이트의 설명은 제작자의 주장이다.
-
 ## 추가 규칙
 
 gofumpt는 표준 `gofmt` 위에 다음 규칙들을 추가로 적용한다.

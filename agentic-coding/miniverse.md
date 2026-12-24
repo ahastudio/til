@@ -17,7 +17,6 @@ npm에는 core가 0.2.6으로 올라와 있다고 서브 에이전트가 보고�
 저장소에 별도 홈페이지는 등록되어 있지 않지만
 README에는 별도 웹사이트와 문서 주소가 적혀 있다.
 
-저장소를 받아 코드를 직접 읽었으며 설치하거나 실행하지 않았다.
 끝까지 읽은 파일은 서버 패키지의 `server.ts`, `store.ts`, `events.ts`,
 `cli.ts`, `frontend.ts`와 코어의 `index.ts`, `Citizen.ts`,
 `Pathfinder.ts`, `Signal.ts`, `protocol.ts`이다.

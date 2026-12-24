@@ -222,7 +222,6 @@ Radicle이 서명된 레퍼런스의 취약점을 공개적으로 처리해야 �
 ### 아무도 이야기하지 않는다는 것 자체가 데이터다
 
 GitSocial은 Hacker News에 최소 세 번 올라왔고 각각 1점, 2점, 2점을 받았다.
-Lobste.rs에는 스레드가 없다.
 
 이 사실을 그냥 넘기면 안 된다.
 [Radicle](radicle.md)은 같은 문제 영역에서 274점을, [Forgejo](forgejo.md)는 391점을,

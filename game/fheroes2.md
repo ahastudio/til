@@ -27,11 +27,6 @@ README의 목표는 원작을 재현하면서 게임플레이와 그래픽, 로�
 그래픽 제작, 번역, 문서 사이트 개발에도 참여할 수 있고, 소통 창구는 Facebook,
 VK, Discord다.
 
-저장소가 홈페이지로 등록한 주소는 ihhub.github.io이다.
-읽은 시점(2026년 11월 18일)에 열어
-첫 화면 제목이 “fheroes2 | A recreation of the Heroes of Might and Magi…”임을 확인했다.
-사이트 본문은 읽지 않았고, 사이트의 설명은 제작자의 주장이다.
-
 ## 설치와 원본 게임 파일
 
 플레이하려면 Heroes of Might and Magic II의 데모 버전이나 정식 버전이

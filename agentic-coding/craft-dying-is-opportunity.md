@@ -350,7 +350,6 @@ Dodds의 주장은 코드 읽기가 가치 없다는 것이 아니라 개인이 
 
 - 관련 문서: [크래프트 코딩](craft-coding.md), [리뷰 비율이 깨졌다](../code-review/review-ratio-broken.md), [mini-dev-agent](mini-dev-agent.md), [AI와 일하는 것은 리더십에 가깝다](ai-as-leadership.md)
 - 이전 에피소드로 언급된 “Use AI to make product decisions”: <https://www.youtube.com/watch?v=2cTv5JSVvDc>
-- 비공개 프리뷰 영상이라 Hacker News와 Lobste.rs 모두 제출 기록이 없어 커뮤니티 반응은 반영하지 않았다.
 
 ---
 

@@ -166,8 +166,6 @@ LaTeX가 `--`로 만든 en-dash 때문에 Workday 가져오기에서 날짜가 �
 
 ## 설정하기
 
-아래 명령은 README와 `SETUP.md`에 적힌 순서이며,
-이 글을 쓰면서 직접 실행해 보지는 않았다.
 필요한 것은 Claude Code, Python 3.10 이상, 포털 CLI용 Bun,
 `lualatex`와 `xelatex`가 들어 있는 LaTeX 배포판이다.
 README는 Claude Code에 무료 요금제가 없으므로 Pro, Max,

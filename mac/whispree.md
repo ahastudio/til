@@ -23,11 +23,6 @@ STT는 Groq(클라우드, 무료), WhisperKit(로컬, ~1.5GB), MLX Audio(로컬,
 macOS 14+(Sonoma), Apple Silicon 전용이며, Swift로 작성되었다. MIT 라이선스로
 Homebrew를 통해 설치할 수 있다. 대학생 개발자의 프로젝트다.
 
-저장소가 홈페이지로 등록한 주소는 whispree.vercel.app이다.
-읽은 시점(2026년 11월 18일)에 열어
-첫 화면 제목이 “Whispree | Whispree”임을 확인했다.
-사이트 본문은 읽지 않았고, 사이트의 설명은 제작자의 주장이다.
-
 ## 분석
 
 Whispree가 해결하는 문제는 구체적이고 실재한다. 한국어 개발자는 일상적으로

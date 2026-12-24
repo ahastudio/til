@@ -19,11 +19,6 @@ README의 Gradle 예시는 `com.github.skydoves:cloudy:1.0.0-alpha01`을 가리�
 그래서 README의 설명은 알파를 기준으로 쓴 것으로 보이고,
 안정 버전으로 시작하면 API가 다를 수 있다.
 
-저장소가 홈페이지로 등록한 주소는 skydoves.github.io이다.
-읽은 시점(2026년 11월 18일)에 열어
-첫 화면 제목이 “Cloudy - Blur Effects for Compose Multiplatform”임을 확인했다.
-사이트 본문은 읽지 않았고, 사이트의 설명은 제작자의 주장이다.
-
 ## 효과 네 가지
 
 README는 서로 독립된 효과 네 개를 소개한다. 필요한 것만 골라 조합한다.

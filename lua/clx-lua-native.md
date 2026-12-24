@@ -34,11 +34,6 @@ clx --minimal file.lua   # 최소 라이브러리
 `debug` 모듈은 컴파일된 형태에서 사용 불가다.
 전통적인 Lua C API와 호환되지 않아 네이티브 모듈은 CLX 전용 C++ API를 써야 한다.
 
-저장소가 홈페이지로 등록한 주소는 samyeyo.github.io이다.
-읽은 시점(2026년 11월 18일)에 열어
-첫 화면 제목이 “clx — AOT Lua Compiler for Fast Native Standalone Execu…”임을 확인했다.
-사이트 본문은 읽지 않았고, 사이트의 설명은 제작자의 주장이다.
-
 ## 분석
 
 ### C++20을 중간 표현으로 선택한 이유

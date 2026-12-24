@@ -15,11 +15,6 @@ Slack, Linear, GitHub에서 호출하면 샌드박스 환경에서
 
 MIT 라이선스. 6.9k 스타. Claude Opus 4.6을 기본 모델로 사용한다.
 
-저장소가 홈페이지로 등록한 주소는 www.langchain.com이다.
-읽은 시점(2026년 11월 18일)에 열어
-첫 화면 제목이 “Open SWE: An Open-Source Framework for Internal Coding…”임을 확인했다.
-사이트 본문은 읽지 않았고, 사이트의 설명은 제작자의 주장이다.
-
 ## 아키텍처
 
 ### 전체 흐름

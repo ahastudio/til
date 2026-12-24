@@ -22,11 +22,6 @@ rzweb는 오픈소스 리버스 엔지니어링 프레임워크인 Rizin을 WebA
 기술 스택은 React + TypeScript + Tailwind CSS(프론트엔드),
 rzwasi(Rizin의 WebAssembly 빌드, 별도 저장소)로 구성되어 있다.
 
-저장소가 홈페이지로 등록한 주소는 rizin.pages.dev이다.
-읽은 시점(2026년 11월 18일)에 열어
-첫 화면 제목이 “RzWeb - Rizin Web Interface”임을 확인했다.
-사이트 본문은 읽지 않았고, 사이트의 설명은 제작자의 주장이다.
-
 ## 분석
 
 ### 구조적 프라이버시 모델

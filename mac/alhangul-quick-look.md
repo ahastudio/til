@@ -18,11 +18,6 @@ Rust 기반 [`rhwp`](https://github.com/edwardkim/rhwp) 코어를 macOS 앱, Qui
 [GeekNews 댓글](https://news.hada.io/topic?id=29692)에서 이 이름이 잘 알려진 보안 소프트웨어 브랜드와 혼동될 수 있다는 우려가 제기되었지만, `rhwp` 메인테이너가 부여한 명칭이라는 배경 설명이 이어졌다.
 `cadenzah`를 비롯한 여러 사용자가 프로젝트의 완성도를 높이 평가했고, `jhk0530`은 “안녕히 계세요... 한컴”이라는 반응을 남겼다.
 
-저장소가 홈페이지로 등록한 주소는 postmelee.github.io이다.
-읽은 시점(2026년 11월 18일)에 열어
-첫 화면 제목이 “알한글 - Mac용 HWP/HWPX 뷰어”임을 확인했다.
-사이트 본문은 읽지 않았고, 사이트의 설명은 제작자의 주장이다.
-
 ## 아키텍처
 
 현재 릴리즈 라인(`v0.1.x`)은 WebView-backed 구조다.

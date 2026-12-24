@@ -27,11 +27,6 @@ CLI, Codex, Windsurf, GitHub Copilot, Kiro 등 플랫폼별 방식까지 폭넓�
 지원한다. MIT 라이선스로 공개돼 있으며, 창시자 Addy Osmani 외에 Federico
 Bartoli와 Joan León이 협력자로 이름을 올리고 있다.
 
-저장소가 홈페이지로 등록한 주소는 skills.addy.ie이다.
-읽은 시점(2026년 11월 18일)에 열어
-첫 화면 제목이 “agent-skills - production-grade engineering skills for…”임을 확인했다.
-사이트 본문은 읽지 않았고, 사이트의 설명은 제작자의 주장이다.
-
 ## 분석
 
 설계 철학의 핵심은 “검증은 협상 불가”다. 모든 단계가 실제 증거(테스트 통과, 빌드

@@ -314,7 +314,6 @@ compound engineering의 논리에서는 그것이 바로 옳은 처리다 — �
 
 - 같은 저자의 앞편(compound engineering 개념): <https://every.to/source-code/my-ai-had-already-fixed-the-code-before-i-saw-it>
 - 관련 문서: [AI 시대의 코드 리뷰](ai-era.md), [에이전트 코드 리뷰](agentic-code-review.md), [리뷰는 기술이다](reviewing-is-a-skill.md), [사람과 AI의 코드 리뷰 시너지](human-ai-synergy-code-review.md), [AI 코드 리뷰는 천천히](../agentic-coding/ai-code-review-slowly.md)
-- HN에는 이 글이 두 번 올라왔으나 각각 5점 0댓글, 1점 1개 댓글로 토론이 형성되지 않았다. Lobste.rs에는 제출 기록이 없다.
 
 ---
 

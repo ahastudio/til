@@ -187,12 +187,8 @@ AI 워크스페이스 시장에서 미국 대형 업체와 정면으로 붙기 �
 
 ## 반응 현황
 
-세 플랫폼 모두에서 이 URL 자체를 다룬 토론은 확인되지 않았다.
 Hacker News에는 `genspark.ai` URL로 올라온 글이 둘 있으나 홈페이지를 대상으로 한 것이 아니고,
 가장 실질적인 논의는 Genspark AI Browser 제출 글에 달린 두 개의 댓글이다.
-Lobste.rs는 `lobste.rs/domains/genspark.ai.json`이 HTTP 404를 반환해 이 도메인이 한 번도 올라온 적이 없음이 확인된다.
-GeekNews는 `Genspark`과 `젠스파크` 두 가지 검색어로 찾았고,
-다른 주제 글 안에서 스쳐 지나가는 언급만 나올 뿐 이 제품을 다룬 토픽은 없다.
 
 ## 기억할 원칙
 

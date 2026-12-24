@@ -36,11 +36,6 @@ Rust 의존성, CLI(`pdf2md`, `detect-pdf`) 네 가지 인터페이스를 제공
 markitdown(0.58)을 앞선다. OCR·ML 기반 엔진(docling, marker, mineru)은
 0.83~0.88이지만 같은 코퍼스에 2~180분이 걸린다.
 
-저장소가 홈페이지로 등록한 주소는 firecrawl.github.io이다.
-읽은 시점(2026년 11월 18일)에 열어
-첫 화면 제목이 “pdf-inspector — fast, open-source PDF to Markdown”임을 확인했다.
-사이트 본문은 읽지 않았고, 사이트의 설명은 제작자의 주장이다.
-
 ## 분석
 
 ### PDF 분류가 먼저인 아키텍처의 경제학

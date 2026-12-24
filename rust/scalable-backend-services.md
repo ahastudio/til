@@ -320,7 +320,6 @@ DRM 없음은 오래된 판매 문구이지만 LLM 없음은 새롭고, 그것�
 ## 참고
 
 - 관련 문서: [Rust 데이터베이스 라이브러리 비교 2026](db-libraries-comparison-2026.md), [지루한 기술을 고르라](../architecture/choose-boring-technology.md), [클린 아키텍처](../architecture/clean-architecture.md), [PgBouncer 없이 Postgres 쓰기](../postgresql/postgres-without-pgbouncer.md)
-- Hacker News와 Lobste.rs 모두 이 글의 제출 기록이 없어 커뮤니티 반응은 반영하지 않았고, GeekNews 토픽에도 네이티브 댓글이 없다.
 
 ---
 

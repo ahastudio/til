@@ -273,7 +273,6 @@ reduction fusion이 가능한지, 런타임 신호를 정적 신호로 바꿔 �
 ## 참고
 
 - 관련 문서: [그래프 엔지니어링은 밈이지만, 그 안에서 딱 하나 진짜 바뀐 것](graph-engineering.md), [넓게 만들고 좁게 출하하라](build-wide-ship-narrow.md), [LLM Eval의 핵심은 도구가 아니라 오류 분석이다](../llm/llm-evals.md), [Ralph: PRD가 다 끝날 때까지 매번 새 컨텍스트로 도는 자율 에이전트 루프](ralph.md)
-- Lobste.rs에는 이 글의 제출이 없었다(`q=autoresearch`, `q=codex+kernel` 모두 확인).
 
 ---
 

@@ -12,7 +12,7 @@ Windows와 macOS에서 쓸 수 있고, 프로젝트에 설치하면 게임을 �
 탐색하며 실행을 거듭할수록 플레이가 나아진다는 것이 만든 쪽의 설명이다.
 Aura라는 Unreal과 Unity 개발자용 AI 에이전트를 만든 개발진이 낸 도구이고,
 Autopilot은 Aura 구독에도 포함되며 오픈소스 버전은 사용자 자신의 API 키도
-받는다고 한다.[^homepage]
+받는다고 한다.
 저장소는 2026-10-30에 만들어져 별 263개, 포크 14개,
 열린 이슈 2개이고 라이선스는 Apache-2.0이며 언어는 Python이다.
 
@@ -49,11 +49,6 @@ Claude Code나 Codex에서 쓰려면 터미널에서 `autopilot connect claude` 
 프롬프트마다 PIE 창을 띄우고 프로젝트의 소스 코드를 읽고, PIE를 탐색하고,
 프롬프트에 따라 플레이한다.
 끝나면 PIE 창이 닫히고 보고서가 생성된다.
-
-저장소가 홈페이지로 등록한 주소는 www.tryaura.dev이다.
-읽은 시점(2026년 11월 18일)에 열어
-첫 화면 제목이 “Aura Autopilot”임을 확인했다.
-사이트 본문은 읽지 않았고, 사이트의 설명은 제작자의 주장이다.
 
 ## 동작 방식
 
@@ -126,7 +121,7 @@ README가 실행할수록 더 빠르고 똑똑해진다고 말하는 근거는 �
 Aura의 홈페이지는 Unreal Engine 5.8 게임 하나에서 일곱 과제를 Autopilot과 Claude
 Code와 다른 게임 에이전트에게 맡긴 결과를 보여 준다.
 Autopilot은 과제당 평균 262초이고 Claude Code는 437초이며,
-통과는 각각 7개와 5개이고 다른 에이전트는 4개라고 한다.[^homepage]
+통과는 각각 7개와 5개이고 다른 에이전트는 4개라고 한다.
 한 게임, 한 엔진 버전, 일곱 과제이고, 비교 대상 하나는 이름이 없으며,
 백서는 이 글이 열어 보지 못했다.
 속도 1.7배라는 표현은 평균 시간의 비율이고, 과제 수가 적어 분산을 말할 수 없다.
@@ -188,8 +183,6 @@ README는 실행 기록을 공유하면 Autopilot을 개선하는 데 쓰이니 
 정도 포함되는지이다.
 
 ---
-
-[^homepage]: Aura, [Aura Autopilot](https://tryaura.dev/autopilot)
 
 [^env]: GitHub, [.env.example](https://github.com/ramenvr/autopilot/blob/main/.env.example)
 

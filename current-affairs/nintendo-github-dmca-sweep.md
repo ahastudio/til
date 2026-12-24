@@ -66,7 +66,6 @@ HN에서 한 사용자는 AI가 게임을 영상만으로 재현할 수 있다�
 ### 외부 반응
 
 HN 글 제목은 「Nintendo Takes Down Emulators and Firmware in Massive GitHub DMCA Sweep」이다.
-Lobste.rs에서는 `picofly` 검색 결과가 0건이었다.
 GeekNews 토픽은 GN⁺의 요약이고 이용자 댓글은 위의 한 건이다.
 
 ## 인사이트

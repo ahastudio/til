@@ -9,7 +9,6 @@ GN 토론: <https://news.hada.io/topic?id=37191>
 ## 요약
 
 Google Research 블로그에 2026년 11월 13일 Google Fellow이자 VP인 Vahab Mirrokni가 올린 글이다.
-글에 링크된 논문과 Antigravity 블로그, Deep Review 페이지는 열지 않았다.
 글의 모든 수치와 주장은 Google의 서술이다.
 
 글은 Antigravity의 /teamwork 다중 에이전트 시스템의 최근 결과를 공유한다고 한다.

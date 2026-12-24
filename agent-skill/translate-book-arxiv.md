@@ -155,8 +155,6 @@ README의 검증은 수식, 숫자, 표의 구조, 용어 일관성 같은 기�
 3. 자기 분야의 짧은 논문 하나로 돌려 `python tests/dry_run.py <temp_dir> --lang ko`를 먼저 실행한다. README는 이것이 API 호출 없이 전체 파이프라인을 돌린다고 설명한다.
 4. 결과가 나오면 `python scripts/verify_chunk.py <temp_dir> --lang ko --strict`와 `python tests/consistency_probe.py <temp_dir> --lang ko --strict`로 조각 검증과 용어 흔들림을 본다.
 
-이 노트는 위 명령을 실행하지 않았다.
-
 ## 체크리스트
 
 - 번역할 논문이 arXiv에 있고 LaTeX 원본을 제공하는가.

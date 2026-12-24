@@ -14,7 +14,6 @@ StarNet은 “진짜 AI 에이전트가 진짜 일을 하는 살아 있는 픽�
 저장소의 홈페이지 항목은 설치 파일을 담은 별도 저장소
 `androoAGI/starnet-releases`의 릴리스 페이지를 가리킨다.
 
-저장소를 받아 코드를 읽었으며 설치하거나 실행하지 않았다.
 별 수와 생성일은 GitHub API로, 코드에 관한 서술은 클론한 파일을 직접 읽어 확인했다.
 `sidecar/index.js`는 31,987줄이라 전부 읽지 못했고 아래에서 다룬 구간만 읽었다.
 `src-tauri/src/main.rs`(6,297줄)와 `frontend/app/world.js`(13,030줄)도 마찬가지이다.

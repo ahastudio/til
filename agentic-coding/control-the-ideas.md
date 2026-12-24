@@ -392,9 +392,7 @@ ChatGPT 없이도 할 수 있었겠지만 사실은 그럴 가치가 없어서 �
 - 2026년 8월 12일 GeekNews 발행. 12P, 댓글 2개. GeekNews의 자체 아티클 형식으로는 두 번째다.
 - `xguru`가 댓글에서 antirez의 글이 긱뉴스에 많이 올라왔기에 왜 이런 작업들이 이어지고 있는지 맥락을 설명해 봤다고 밝혔다. 다른 댓글은 이 글로 AI 결과물과 학습법에 대한 의문이 어느 정도 해소됐다는 반응이다.
 - 이 글이 다루는 antirez 글은 H3-metal, Flux 2 Klein 순수 C 추론, Voxtral Realtime 4B 순수 C 추론, antirez/ds4, 코드가 아니라 아이디어를 통제하라, 우리가 소프트웨어를 망가뜨리고 있음, LLM들과 2024년 초반의 프로그래밍 동향, 인간 개발자가 LLM보다 여전히 더 뛰어난 이유, LLM을 활용한 코딩, AI에 반대하는 분위기에 휩쓸리지 마세요, 자동 프로그래밍, Redis array, DS4에 대한 몇 마디, 대규모 LLM의 가중치는 역사의 일부입니다, 복귀 선언문 등이다.
-- 이 GeekNews 아티클 자체에 대한 HN이나 Lobste.rs 스레드는 없다. 이 문서에 인용한 HN 반응은 이 글의 축이 되는 antirez 원문 코드가 아니라 아이디어를 통제하라(`antirez.com/news/169`, 2026년 7월 13일)에 대한 것이며 227점과 189개 댓글이 달렸다.
 - 참고로 antirez의 다른 글들이 HN에서 받은 반응 규모는 AI에 반대하는 분위기에 휩쓸리지 마세요가 1,296점 1,631개 댓글, 우리가 소프트웨어를 망가뜨리고 있음이 1,012점 622개 댓글, 복귀 선언문이 1,190점 455개 댓글이다.
-- GeekNews 페이지 외에 이 글에 대한 별도 스레드는 찾지 못했다.
 - antirez 원문에는 Lobste.rs 스레드(`lobste.rs/s/5t3wzn`)도 있으며 24점과 41개 댓글이 달렸다. 이 문서에 인용한 Lobste.rs 반응은 그 스레드의 것이다.
 - 관련 문서: [DS4: Redis 창시자 antirez의 로컬 LLM 추론 엔진](../llm/ds4-dwarfstar4-antirez.md), [Rails는 DHH 없이도 Rails일 수 있을까](../rails/rails-without-dhh.md), [에이전트 코딩 비용 관리](../ai-tool/coding-costs.md), [토큰맥싱](../ai-tool/tokenmaxxing.md), [Valkey](../redis/valkey.md)
 

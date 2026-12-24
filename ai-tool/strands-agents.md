@@ -23,12 +23,12 @@ Amazon Web Services의 Strands 팀이 만들며 라이선스는 Apache 2.0이다
 2026년 10월 17일 확인 기준 스타 8,843개, 포크 1,383개다.[^gh-api]
 홈페이지는 이 SDK를 “운영용 AI 에이전트를 위한 오픈소스 도구 모음”으로 소개하며,
 하네스와 SDK 외에 에이전트 샌드박스 Box, 에이전트용 가상 셸 Shell,
-평가 SDK, 실험 프로젝트 Labs를 함께 보여 준다.[^home]
-Box는 OS 수준의 격리에 Dogwood 정책을 더한 샌드박스로 소개된다.[^home]
+평가 SDK, 실험 프로젝트 Labs를 함께 보여 준다.
+Box는 OS 수준의 격리에 Dogwood 정책을 더한 샌드박스로 소개된다.
 홈페이지의 최근 소식은 Strands Decider에 에이전트 판단용
-Gemma 4 모델 네 개가 추가되었다는 것이다.[^home]
+Gemma 4 모델 네 개가 추가되었다는 것이다.
 홈페이지가 내세우는 GitHub 스타 14,800개 이상은 이 저장소 하나의 수치보다 커서,
-여러 저장소를 합친 값으로 보인다.[^home]
+여러 저장소를 합친 값으로 보인다.
 하네스 출시 때 HN의 crossroadsguy도
 스타가 가장 많은 SDK 저장소가 7,800개인데
 랜딩 페이지가 모든 저장소를 더해 13,000개 이상을 내세운다고
@@ -216,7 +216,7 @@ johnmlussier는 모델 제공사가 자기 하네스에 맞춰 에이전트를 �
 하네스 0.3.0, 0.3.1, CLI 0.2.1이 나왔다.[^releases]
 SDK는 1.x지만 README가 먼저 권하는 하네스는 0.x다.
 
-홈페이지는 여기에 Box, Shell, Evals SDK, Labs까지 더한다.[^home]
+홈페이지는 여기에 Box, Shell, Evals SDK, Labs까지 더한다.
 사용자가 가장 먼저 만나는 진입점이 아직 0.x라는 점,
 그리고 어떤 구성 요소가 안정판이고 어떤 것이 실험인지가
 한눈에 보이지 않는다는 점은 운영 환경 도입을 검토하는 팀에게 부담이다.
@@ -248,8 +248,6 @@ Strands가 README 첫머리에서 강조하는 것도 루프가 아니라
 [^harness-readme]: strands-agents/harness-sdk, [harness-py/README.md](https://github.com/strands-agents/harness-sdk/blob/main/harness-py/README.md), 2026-10-17 확인
 
 [^gh-api]: GitHub API, [strands-agents/harness-sdk](https://api.github.com/repos/strands-agents/harness-sdk), 2026-10-17 확인
-
-[^home]: Strands Agents, [strandsagents.com](https://strandsagents.com/), 2026-10-17 확인
 
 [^releases]: strands-agents/harness-sdk, [Releases](https://github.com/strands-agents/harness-sdk/releases), 2026-10-17 확인
 

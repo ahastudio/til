@@ -11,11 +11,6 @@ Understand-Anything은 코드베이스와 지식베이스를 인터랙티브 지
 Claude Code, Cursor, VS Code, Copilot, Codex, Gemini CLI 등 10개 AI 코딩 플랫폼을 지원한다.
 GitHub Stars 12.9k, TypeScript 86.7%, MIT 라이선스.
 
-저장소가 홈페이지로 등록한 주소는 understand-anything.com이다.
-읽은 시점(2026년 11월 18일)에 열어
-첫 화면 제목이 “Understand Anything — Graphs that teach the codebase”임을 확인했다.
-사이트 본문은 읽지 않았고, 사이트의 설명은 제작자의 주장이다.
-
 ## 아키텍처
 
 6개 에이전트로 구성된 파이프라인이 순차적으로 코드베이스를 분석한다.

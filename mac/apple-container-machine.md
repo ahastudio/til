@@ -26,11 +26,6 @@ Swift 코드가 Linux 사용자 공간 바이너리로 빌드된다는 사실 �
 저장소에 `.claude/` 디렉토리가 포함되어 있어 Claude Code를 통한 AI 기여를 공식적으로 장려하고 있다.
 Apple이 오픈소스 프로젝트에 AI 협업 도구를 직접 포함시킨 점이 눈길을 끈다.
 
-저장소가 홈페이지로 등록한 주소는 apple.github.io이다.
-읽은 시점(2026년 11월 18일)에 열어
-첫 화면 제목이 “Documentation”임을 확인했다.
-사이트 본문은 읽지 않았고, 사이트의 설명은 제작자의 주장이다.
-
 ## Container Machine
 
 1.0.0의 핵심 신기능은 Container Machine이다.

@@ -427,12 +427,8 @@ Agent가 남긴 기록에서 결정과 실패를 읽어 내는 능력이다.
 
 [^devlog-docs]: 아샬(GitHub), [00. 문서 작성](https://github.com/ahastudio/second-hand-marketplace/blob/main/docs/devlog/00-docs.md), 2026-10-14
 
-[^devlog-setup]: 아샬(GitHub), [01. Phase 0 기반 셋업](https://github.com/ahastudio/second-hand-marketplace/blob/main/docs/devlog/01-setup.md), 2026-10-14
-
 [^devlog-status]: 아샬(GitHub), [06. Phase 5 — F6 판매 상태 변경 (E2E-06)](https://github.com/ahastudio/second-hand-marketplace/blob/main/docs/devlog/06-status.md), 2026-10-14
 
 [^devlog-polish]: 아샬(GitHub), [08. Phase 7 — 마감 다듬기](https://github.com/ahastudio/second-hand-marketplace/blob/main/docs/devlog/08-polish.md), 2026-10-14
-
-[^devlog-infra]: 아샬(GitHub), [09. 서버 배포 인프라](https://github.com/ahastudio/second-hand-marketplace/blob/main/docs/devlog/09-infra.md), 2026-10-15
 
 [^devlog-security]: 아샬(GitHub), [10. 보안 검토와 강화](https://github.com/ahastudio/second-hand-marketplace/blob/main/docs/devlog/10-security.md), 2026-10-15

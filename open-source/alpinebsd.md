@@ -32,8 +32,6 @@ Alpine Linux의 포크가 아니라 패키지 모음이 독자적이며 상당�
 Alpine Linux는 OpenRC를 쓰지만 AlpineBSD는 지금 s6를 쓰고 OpenRC를 대안으로
 추가할 계획이다.
 
-소프트웨어를 직접 설치해 보지는 않았다.
-
 ## 구성
 
 ### AI 정책은 저장소 네 개와 의존 방향으로 구현된다

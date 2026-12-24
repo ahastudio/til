@@ -12,11 +12,6 @@ FinceptTerminal v4는 C++20과 Qt6로 작성된 네이티브 데스크톱 애플
 
 Fincept Corporation이 인도를 거점으로 개발 중이며, AGPL-3.0 오픈소스 라이선스와 상업용 이중 라이선스 구조로 운영된다.
 
-저장소가 홈페이지로 등록한 주소는 fincept.in이다.
-읽은 시점(2026년 11월 18일)에 열어
-첫 화면 제목이 “Fincept Terminal — The Private AI Research Terminal”임을 확인했다.
-사이트 본문은 읽지 않았고, 사이트의 설명은 제작자의 주장이다.
-
 ## 주요 기능
 
 | 기능              | 내용                                                                    |

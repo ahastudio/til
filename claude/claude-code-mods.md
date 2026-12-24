@@ -40,7 +40,6 @@ mod의 범위, 신뢰 경계,
 바로 설치해 쓸 수 있는 mod 모음은
 [hamzafer/claude-code-mods](hamzafer-claude-code-mods.md)에 있다.
 
-나는 이 글의 코드와 명령을 직접 실행하지 않았다.
 아래의 출력 예시와 동작 설명은 모두 원문이 보여 주는 것이다.
 
 ## 동작 방식

@@ -10,11 +10,6 @@ OpenShorts는 롱폼 영상을 바이럴 숏츠로 변환하는 클립 생성기
 워터마크 없음, 업로드 제한 없음, 무료라는 세 가지를 내세우며 Opus Clip(\$15~29/월), Klap(\$23~63/월) 같은 유료 경쟁 서비스와 차별화한다.
 MIT 라이선스로 공개되어 있으며, Docker 기반 자기 호스팅을 지원한다.
 
-저장소가 홈페이지로 등록한 주소는 www.openshorts.app이다.
-읽은 시점(2026년 11월 18일)에 열어
-첫 화면 제목이 “OpenShorts: Free AI Clip Maker & Clipping Tool, Open So…”임을 확인했다.
-사이트 본문은 읽지 않았고, 사이트의 설명은 제작자의 주장이다.
-
 ## 주요 기능
 
 ### 클립 생성기 (Clip Generator)

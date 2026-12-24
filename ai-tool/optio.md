@@ -21,11 +21,6 @@ Claude Code, OpenAI Codex, GitHub Copilot을 에이전트로 지원하며, 리�
 Redis + Kubernetes + BullMQ 기반이며, TypeScript 98.2%로 작성되었다. 실시간
 대시보드에서 로그 스트리밍, 파이프라인 시각화, 비용 분석을 제공한다.
 
-저장소가 홈페이지로 등록한 주소는 optio.host이다.
-읽은 시점(2026년 11월 18일)에 열어
-첫 화면 제목이 “Optio — All your agent work. One place to run it.”임을 확인했다.
-사이트 본문은 읽지 않았고, 사이트의 설명은 제작자의 주장이다.
-
 ## 분석
 
 Optio가 해결하려는 문제는 “AI 에이전트의 마지막 1마일”이다. Claude Code나

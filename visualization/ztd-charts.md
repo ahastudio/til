@@ -54,11 +54,6 @@ MCP 서버는 도구 다섯 개를 제공한다.
 스킬(`skills/ztd-charts/SKILL.md`)과 라이브러리 전체를 한 파일에 담은
 `llms.txt`도 있다.
 
-저장소가 홈페이지로 등록한 주소는 charts.ztd.app이다.
-읽은 시점(2026년 11월 18일)에 열어
-첫 화면 제목이 “ztd charts · 47 React charts that move with your data”임을 확인했다.
-사이트 본문은 읽지 않았고, 사이트의 설명은 제작자의 주장이다.
-
 ## 코드를 열어 본 결과
 
 저장소를 내려받아 구조와 소스를 읽었다.

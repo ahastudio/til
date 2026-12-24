@@ -13,11 +13,6 @@ DOM 접근 없이 텍스트 레이아웃을 계산한다.
 
 React/Relay 창시자인 chenglou의 프로젝트이며, GitHub 7.1k 스타를 기록했다.
 
-저장소가 홈페이지로 등록한 주소는 chenglou.me이다.
-읽은 시점(2026년 11월 18일)에 열어
-첫 화면 제목이 “Pretext: TypeScript library for multiline text measurem…”임을 확인했다.
-사이트 본문은 읽지 않았고, 사이트의 설명은 제작자의 주장이다.
-
 ## 해결하는 문제
 
 `getBoundingClientRect()`나 `offsetHeight`로 텍스트 높이를 측정하면 브라우저가

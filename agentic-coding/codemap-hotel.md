@@ -14,7 +14,6 @@ GitHub API는 라이선스를 비어 있다고 돌려주고 `LICENSE` 파일이 
 `package.json`과 README가 MIT라고만 적는다.
 별도 홈페이지는 없다.
 
-저장소를 받아 코드를 읽었으며 설치하거나 실행하지 않았다.
 `client/src/drawing/`의 그리기 코드는 줄 단위로 읽지 않고 키워드 검색만 했다.
 
 ## 동작 방식

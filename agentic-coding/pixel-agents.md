@@ -45,11 +45,6 @@ Claude Code가 현재 레퍼런스 구현이고, Codex·Gemini·Cursor가 로드
 그리고 오케스트레이터 캐릭터로 팀을 짜고 에이전트끼리 일을 넘기는
 오케스트레이션의 최전선을 넓히는 것이다.
 
-저장소가 홈페이지로 등록한 주소는 pixel-agents.com이다.
-읽은 시점(2026년 11월 18일)에 열어
-첫 화면 제목이 “Pixel Agents: A playful way to manage your AI workforce”임을 확인했다.
-사이트 본문은 읽지 않았고, 사이트의 설명은 제작자의 주장이다.
-
 ## 동작 방식
 
 이 절은 2026년 11월 25일에 저장소의 커밋 4dd14d6(2026년 11월 9일, `package.json`

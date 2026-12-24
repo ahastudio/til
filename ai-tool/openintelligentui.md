@@ -30,11 +30,6 @@ README의 시연 장면(여행 경로 지도,
 README는 OpenAI나 ChatGPT를 언급하지 않는다.
 OpenAI의 기능을 열어 둔 대안이라는 해석은 GeekNews 쪽 제목이 붙인 틀이다.
 
-저장소가 홈페이지로 등록한 주소는 opengenerativeui.copilotkit.ai이다.
-읽은 시점(2026년 11월 18일)에 열어
-첫 화면 제목이 “Open Intelligent UI — Answers you can interact with”임을 확인했다.
-사이트 본문은 읽지 않았고, 사이트의 설명은 제작자의 주장이다.
-
 ## 동작 방식
 
 ### 요청마다 표현 방식을 먼저 정한다

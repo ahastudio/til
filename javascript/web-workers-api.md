@@ -57,7 +57,7 @@ MDN은 오래 걸리는 처리를 별도 스레드에서 하게 해 주로 UI를
 메인 스레드(main thread)가 막히거나 느려지지 않게 하는 것이 장점이라고 설명한다.
 Web Worker는 `Worker()` 같은 생성자로 만든 객체이며,
 지정한 JavaScript 파일이 그 스레드에서 실행된다.
-워커는 `fetch()`나 `XMLHttpRequest`로 네트워크 요청도 보낼 수 있다.[^overview]
+워커는 `fetch()`나 `XMLHttpRequest`로 네트워크 요청도 보낼 수 있다.
 `Worker()` 생성자와 `postMessage()`는 Baseline에서 널리 쓸 수 있는 기능으로,
 2015년 7월부터 여러 브라우저에서 쓸 수 있다.[^ctor][^post]
 
@@ -95,7 +95,7 @@ Audio Worklet은 워커의 가벼운 형태인 worklet 컨텍스트에서
 세 종류의 전역 객체는 모두 `WorkerGlobalScope`에서 갈라져 나온다.
 `Window`는 워커에서 직접 쓸 수 없지만
 같은 메서드 다수가 `WindowOrWorkerGlobalScope` 믹스인에
-정의되어 있어 워커의 전역에도 있다.[^overview]
+정의되어 있어 워커의 전역에도 있다.
 
 ### 개요가 나열하는 인터페이스
 
@@ -110,7 +110,7 @@ Audio Worklet은 워커의 가벼운 형태인 worklet 컨텍스트에서
 | `WorkerNavigator`            | 사용자 에이전트(브라우저)의 정체와 상태              |
 
 개요 문서는 데모로 기본 dedicated worker, 기본 shared worker,
-`OffscreenCanvas` 워커 예제를 든다.[^overview]
+`OffscreenCanvas` 워커 예제를 든다.
 
 ## 동작 방식
 
@@ -753,8 +753,6 @@ CSP의 `worker-src`와 Trusted Types로 허용 범위를 좁힌다.
 상속이나 제한이 생기므로 쓰는 이유를 분명히 한다.
 
 ---
-
-[^overview]: MDN, [Web Workers API](https://developer.mozilla.org/en-US/docs/Web/API/Web_Workers_API), 2025-04-03
 
 [^using]: MDN, [Using Web Workers](https://developer.mozilla.org/en-US/docs/Web/API/Web_Workers_API/Using_web_workers), 2026-08-27
 

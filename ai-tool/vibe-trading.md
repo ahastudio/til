@@ -10,11 +10,6 @@ Vibe-Trading은 홍콩대학교 데이터과학 연구소(HKUDS)에서 개발한
 
 HKUDS의 에이전트 생태계(ClawTeam, NanoBot, CLI-Anything, OpenSpace) 중 금융 분석에 특화된 구성 요소로, 자기진화 스킬과 영구 메모리를 핵심으로 삼는다.
 
-저장소가 홈페이지로 등록한 주소는 vibetrading.wiki이다.
-읽은 시점(2026년 11월 18일)에 열어
-첫 화면 제목이 “Vibe-Trading Wiki - Finance Research Agent”임을 확인했다.
-사이트 본문은 읽지 않았고, 사이트의 설명은 제작자의 주장이다.
-
 ## 주요 기능
 
 ### 전략 개발 및 백테스팅

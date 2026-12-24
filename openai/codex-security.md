@@ -20,11 +20,6 @@ Codex Security는 OpenAI가 공개한 CLI 도구이자 TypeScript SDK로, 코드
 두 인증 수단이 모두 사용 가능하면 어느 쪽을 쓸지 사용자에게 묻는다.
 반면 CI처럼 비대화형 환경에서는 기존 API 키 우선순위를 그대로 유지한다.
 
-저장소가 홈페이지로 등록한 주소는 learn.chatgpt.com이다.
-읽은 시점(2026년 11월 18일)에 열어
-첫 화면 제목이 “Codex Security | ChatGPT Learn”임을 확인했다.
-사이트 본문은 읽지 않았고, 사이트의 설명은 제작자의 주장이다.
-
 ## 사용법
 
 ```bash

@@ -33,11 +33,6 @@ iPhone·iPad(A 시리즈 Metal), Android(Adreno·Mali GPU의 OpenCL),
 브라우저의 WebGPU와 WebAssembly, 그리고 Linux·Windows 데스크톱을 아우른다.
 중앙화된 클라우드 인프라 없이 소비자 기기에서 네이티브로 배포하는 것을 강조한다.
 
-저장소가 홈페이지로 등록한 주소는 llm.mlc.ai이다.
-읽은 시점(2026년 11월 18일)에 열어
-첫 화면 제목이 “MLC LLM | Home”임을 확인했다.
-사이트 본문은 읽지 않았고, 사이트의 설명은 제작자의 주장이다.
-
 ## 분석
 
 ### MLC LLM의 차별점은 추론이 아니라 컴파일이다

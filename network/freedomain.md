@@ -32,11 +32,6 @@ Cloudflare, FreeDNS by Afraid.org, Hostry 등 원하는 DNS 제공자와 연동�
 이후 남용 방지를 위해 자동화된 검토 파이프라인, 행동 패턴 점수 시스템,
 GitHub 기반 신원 확인을 도입했다.
 
-저장소가 홈페이지로 등록한 주소는 dashboard.digitalplat.org이다.
-읽은 시점(2026년 11월 18일)에 열어
-첫 화면 제목이 “DigitalPlat One”임을 확인했다.
-사이트 본문은 읽지 않았고, 사이트의 설명은 제작자의 주장이다.
-
 ## 분석
 
 ### 무료 도메인의 기술적 구조와 DNS 위임

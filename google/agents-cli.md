@@ -39,11 +39,6 @@ CLI 명령은 넓다.
 로컬 개발(create·run·eval)에는 AI Studio API 키만 있으면 되고,
 배포와 클라우드 기능에는 Google Cloud가 필요하다.
 
-저장소가 홈페이지로 등록한 주소는 google.github.io이다.
-읽은 시점(2026년 11월 18일)에 열어
-첫 화면 제목이 “Agents CLI: build AI agents on Google Cloud that meet y…”임을 확인했다.
-사이트 본문은 읽지 않았고, 사이트의 설명은 제작자의 주장이다.
-
 ## 분석
 
 ### 핵심은 에이전트를 만드는 대신 남의 에이전트를 강화하는 것이다

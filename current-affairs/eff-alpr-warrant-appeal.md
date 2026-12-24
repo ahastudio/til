@@ -9,7 +9,6 @@ GN 토론: <https://news.hada.io/topic?id=37195>
 ## 요약
 
 전자프런티어재단(EFF)이 2026년 11월에 올린 짧은 글이다.
-글에 링크된 의견서 본문과 하급심 판결문은 열지 않았다.
 
 내용은 이렇다.
 EFF가 ACLU와 함께 제6순회항소법원에 United States v. Sturdivant 사건의 법정 조언자 의견서(amicus brief)를 냈다.

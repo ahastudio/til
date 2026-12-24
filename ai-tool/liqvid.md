@@ -18,11 +18,6 @@ KaTeX 수식, React Three Fiber(3D), CodeMirror(코드 편집기), THREE.js 등
 웹 생태계 라이브러리와 직접 통합할 수 있어,
 수학 강의, 코딩 튜토리얼, 3D 인터랙티브 설명 같은 기술 교육 콘텐츠에 특히 유용하다.
 
-저장소가 홈페이지로 등록한 주소는 liqvidjs.org이다.
-읽은 시점(2026년 11월 18일)에 열어
-첫 화면 제목이 “Create interactive videos in React | Liqvid”임을 확인했다.
-사이트 본문은 읽지 않았고, 사이트의 설명은 제작자의 주장이다.
-
 ## 아키텍처
 
 Liqvid의 핵심은 세 클래스의 협력이다.

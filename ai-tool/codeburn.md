@@ -15,11 +15,6 @@ API 키나 프록시 없이 디스크의 세션 데이터를 직접 읽어 비�
 
 AgentSeal이 개발했으며, MIT 라이선스로 배포된다.
 
-저장소가 홈페이지로 등록한 주소는 codeburn.app이다.
-읽은 시점(2026년 11월 18일)에 열어
-첫 화면 제목이 “AI Coding Cost & Token Usage Tracker for Claude Code, C…”임을 확인했다.
-사이트 본문은 읽지 않았고, 사이트의 설명은 제작자의 주장이다.
-
 ## 주요 기능
 
 | 기능        | 설명                                                  |

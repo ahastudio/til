@@ -32,11 +32,6 @@ CLI로 로컬에서 쓰고, 코딩 에이전트에 스킬을 설치해 쓰고,
 Pro 플랜은 HeyGen의 비디오, 이미지, 음성, 음악 모델을 더한다고 한다.
 요구 사항은 Node.js 22 이상과 FFmpeg이다.
 
-저장소가 홈페이지로 등록한 주소는 hyperframes.heygen.com이다.
-읽은 시점(2026년 11월 18일)에 열어
-첫 화면 제목이 “HyperFrames: Make videos with your AI agent”임을 확인했다.
-사이트 본문은 읽지 않았고, 사이트의 설명은 제작자의 주장이다.
-
 ## 아키텍처
 
 컴포지션(Composition)은 `data-` 어트리뷰트를 사용하는 HTML 파일이다.

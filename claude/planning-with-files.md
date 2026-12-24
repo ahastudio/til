@@ -21,11 +21,6 @@ v2.4.1 기준으로는 그 개념을 “에이전트가 알아서 잘 지키기�
 claude plugins install OthmanAdi/planning-with-files
 ```
 
-저장소가 홈페이지로 등록한 주소는 planningwithfiles.tech이다.
-읽은 시점(2026년 11월 18일)에 열어
-첫 화면 제목이 “Planning with Files · Context resets. The plan stays.”임을 확인했다.
-사이트 본문은 읽지 않았고, 사이트의 설명은 제작자의 주장이다.
-
 ## 사용법
 
 복잡한 작업을 시작할 때 다음 명령을 실행한다.

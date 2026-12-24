@@ -310,7 +310,6 @@ Rails로 커리어 대부분을 쌓았는데 다른 언어나 프레임워크를
 - 본문은 DHH가 Rails의 저작권을 소유한다고 적는다. Rails는 MIT 라이선스로 배포되므로 저작권 보유와 무관하게 포크가 허용되며, 실제 제약은 상표다.
 - Tommy Robinson이 관여한 조직으로 본문이 든 것 중 British Nationalist Party는 British National Party를 가리키는 것으로 보인다.
 - HN 토론: <https://news.ycombinator.com/item?id=45307003> (56점, 44개 댓글). 논의의 상당 부분이 파시즘이라는 규정의 타당성과 정치와 기술의 분리 가능성에 쓰였고 협동조합 제안에 대한 논평은 거의 없었다.
-- Lobste.rs와 GeekNews에서 이 글에 대한 스레드는 찾지 못했다.
 - 관련 문서: [DHH의 의견에는 한 사람 몫의 무게만 주면 된다](../ruby/the-dhh-problem.md), [우리가 좋아하던 dhh는 이미 죽었다](../ruby/in-praise-of-dhh.md), [Matz가 좋은 사람인지는 중요하지 않다](../ruby/minaswan.md), [RubyGems와 Bundler 저장소 소유권을 Ruby 코어 팀이 맡는다](../ruby/rubygems-transition.md), [Rails 포크론의 쟁점은 코드가 아니라 소유권과 거버넌스다](rails-without-dhh.md), [Rails는 완성되었으므로 소수 인원으로 포크할 수 있다](amiko.md), [Hanami: 커져도 유지보수되는 Ruby 앱을 위한 프레임워크](../ruby/hanami.md)
 
 ---

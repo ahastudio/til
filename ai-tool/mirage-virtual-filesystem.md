@@ -14,11 +14,6 @@ Apache 2.0 라이선스로 공개되어 있으며, Python(`mirage-ai`)과 TypeSc
 OpenAI Agents SDK, LangChain, Pydantic AI, CAMEL, OpenHands 같은 주요 에이전트 프레임워크와 호환된다.
 Claude Code와 Codex 같은 코딩 에이전트에서도 배시를 통해 마운트된 모든 리소스에 접근할 수 있다.
 
-저장소가 홈페이지로 등록한 주소는 www.strukto.ai이다.
-읽은 시점(2026년 11월 18일)에 열어
-첫 화면 제목이 “Strukto — The Virtual Terminal for AI Agents”임을 확인했다.
-사이트 본문은 읽지 않았고, 사이트의 설명은 제작자의 주장이다.
-
 ## 아키텍처
 
 Mirage의 아키텍처는 에이전트와 애플리케이션이 Mirage의 bash/VFS 인터페이스를 통해 명령을 실행하면, 디스패처와 캐시 레이어가 이를 처리해 적절한 인프라 및 원격 서비스로 라우팅하는 구조다.

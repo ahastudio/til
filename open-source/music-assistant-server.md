@@ -21,11 +21,6 @@ Docker 컨테이너로도 실행할 수 있다.
 Python 기반이지만 ffmpeg 등 외부 바이너리 의존성 때문에
 독립적인 PyPI 패키지로는 배포되지 않는다.
 
-저장소가 홈페이지로 등록한 주소는 www.music-assistant.io이다.
-읽은 시점(2026년 11월 18일)에 열어
-첫 화면 제목이 “Music Assistant — Your music. Your way.”임을 확인했다.
-사이트 본문은 읽지 않았고, 사이트의 설명은 제작자의 주장이다.
-
 ## 분석
 
 ### Home Assistant 생태계와의 긴밀한 통합이 강점이자 의존성이다

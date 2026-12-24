@@ -13,11 +13,6 @@ LLM Wiki Newsroom은 alfadur7이 만든 다중 에이전트 지식 관리 시스
 Claude Code를 주 에이전트로 삼고, Python 도구로 그래프 빌드·린트·쿼리를 처리한다.
 MIT 라이선스이며, 별점 57개에 릴리스 v0.3.0까지 나온 활성 프로젝트다.
 
-저장소가 홈페이지로 등록한 주소는 alfadur7.github.io이다.
-읽은 시점(2026년 11월 18일)에 열어
-첫 화면 제목이 “LLM Wiki Newsroom | Turn documents into a cross-linked…”임을 확인했다.
-사이트 본문은 읽지 않았고, 사이트의 설명은 제작자의 주장이다.
-
 ## 아키텍처
 
 저장소는 세 레이어로 구성된다.

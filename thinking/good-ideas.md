@@ -421,7 +421,6 @@ AI와 혼자 약 600시간을 작업하며 남들이 이미 알던 것들을 자
 ## 참고
 
 - 관련 문서: [내면의 목소리와 침묵](inner-voice-silence.md), [High Agency](high-agency.md), [이해하지 못한 것에 대해 블로그를 써라](../writing/blog-to-learn.md), [자기 글은 자기가 써라](../writing/do-your-own-writing.md)
-- GeekNews 토픽에는 네이티브 댓글이 없고 HN 의견을 재집계한 블록만 있어 반영하지 않았다. Lobste.rs에는 이 글의 제출 기록이 없다.
 
 ---
 

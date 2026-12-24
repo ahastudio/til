@@ -140,7 +140,7 @@ Codex는 이미 CLI로 존재하고, 많은 사용자가 그것으로 프로젝�
 
 `CoolAiUser`의 불만 — 어떤 페이지는 현재 OS의 다운로드 버튼만 보여주고 다른 페이지는 OS와
 무관하게 여러 버튼을 보여주는 비일관성 때문에, Windows에서 리눅스 버전을 받아 VM으로 옮길
-수 없다는 것[^cool-download] — 은 표면적으로는 사소한 UX 투정이다.
+수 없다는 것 — 은 표면적으로는 사소한 UX 투정이다.
 그러나 그가 붙인 지적이 핵심을 찌른다 — 강력한 AI를 논하면서 사용자가 자기 OS를 고를 IQ가
 없다고 가정하는 “아기 취급” 방법을 쓰는 것이 아이러니하다는 것이다.
 
@@ -235,7 +235,6 @@ Codex 데스크톱 앱은 후자를 택했고, ChatGPT와 Work까지 묶어 “�
 
 [^oli-parity]: <https://community.openai.com/t/codex-in-chatgpt-desktop-app-for-linux-is-now-in-preview/1390027/10>
 [^dhao-cli]: <https://community.openai.com/t/codex-in-chatgpt-desktop-app-for-linux-is-now-in-preview/1390027/20>
-[^cool-download]: <https://community.openai.com/t/codex-in-chatgpt-desktop-app-for-linux-is-now-in-preview/1390027/6>
 [^neoony-url]: <https://community.openai.com/t/codex-in-chatgpt-desktop-app-for-linux-is-now-in-preview/1390027/7>
 [^oli-standard]: <https://community.openai.com/t/codex-in-chatgpt-desktop-app-for-linux-is-now-in-preview/1390027/11>
 [^cool-reply]: <https://community.openai.com/t/codex-in-chatgpt-desktop-app-for-linux-is-now-in-preview/1390027/12>

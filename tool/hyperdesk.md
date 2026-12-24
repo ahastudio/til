@@ -17,11 +17,6 @@ VMware/Omnissa 지원 코드는 존재하지만 프로덕션 환경에서 검증
 비상업적 사용은 제한 없이 허용되지만,
 상업적 배포에는 별도의 라이선스 계약이 필요하다.
 
-저장소가 홈페이지로 등록한 주소는 landinghyperdesk.netlify.app이다.
-읽은 시점(2026년 11월 18일)에 열어
-첫 화면 제목이 “HyperDesk - Enterprise Virtualization Control”임을 확인했다.
-사이트 본문은 읽지 않았고, 사이트의 설명은 제작자의 주장이다.
-
 ## 동작 방식
 
 HyperDesk의 핵심 기술은 “SwallowGrid™”라고 부르는 창 스왈로잉(Window

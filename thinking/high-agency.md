@@ -425,7 +425,6 @@ assertive이고 그것은 다른 것이다”라는 것이다.
 
 - 관련 문서: [Andreessen의 내성](andreessen-introspection.md)
 - 개념 자체를 다룬 다른 글의 HN 토론: <https://news.ycombinator.com/item?id=47643370> (9점, 3개 댓글)
-- 이 에세이는 HN에 여러 번 제출됐으나 최고 4점·0댓글로 토론이 형성되지 않았고, 위의 1개 댓글 스레드가 이 글 자체에 대한 유일한 반응이다. Lobste.rs에는 제출 기록이 없다.
 
 ---
 

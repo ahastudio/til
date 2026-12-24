@@ -156,7 +156,6 @@ Deno와 Bun은 저장소 문서와 소스 어디에서도 지원 대상으로 �
 ## 시작하기
 
 아래 코드는 README의 예제다.
-직접 실행해 보지는 않았다.
 
 ```bash
 pnpm add vgpu
@@ -388,4 +387,3 @@ vgpu는 ONNX Runtime, three.js, TypeGPU, pmndrs `math`와 겹치지 않고 붙�
 그 연결을 가능하게 한다.
 저장소 설명이 내세우는 텐서와 신경망은 이 좁은 경계의 결과이지
 vgpu가 그 일을 한다는 뜻이 아니라는 점을 기억해야 한다.
-

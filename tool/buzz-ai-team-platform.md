@@ -47,7 +47,7 @@ Redis는 pub/sub, 프레즌스, 타이핑 인디케이터를 처리하고, S3/Mi
 
 ### 2026년 10월 현재 상태
 
-buzz.xyz는 지금도 초기 단계를 함께 시험해 보자는 한 줄만 보여 준다.[^home]
+buzz.xyz는 지금도 초기 단계를 함께 시험해 보자는 한 줄만 보여 준다.
 README는 Buzz를 사람과 에이전트가 직접 소유한 릴레이 위에서 함께 일하는
 작업 공간으로 소개한다.[^readme]
 README의 기능 현황표에서
@@ -332,8 +332,6 @@ SaaS 구독료가 아니라 커스터마이징 역량이 협업 인프라의 새
 [^sulam]: <https://news.ycombinator.com/item?id=48997102>
 
 [^sim04ful]: <https://news.ycombinator.com/item?id=48998406>
-
-[^home]: Block, [Buzz — Your people, your agents, your project — all in one place.](https://buzz.xyz/), 2026-10-18 확인
 
 [^readme]: GitHub, [block/buzz](https://github.com/block/buzz), 2026-10-18 확인
 

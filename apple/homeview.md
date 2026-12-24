@@ -20,9 +20,9 @@ Apple HomeView는 Apple이
 
 탁상형과 벽걸이형 두 가지가 있다.
 탁상형은 실버, 스타라이트, 로즈 핑크, 스페이스 그레이 네 가지 색이고,
-돔 모양 알루미늄 받침에 스테인리스 경첩을 달아 화면 각도를 조절한다.[^product]
+돔 모양 알루미늄 받침에 스테인리스 경첩을 달아 화면 각도를 조절한다.
 벽걸이형은 스페이스 그레이와 실버 두 가지이며
-현관이나 복도 같은 곳에 두는 용도다.[^product]
+현관이나 복도 같은 곳에 두는 용도다.
 
 ## 주요 기능
 
@@ -36,22 +36,22 @@ Apple HomeView는 Apple이
 | 마이크 | 빔포밍 마이크 4개                                                      |
 | 스피커 | 화면에 풀레인지 드라이버 2개, 받침에 하향 우퍼와 패시브 라디에이터 2개 |
 
-사양은 제품 페이지 기준이다.[^product]
+사양은 제품 페이지 기준이다.
 0.3니트는 Apple이 “역대 가장 낮은” 밝기라고 부르는 값으로,
-침실 머리맡에서 쓰는 경우를 겨냥한다.[^product]
-일부 기능은 사용자가 가까이 다가올수록 더 많은 정보를 보여 준다.[^product]
+침실 머리맡에서 쓰는 경우를 겨냥한다.
+일부 기능은 사용자가 가까이 다가올수록 더 많은 정보를 보여 준다.
 
 ### 여러 사용자와 Secure Exclaves
 
-HomeView는 최대 6명을 얼굴로 알아보고 사람마다 다른 화면을 보여 준다.[^product]
+HomeView는 최대 6명을 얼굴로 알아보고 사람마다 다른 화면을 보여 준다.
 개인 콘텐츠는 세 조건이 모두 맞을 때만 열린다.
 짝지은 iPhone이나 iPad가 같은 Wi-Fi에 연결되어 있고, 최근에 잠금이 풀렸으며,
-HomeView가 그 사람의 얼굴을 알아봐야 한다.[^product]
+HomeView가 그 사람의 얼굴을 알아봐야 한다.
 
 얼굴과 목소리 인식은 A18 칩 안의 Secure Exclaves에서 처리한다.
 Apple은 이 영역이 카메라와 마이크 입력을 운영체제나 Apple이 접근할 수 없는
 분리된 공간에서 처리하므로,
-인식에 쓰는 영상과 음성이 운영체제에 노출되지 않는다고 설명한다.[^product]
+인식에 쓰는 영상과 음성이 운영체제에 노출되지 않는다고 설명한다.
 
 ### Siri AI
 
@@ -60,22 +60,22 @@ HomeView에는 Apple Intelligence 기반의 새 Siri인 Siri AI가 들어 있다
 폭넓은 세계 지식을 가진 완전히 새로운 Siri라고 소개한다.[^newsroom]
 Apple Intelligence를 지원하는 기기와 짝지으면 그 사용자의 캘린더, 메시지 등
 개인 맥락을 바탕으로 답한다.[^newsroom]
-HomeView에서 나눈 대화는 다른 Apple 기기의 Siri 앱과 동기화된다.[^product]
-처음에는 영어만 지원하며 사용량 제한이 있을 수 있다.[^product]
+HomeView에서 나눈 대화는 다른 Apple 기기의 Siri 앱과 동기화된다.
+처음에는 영어만 지원하며 사용량 제한이 있을 수 있다.
 
 ### 홈 허브와 엔터테인먼트
 
 HomeView는 스마트 홈 액세서리의 중앙 허브로 동작한다.
 Home 앱이 내장되어 있어 현관 방문자 확인, 카메라 영상 최대 9개 동시 보기,
-조명과 온도 조절, 장면과 자동화 실행을 할 수 있다.[^product]
+조명과 온도 조절, 장면과 자동화 실행을 할 수 있다.
 연기와 일산화탄소 경보기 소리를 감지해 iPhone, iPad, Apple Watch로 알리고,
 Apple Intelligence가 가족의 귀가, 문 잠금 해제, 경보 해제 같은
-관련 알림을 하나로 묶는다.[^product]
+관련 알림을 하나로 묶는다.
 
 엔터테인먼트는 Apple 앱 일부와 iPhone의 호환되는
-타사 오디오·비디오 앱을 지원한다.[^product]
+타사 오디오·비디오 앱을 지원한다.
 Photos, Snoopy, Calendar, Weather, 사용자의 움직임에 반응하는 Flow 같은
-화면(face)을 골라 디지털 액자처럼 쓸 수도 있다.[^product]
+화면(face)을 골라 디지털 액자처럼 쓸 수도 있다.
 
 ## 가격과 출시
 
@@ -155,7 +155,7 @@ App Store에 제대로 접근하지 못하면 자신에게는 쓸모가 없다�
 santah는 앱도 영상 스트리밍도 없다는 점이 충격적이라며,
 그것만 있으면 이상적인 주방용 TV였을 것이라고 했다.[^santah]
 제품 페이지는 iPhone의 호환 앱을 지원한다고 하지만
-어떤 앱이 어떤 조건에서 호환되는지는 밝히지 않는다.[^product]
+어떤 앱이 어떤 조건에서 호환되는지는 밝히지 않는다.
 
 반론도 있다.
 notfried는 Apple TV도 첫 세대 뒤 8년이 지나서야 App Store를 얻었다며
@@ -256,8 +256,6 @@ App Store가 없고 타사 앱 지원 범위도 설명되지 않았으므로,
 [^newsroom]: Apple Newsroom, [Meet Apple HomeView, a new way to enjoy entertainment, stay connected, and manage the home](https://www.apple.com/newsroom/2026/10/meet-apple-homeview-a-new-way-to-enjoy-entertainment-and-manage-the-home/), 2026-10-13
 
 [^newsroom-rss]: Apple Newsroom, [Apple Newsroom RSS feed](https://www.apple.com/newsroom/rss-feed.rss), 2026-10-13 항목들
-
-[^product]: Apple, [Apple HomeView - Apple](https://www.apple.com/apple-homeview/), 게시일 표시 없음 (2026-10-14 열람)
 
 [^schmichael]: <https://news.ycombinator.com/item?id=50073524>
 

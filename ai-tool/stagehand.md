@@ -29,11 +29,6 @@ Playwright MCP의 과도한 토큰 소비에 대한 불만도 여러 번 봤다�
 일괄 명령과 토큰 효율적인 `act()`, `extract()`를 갖추고
 새 구조로 Playwright 대비 속도 2배, 토큰 사용량 80퍼센트 절감을 냈다고 밝힌다.[^wittydeveloper]
 
-저장소가 홈페이지로 등록한 주소는 www.stagehand.dev이다.
-읽은 시점(2026년 11월 18일)에 열어
-첫 화면 제목이 “The SDK for browser agents | Stagehand”임을 확인했다.
-사이트 본문은 읽지 않았고, 사이트의 설명은 제작자의 주장이다.
-
 ## 세 가지 원시 동작
 
 ```typescript

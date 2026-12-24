@@ -34,11 +34,6 @@ GTM 전략·브랜드·PR을 맡는 최고마케팅책임자,
 웹 UI뿐 아니라 Slack·이메일·Telegram·Google Chat·Discord·CLI로도 접근한다.
 `ANTHROPIC_API_KEY`를 설정하고 `make dev`로 실행한다.
 
-저장소가 홈페이지로 등록한 주소는 openexecutive.ai이다.
-읽은 시점(2026년 11월 18일)에 열어
-첫 화면 제목이 “Open Executive”임을 확인했다.
-사이트 본문은 읽지 않았고, 사이트의 설명은 제작자의 주장이다.
-
 ## 분석
 
 ### 이 프로젝트의 본체는 코드가 아니라 반전의 서사다

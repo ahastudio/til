@@ -47,8 +47,6 @@ README는 v2.19.0부터 이 라이선스이고 v2.18.1까지는 Apache-2.0이었
 
 이 문서는 README, `SKILL.md`, `AGENTS.md`의 앞부분, `SECURITY.md`, `LICENSE`,
 `CHANGELOG.md`, `package.json`과 Rust, Shell, Node 소스를 읽어 정리했다.
-소스는 Rust 코어와 Shell/Node 쪽으로 나누어 읽었고, 읽은 범위가 좁았던 곳은
-본문에 적었다.
 어떤 코드도 실행하지 않았고 빌드하지 않았으며 시험도 돌리지 않았다.
 따라서 훅이 실제 Claude Code나 Codex에서 어떻게 보이는지는 확인하지 못했다.
 

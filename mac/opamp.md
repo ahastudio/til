@@ -26,7 +26,6 @@ Show GN: [OP!Amp - macOS 시스템 오디오 이퀄라이저](https://news.hada.
 10월 3일 올라온 0.2.28이다.
 
 지원 환경은 macOS 14.2 이상의 Apple Silicon Mac이다.
-나는 이 앱을 설치하거나 실행하지 않았다.
 아래 내용은 게시글, 배포 사이트의 사용법 문구, 저장소 README와 릴리스 노트,
 Homebrew Cask 파일에서 확인한 것이다.
 

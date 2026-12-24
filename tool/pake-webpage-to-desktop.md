@@ -15,11 +15,6 @@ GPL-3.0 라이선스로 공개되어 있으며, 빌드 결과물에 대해서는
 이는 Electron이 Chromium과 Node.js 전체를 번들링하는 것과 달리,
 Tauri가 운영체제의 네이티브 웹뷰(macOS의 WebKit, Windows의 WebView2)를 활용하기 때문이다.
 
-저장소가 홈페이지로 등록한 주소는 pake.run이다.
-읽은 시점(2026년 11월 18일)에 열어
-첫 화면 제목이 “Pake · Turn any website into a lightweight desktop app”임을 확인했다.
-사이트 본문은 읽지 않았고, 사이트의 설명은 제작자의 주장이다.
-
 ## 주요 기능
 
 **CLI 사용**: `pake-cli`를 전역 설치하면 URL과 이름만으로 앱을 만들 수 있다.

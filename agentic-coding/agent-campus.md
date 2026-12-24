@@ -17,7 +17,6 @@ Agent Campus는 Claude Code 에이전트를 픽셀 사무실의 캐릭터로 보
 README의 출처 표기에 따르면 pablodelucca/pixel-agents에서 갈라져 나온 프로젝트이다.
 
 소개 문구는 “모든 프로젝트가 한 캠퍼스 지도의 사무실이고, 모든 에이전트가 지켜볼 수 있는 캐릭터”이다.
-저장소를 받아 `electron/`, `src/core/`, `shared/`의 코드를 직접 읽었으며 설치하거나 실행하지 않았다.
 `webview-ui/`는 파일 목록과 일부 상수만 보았고 렌더링 코드는 끝까지 읽지 못했다.
 
 ## 동작 방식

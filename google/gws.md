@@ -29,11 +29,6 @@ gws의 가장 독특한 설계 결정은 **커맨드를 하드코딩하지
 Google이 새 API를 추가하면 gws도 자동으로 지원한다.
 별도의 업데이트 없이.
 
-저장소가 홈페이지로 등록한 주소는 developers.google.com이다.
-읽은 시점(2026년 11월 18일)에 열어
-첫 화면 제목이 “Google Workspace | Google for Developers”임을 확인했다.
-사이트 본문은 읽지 않았고, 사이트의 설명은 제작자의 주장이다.
-
 ## 설치와 인증
 
 ```bash

@@ -16,11 +16,6 @@ Claude for Open Source Program의 지원을 받는다.
 플래그 조합으로 개별 컴포넌트를 즉시 설치할 수 있다. 웹 대시보드([aitmpl.com](https://aitmpl.com))에서
 100여 개 이상의 컴포넌트를 탐색하고 설치 명령을 복사할 수도 있다.
 
-저장소가 홈페이지로 등록한 주소는 www.aitmpl.com이다.
-읽은 시점(2026년 11월 18일)에 열어
-첫 화면 제목이 “Claude Code Templates: 1,990+ Agents, Commands, Skills…”임을 확인했다.
-사이트 본문은 읽지 않았고, 사이트의 설명은 제작자의 주장이다.
-
 ## 컴포넌트 유형
 
 | 유형         | 설명                                | 예시                                                     |

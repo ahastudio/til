@@ -63,12 +63,6 @@ HN에서 한 사용자는 ONNX가 애플리케이션에 대한 데이터를 자�
 이에 대해 `onnxruntime.disable_telemetry_events()`가 되지 않느냐는 반문이 있었다.[^henryteeare]
 README의 데이터 절은 Microsoft에 데이터를 보낼 수 있다고만 쓴다.
 
-### 외부 반응
-
-HN 스레드는 350점 74개 댓글이다.
-Lobste.rs에서는 `onnxruntime` 검색 결과 8건 가운데 이 사건의 글이 없었다.
-GeekNews에는 같은 사건의 토픽이 있으나 댓글이 하나이고, 그것도 HN 댓글을 다시 모은 GN⁺ 계정의 요약이라 GeekNews 이용자의 반응은 없다.
-
 ## 인사이트
 
 ### 가져갈 것은 핵심 의존성의 사본과 대체 경로를 평소에 확보하는 일이다

@@ -8,7 +8,6 @@ HN 토론: <https://news.ycombinator.com/item?id=50505271> (75점, 45개 댓글)
 
 Space Exploration Stack Exchange의 질문과 답변이다.
 질문은 2019년 7월에 올라와 점수 77이고, ALSEP(Apollo 달 표면 실험 패키지) 비행 시스템 설명서 2-166쪽에 일부 Apollo 임무가 유탄 발사기와 유탄 4발을 실었다고 되어 있는데 무엇에 쓰였느냐고 묻는다.
-사이트 화면과 링크된 NASA 문서 원문은 열지 않았다.
 
 채택된 답변(점수 103, Russell Borogove)은 짧다.
 유탄 발사기는 능동 지진 영상 실험의 일부였다.

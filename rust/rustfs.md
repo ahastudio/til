@@ -13,11 +13,6 @@ MinIO의 대안을 명시적으로 표방하며, “4KB 객체 페이로드 기�
 Apache 2.0 라이선스로 배포되어 제약 없이 사용할 수 있다.
 코드베이스의 98%가 Rust로 작성되어 있으며, 메모리 안전성과 성능을 핵심 설계 원칙으로 삼는다.
 
-저장소가 홈페이지로 등록한 주소는 rustfs.com이다.
-읽은 시점(2026년 11월 18일)에 열어
-첫 화면 제목이 “Download & Install RustFS | Multi-OS & Cloud-Native Dep…”임을 확인했다.
-사이트 본문은 읽지 않았고, 사이트의 설명은 제작자의 주장이다.
-
 ## 주요 기능
 
 S3 호환 API를 기본으로 제공하며, OpenStack Swift API와 Keystone 인증도 지원한다.

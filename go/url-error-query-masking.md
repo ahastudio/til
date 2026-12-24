@@ -69,10 +69,6 @@ func redactURLError(err error) error {
 
 `errors.As`로 `*url.Error`를 찾는 방식은 에러가 다른 타입으로 한 번 더 감싸일 때 `Unwrap`이 이어지는지에 달려 있다.
 
-### 외부 반응
-
-GeekNews 토픽에는 위의 댓글 둘이 있다. HN에는 이 글 주소로 올라온 글이 없었다(대조 쿼리는 정상이었다). Lobste.rs의 `velog.io` 도메인에는 글이 없었다.
-
 ## 기억할 원칙
 
 - 외부 호출 에러를 로그에 남기기 전에 URL과 쿼리, 요청 본문, 응답 본문이 들어 있는지 확인한다.

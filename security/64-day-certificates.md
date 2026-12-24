@@ -279,7 +279,6 @@ openssl x509 -in /etc/letsencrypt/live/staging-64day/cert.pem \
 certbot delete --cert-name staging-64day
 ```
 
-이 Certbot 절차는 직접 실행하지 않았다.
 `--standalone`은 80번 포트를 직접 열기 때문에
 웹 서버가 이미 그 포트를 쓰고 있다면 `--webroot`나 DNS 플러그인으로 바꿔야 한다.
 
