@@ -105,7 +105,6 @@ VoidZero와 Cloudflare의 관계는 블로그 글에 있고 홈페이지는 Void
 ### 외부 반응
 
 Lobste.rs의 `vitejs.dev`와 `vite.dev` 도메인에는 홈페이지가 아니라 각각 Vite 4와 Vite 8.0 블로그 글뿐이다.
-GeekNews에는 Vite 8.0 출시와 Vite+, VoidZero 합류 토픽이 있으나 홈페이지를 원문으로 삼은 것은 확인하지 못했다.
 HN에서 홈페이지 주소로 올라온 글은 `main.vitejs.dev`로 2022년에 올라온 글이며 지금의 평가가 아니다.
 
 ## 인사이트

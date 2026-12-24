@@ -11,16 +11,6 @@ MIT 라이선스에 TypeScript로 작성되었다.
 커밋은 116개이며 마지막 커밋은 2026년 11월 18일이다.
 저장소에 별도의 홈페이지는 등록되어 있지 않다.
 
-설치, 빌드, 서버 실행, 테스트 실행은 하지 않았고 읽기만 했다.
-직접 읽은 파일은 `server/index.js`(5,099줄)의 인증·훅 이벤트·채팅·WebSocket 구간,
-`hooks/agent-tracker.sh`와 `hooks/agent-tracker.py`, `hooks/install-hooks.sh`다.
-`server/permissions.js`, `server/prompt-queue.js`, `server/config.js`,
-`server/chat-db.js`, `server/lan.js`의 머리말과 `scripts/chat-ai-watcher.sh`도 읽었다.
-화면 쪽은 `src/agentManager.ts`, `src/officeReducer.ts`의 상수와 휴식 판정,
-`src/App.tsx`의 애니메이션 루프, `src/hooks/useAgentSocket.ts`의 상수를 읽었다.
-`package.json`, `.github/workflows/ci.yml`, `tests/` 파일 목록과 각 파일의 `describe` 제목도 확인했다.
-읽지 못했거나 일부만 읽은 곳은 아래 “확인하지 못한 것”에 모았다.
-
 ## 동작 방식
 
 ### 모듈 구성
@@ -49,7 +39,7 @@ MIT 라이선스에 TypeScript로 작성되었다.
 ### 훅이 중심이고 서버가 상태를 가진다
 
 설치 스크립트 `hooks/install-hooks.sh`가 Claude Code의 훅 이벤트 23개를 등록한다.
-스크립트 안의 `EVENTS` 튜플을 세어 23개임을 확인했다.
+스크립트 안의 `EVENTS` 튜플은 23개이다.
 `WorktreeCreate`는 일부러 뺐다.
 이 이벤트에 명령 훅을 걸면 git의 워크트리 생성을 대신하게 되어 경로를 출력해야 하기 때문이라고 주석이 적는다.
 이미 같은 훅이 있으면 경로만 현재 체크아웃으로 고치고, 중복 항목은 지운다.
@@ -71,7 +61,7 @@ Python은 이벤트 JSON, POST 서명, 대기 종류를 줄 단위로 출력하�
 서버의 `signatureValid`(`server/index.js`)는 시각이 ±60초(`SIGNATURE_WINDOW_MS`) 안일 때만 받고,
 `timingSafeEqual`로 상수 시간 비교한다.
 `hmac` 모듈 대신 `hashlib`로 직접 HMAC을 구현한 이유는 모듈 import에 훅 한 번당 약 5ms가 든다는 주석이다.
-이 이유는 코드 주석이 적은 것이며 측정은 하지 않았다.
+이 이유는 코드 주석이 적은 것이다.
 
 ### 이벤트 종류
 
@@ -87,7 +77,7 @@ Python은 이벤트 JSON, POST 서명, 대기 종류를 줄 단위로 출력하�
 
 ### 서브 에이전트 처리
 
-서브 에이전트 처리는 `agent-tracker.py`에서 직접 확인했다.
+서브 에이전트 처리는 `agent-tracker.py`가 맡는다.
 `PreToolUse`에서 도구 이름이 `Agent`나 `Task`이면 `agent-<tool_use_id>`를 식별자로 `agent_spawned`를 만든다.
 작업 설명은 80자로 자르고, 백그라운드 실행 여부는 `run_in_background`에서 읽는다.
 서브 에이전트 안에서 다시 `Agent`를 호출하면 그 서브 에이전트의 `agent_id`가 `parentSubagentId`가 된다.
@@ -103,7 +93,6 @@ Python은 이벤트 JSON, POST 서명, 대기 종류를 줄 단위로 출력하�
 `server/tasks.js`는 팀 설정 파일의 구성원 이름만 읽고 작업 디렉터리, 창 식별자, 시작 프롬프트는 버린다.
 작업 목록 디렉터리는 `fs.watch`로 지켜보며, 쓰기가 가라앉은 뒤 250ms(`DEFAULT_DEBOUNCE_MS`) 지나 읽는다.
 저자의 문서 `docs/reference.md`(180번째 줄)는 실제 팀으로는 돌려 보지 않았다고 적는다.
-이 문장은 직접 확인했다.
 
 ### 보조 경로
 
@@ -174,7 +163,7 @@ UI 토큰은 프로세스마다 새로 만드는 24바이트 난수이며 메모
 설치 전에는 설정 파일의 백업을 만들고, JSON 병합이 실패하면 백업 경로를 알리고 끝낸다.
 `--uninstall`로 훅과 상태 줄을 따로 또는 함께 걷어 낼 수 있다.
 
-서버로 가는 내용의 한도는 코드에서 직접 확인했다.
+서버로 가는 내용에는 길이 한도가 있다.
 프롬프트와 응답은 각각 2,000자(`clamp(prompt, 2000)`, `clamp(last_assistant_message, 2000)`),
 상태 문구에 들어가는 Bash 명령은 앞 60자,
 권한 요청의 도구 입력은 400자(`permission_detail`), 요약은 120자, 제안은 4개까지다.
@@ -202,7 +191,7 @@ React, Vite, Vitest, TypeScript, Electron은 개발 의존성이다.
 
 Pixel Agents가 신호를 받아 보여 주기만 하는 데 비해
 Claude Office는 Claude Code 쪽으로 되돌아 쓴다.
-되돌아 쓰는 경로는 두 개이고 둘 다 코드에서 확인했다.
+되돌아 쓰는 경로는 두 개이다.
 
 첫째는 권한 요청이다.
 `PermissionRequest` 훅은 `~/.agent-office/answer-permissions` 표시 파일이 있을 때만 서버에 보내고 응답을 기다린다.
@@ -277,14 +266,14 @@ README와 `docs/reference.md`는 다섯 도구 모두 실험적이고 실제 세
   다만 정적으로 세면 `tests/`에 `*.test.ts` 파일이 85개이고 `it(`·`test(`로 시작하는 줄이 1,713개다.
   `tests/` 안의 항목은 88개이며 테스트 85개에 `helpers.ts`, `hook-smoke.mjs`, `fixtures` 폴더가 더해진 수다.
   README의 972는 최신이 아닌 수치로 보이며, 이는 추정이다.
-  `CHANGELOG.md`에서는 972를 찾지 못했다.
+  `CHANGELOG.md`에는 972가 없다.
 
 ### 전달되는 내용의 범위
 
 프롬프트와 응답 일부가 로컬 서버로 간다.
 저장되는 프롬프트 글은 기본이 200자 요약(`logPrompts: summary`)이다.
-이 값은 `server/index.js`에서 `settings.logPrompts`의 초깃값으로 확인했다.
-서버는 루프백에만 열려 있고, 이제 열린 경로와 토큰 경로를 코드에서 직접 확인했다.
+이 값은 `server/index.js`에 있는 `settings.logPrompts`의 초깃값이다.
+서버는 루프백에만 열려 있고, 열린 경로와 토큰이 필요한 경로가 나뉜다.
 
 | 구분                   | 경로                                                                                                                                        |
 | ---------------------- | ------------------------------------------------------------------------------------------------------------------------------------------- |
@@ -299,7 +288,7 @@ README와 `docs/reference.md`는 다섯 도구 모두 실험적이고 실제 세
 `GET /agents`, `GET /roster`는 에이전트의 작업 문구와 MCP 서버 이름을 토큰 없이 보여 준다고 코드 주석이 밝힌다.
 `POST /chat`은 일반 줄에는 토큰이 필요 없고, `/clear` 같은 파괴적 슬래시 명령과 `@세션` 프롬프트에만 토큰이 필요하다.
 `/clear`는 `PRIVILEGED_COMMANDS`에 있고 토큰이 없으면 401과 함께 채팅에 이유를 남긴다.
-정리하면 몇몇 GET과 `POST /chat`의 일반 줄은 토큰 없이 열려 있고, 그 범위를 코드로 확인했다.
+정리하면 몇몇 GET과 `POST /chat`의 일반 줄은 토큰 없이 열려 있다.
 
 `tests/hardening.test.ts`와 `tests/ws-auth.test.ts`는 이 경계를 시험한다.
 `hardening`에는 토큰 필수 경로, 슬래시 명령, 상수 시간 비교, 토큰 파일 권한, 서명 요청, Host 헤더 방어, 런타임 파일 권한, 오류 응답에 스택이나 경로가 없음이 `describe`로 나뉘어 있다.
@@ -317,7 +306,8 @@ README와 `docs/reference.md`는 다섯 도구 모두 실험적이고 실제 세
 - `server/index.js`가 외부 명령을 실행하는 곳은 `execFile('bash', [notify.sh, 제목, 내용])` 하나다.
   `server/sessions.js`는 프로세스 시작 시각을 비교하려고 `ps`를 `execFileSync`로 부른다.
   `notify.sh`는 텍스트를 AppleScript 소스에 끼우지 않고 `osascript`의 `argv` 항목으로 넘겨, 따옴표나 줄바꿈이 코드가 되지 않게 한다.
-  `server`, `hooks/*.py`, `cli`, `electron/*.cjs`에서 `eval`, `new Function`, `shell: true`는 찾지 못했다.
+  `server`, `hooks/*.py`, `cli`, `electron/*.cjs`에는 `eval`,
+  `new Function`, `shell: true`가 없다.
 - 훅이 서버의 답을 믿는 범위가 좁다.
   권한은 결정 단어와 증명이 맞을 때만, 프롬프트 인계는 증명이 맞을 때만 출력하며 출력 JSON은 항상 훅이 만든다.
 

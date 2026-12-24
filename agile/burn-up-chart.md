@@ -15,7 +15,7 @@ burn-up chart는 완료한 양과 전체 scope를 서로 다른 선으로 그려
 
 이 문서는 그 요지를 실제로 쓸 수 있는 형태로 옮기는 데 무게를 둔다.
 차트가 어떻게 동작하는지, 직접 만드는 코드, 값을 정하는 기준, 함정을 먼저 적고,
-안내문의 주장을 Atlassian과 Microsoft의 문서로 대조한 결과를 비평으로 붙였다.
+안내문의 주장은 Atlassian과 Microsoft의 문서에 비추어 비평에서 다룬다.
 대조에서 안내문의 작업 예는 계산이 맞지 않았고,
 burndown이 scope 변경을 전혀 보여 주지 못한다는 서술은 과장이었다.
 
@@ -159,7 +159,6 @@ scope 변경 열에는 사유를 적는 열을 하나 더 두는 편이 좋다.
 - Azure DevOps에는 Burndown/Burnup widget이 있다. 한 팀이나 여러 팀을 대상으로
 하고 기간을 설정할 수 있으며, 작업 항목 수나 Story Points,
 Effort, Remaining Work 같은 필드의 합으로 집계한다.[^azure]
-- 안내문이 함께 든 Monday.com은 지원 문서를 열지 못해 확인하지 못했다.
 
 ## 번업과 번다운의 차이
 
@@ -320,9 +319,6 @@ scope 변경의 기록 방식은 다루지 않는다.
 
 - Jira와 Azure DevOps가 burn-up을 지원한다는 말은 맞다.
 다만 Jira는 Scrum 보드에 한정된다는 조건이 붙는다.[^atl-report][^azure]
-- Monday.com의 지원은 확인하지 못했다.
-- Kanban 팀에는 누적 흐름도가 burn-up의 가까운 친척이라는
-FAQ의 서술은 내가 읽은 문서에서 근거를 찾지 못했다.
 - 갱신을 매일 또는 매주 하라는 권고에는 근거 자료가 없다.
 
 ## 기억할 원칙

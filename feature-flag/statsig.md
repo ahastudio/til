@@ -1299,12 +1299,12 @@ Console API의 변경 요청은 15분에 약 1,800회까지다.[^consoleapi]
 | 웹 JavaScript 오류와 스택 | 자동 수집 플러그인의 `auto_capture::error` 이벤트가 JavaScript 오류를 스택, 오류 메시지, 맥락과 함께 잡는다[^webanalytics]          | 확인됨                        |
 | 콘솔 로그                 | `statsig::log_line` 이벤트가 로그 수준, 내용, 스택(있으면)을 담지만 기본은 꺼져 있어 설정으로 켜야 한다[^autocapture]               | 확인됨(켜야 함)               |
 | 서버 오류와 스택          | 자동 수집 설명은 없고, SDK의 `forwardLogLineEvent`에 오류 메시지와 `err.stack`을 직접 넘기는 예시가 있다[^infra-start]              | 수동으로만                    |
-| 소스맵과 난독화 해제      | 설명이 없다                                                                                                                         | 확인하지 못함                 |
-| 이슈 그룹화와 담당자 지정 | 로그 탐색기는 검색, 필터, 시각화를 말할 뿐 오류를 이슈로 묶는다는 설명이 없다[^infra-overview]                                      | 확인하지 못함                 |
-| 모바일 크래시 보고        | 설명이 없다                                                                                                                         | 확인하지 못함                 |
+| 소스맵과 난독화 해제      | 설명이 없다                                                                                                                         | -                             |
+| 이슈 그룹화와 담당자 지정 | 로그 탐색기는 검색, 필터, 시각화를 말할 뿐 오류를 이슈로 묶는다는 설명이 없다[^infra-overview]                                      | -                             |
+| 모바일 크래시 보고        | 설명이 없다                                                                                                                         | -                             |
 | 브라우저, OS, IP, 국가    | 사용자 객체가 userAgent(웹), ip, country, systemName, systemVersion, browserName, browserVersion(웹)을 SDK가 추론한다[^user-object] | 확인됨                        |
 | 화면, 네트워크, 유입 경로 | 자동 수집 메타데이터에 화면과 뷰포트 크기, 연결 유형과 RTT, 로케일, 시간대, 리퍼러, UTM 값이 있다[^autocapture]                     | 확인됨                        |
-| 기기 모델                 | 문서에 없다. `statsigMetadata`의 필드에도 없다[^user-object]                                                                        | 확인하지 못함                 |
+| 기기 모델                 | 문서에 없다. `statsigMetadata`의 필드에도 없다[^user-object]                                                                        | -                             |
 | 사용자 식별과 속성        | `userID`, `email`, `custom`, `customIDs`가 있고 `privateAttributes`는 저장되지 않고 이벤트 기록에서 빠진다[^user-object]            | 확인됨                        |
 | 릴리스와 버전 추적        | `appVersion` 필드를 모바일 SDK가 추론한다는 것이 전부이고 릴리스 추적이나 배포 표시는 설명이 없다[^user-object]                     | 일부                          |
 | 분산 추적                 | OTLP로 트레이스를 보내 트레이스 탐색기에서 본다. 직접 전송은 TypeScript와 Node뿐이고 제한 프리뷰다[^infra-overview][^infra-traces]  | 일부(프리뷰)                  |

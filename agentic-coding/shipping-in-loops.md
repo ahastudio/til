@@ -85,9 +85,8 @@ Artemis 회사 계정 게시물은 8개월에 PR 3만 개를 넘겼고,
 원 게시물과 블로그 각주는 엔지니어 1인당 수치라고 밝힌다.
 Lauren Tan의 월 2,000개에 대해 블로그 각주는 그의 Twitter 글
 “The Complete Guide to pstack, Pt. 1”(2026년 9월 1일)을 출처로 단다.
-그 Twitter 글은 직접 열어 보지 않았지만,
-각주가 함께 든 The New Stack 기사(2026년 9월 19일)가
-같은 수치와 검증 중심의 작업 방식을 전한다.
+각주가 함께 든 The New Stack 기사(2026년 9월 19일)도 같은
+수치와 검증 중심의 작업 방식을 전한다.
 Meadows의 개입 지점 문장에 대해 각주는
 *Thinking in Systems: A Primer*(2008) 6장을 출처로 든다.
 위키백과의 Twelve leverage points 항목도,

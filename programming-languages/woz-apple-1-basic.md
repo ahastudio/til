@@ -11,7 +11,6 @@ GN 토론: <https://news.hada.io/topic?id=37196>
 Retrocomputing Stack Exchange의 질문과 답변 페이지이다.
 질문은 2021년에 올라왔고 점수 51이며 답변이 네 개 있다.
 사이트 페이지 자체는 접근 확인 화면 때문에 열리지 않았다.
-답변이 인용하는 Wozniak의 연설과 Atkinson의 인터뷰, 링크된 HN 글은 열지 않았다.
 
 질문은 이렇게 시작한다.
 Steve Wozniak이 1984년 Byte 잡지 인터뷰에서 Apple 1용 BASIC을 컴퓨터를 실제로 만들기 전에 먼저 썼다고 했다는 것이다. 인터뷰 문장은 BASIC을 먼저 썼고 컴퓨터 설계보다 훨씬 오래 걸렸으며 그것을 끝낸 뒤 컴퓨터를 만들어야 했다는 내용이다.

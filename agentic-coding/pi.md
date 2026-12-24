@@ -91,9 +91,8 @@ Mistral, Groq, Cerebras, xAI, OpenRouter, Hugging Face, DeepSeek 등
 있고, `/export`는 HTML로, `/share`는 GitHub gist로 내보낸다.
 확장과 스킬과 프롬프트 템플릿과 테마를 묶어 `pi install npm:@foo/pi-tools`나
 `pi install git:...`로 설치하는 패키지로 배포하며, 50개 이상의 예시가 있다.
-홈페이지는 제공자를 15개 이상, 모델을 수백 개라고 쓰는데,
-아래 “30개 이상”은 저장소 문서의 수치라 두 곳의 기준이 다르다(필자가 어느 쪽이
-맞는지는 확인하지 못했다).
+홈페이지는 제공자를 15개 이상, 모델을 수백 개라고
+쓰는데, 아래 “30개 이상”은 저장소 문서의 수치라 두 곳의 기준이 다르다.
 홈페이지 하단에는 `pi.dev` 도메인을 exe.dev가 기증했다는 문구가 있다.
 
 ## 운영 모드

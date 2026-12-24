@@ -306,7 +306,9 @@ Rails로 커리어 대부분을 쌓았는데 다른 언어나 프레임워크를
 - 이 글은 처음 “Rails Needs New Governance”라는 제목으로 `davidcel.is/articles/rails-needs-new-governance`에 발행됐고, 이후 제목이 “The DHH Problem”으로 바뀌면서 옛 주소는 `davidcel.is/articles/the-dhh-problem`으로 영구 이동(301)한다. 발행 시각과 본문은 같다. HN 스레드는 옛 제목으로 올라왔다.
 - 2025년 9월 19일 오후 6시 43분(UTC) 발행. 본문 약 15,500자다. 저자는 15년간 모든 직장에서 Rails를 썼다고 밝힌다.
 - 저자 스스로 밝힌 소셜 반응은 Bluesky에서 답글 21개, 재게시 47개, 좋아요 119개이고 Mastodon에서 답글 11개, 재게시 205개, 좋아요 251개다.
-- 이 글은 2014년 Tom Stuart 발표의 전문을 옮겨 적었고 슬라이드 내용까지 대괄호로 기록했다. 이 문서의 요약에서 인용한 발표 문장은 [해당 발표의 자막 전문](../ruby/the-dhh-problem.md)과 대조해 일치를 확인했다.
+- 이 글은 2014년 Tom Stuart 발표의 전문을 옮겨 적었고
+  슬라이드 내용까지 대괄호로 기록했다. 이 문서의 요약에서 인용한 발표 문장은
+[해당 발표의 자막 전문](../ruby/the-dhh-problem.md)에 있다.
 - 본문은 DHH가 Rails의 저작권을 소유한다고 적는다. Rails는 MIT 라이선스로 배포되므로 저작권 보유와 무관하게 포크가 허용되며, 실제 제약은 상표다.
 - Tommy Robinson이 관여한 조직으로 본문이 든 것 중 British Nationalist Party는 British National Party를 가리키는 것으로 보인다.
 - HN 토론: <https://news.ycombinator.com/item?id=45307003> (56점, 44개 댓글). 논의의 상당 부분이 파시즘이라는 규정의 타당성과 정치와 기술의 분리 가능성에 쓰였고 협동조합 제안에 대한 논평은 거의 없었다.

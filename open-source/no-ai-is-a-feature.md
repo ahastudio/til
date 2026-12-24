@@ -115,7 +115,6 @@ prayerie는 FOSS 프로젝트가 왜 이런 얼버무리는 문장을 넣는지 
 HN의 m-p-3는 AI가 LibreOffice 안에 들어가는 대신 AI가 LibreOffice를 품고 있다고 짧게 적었다[^m-p-3].
 Simon Willison이 Codex 데스크톱 앱의 런타임 폴더에서 헤드리스 LibreOffice를 발견한 일을 가리킨다(`codex/codex-bundles-libreoffice.md`).
 GN의 argo9도 Meta가 Muse VM에서 LibreOffice를 CLI 변환기로 쓰고 있다고 전했다[^gn-argo9].
-이 Muse 사례는 이 노트에서 따로 확인하지 못했다.
 
 이 흐름은 글의 판단을 전혀 다른 각도에서 비춘다.
 TDF가 LibreOffice 안에 AI를 넣을지 신중하게 따지는 동안, 에이전트들은 LibreOffice를 문서 변환 엔진으로 가져다 쓰고 있다.

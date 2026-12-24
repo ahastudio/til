@@ -82,8 +82,7 @@ Einstein은 평범한 학생이었다고 전해지지만 과학의 기여가 길
 그가 인용한 Clara Collier의 Asterisk 에세이는
 AI가 모든 경제적으로 필요한 노동에서 사람을 앞서면
 사람 사이의 관계가 남을 것이라는 수렴하는 예측을 소개한다.
-이 글이 읽은 앞부분에서
-Collier는 이를 관계 부문(relational sector)을
+에세이 앞부분에서 Collier는 이를 관계 부문(relational sector)을
 말한 경제학자 Alex Imas의 논의와 연결하고,
 산업화 이전의 노동 이해로 돌아가는 일이라고 본다.[^asterisk]
 

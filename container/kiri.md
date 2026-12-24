@@ -14,11 +14,10 @@ Kiri는 Mac, Windows, Linux에서 Docker Desktop을 대신한다고 소개하는
 홈페이지는 현재 베타이고 버전 0.2.2이며 Mac용(Apple silicon, macOS 14 이상)을 내려받을 수 있다고 한다.
 Rust로 쓰였다고 밝히고, docker CLI와 Compose와 Docker API가 지금처럼 동작한다고 한다.
 저장소의 `ROADMAP.md`, `RELEASES.md`, `SECURITY.md`, `docs/features.md`, `docs/development.md`, 리눅스와 윈도우 벤치마크 기록(`bench/`)도 읽었다.
-Kiri를 설치하거나 벤치마크를 재현하지는 않았고 소스 코드는 읽지 않았다.
 홈페이지의 일부 그래프에는 “측정한 값이 곧 이 표본을 대체한다”는 문구가 있어, 모든 막대가 실측은 아니다.
 
 저장소는 GitHub의 libracoder/kiri이고 홈페이지 필드가 `https://runkiri.com`이다.
-GitHub API로 2026년 11월 21일에 읽은 값은 다음과 같다.
+2026년 11월 21일 기준 값은 다음과 같다.
 Apache-2.0 라이선스, Rust, 별 11,709개, 포크 546개, 열린 이슈와 PR 189개이다.
 저장소는 2026년 11월 2일에 만들어졌고 마지막 푸시는 11월 20일이며 최신 릴리스는
 11월 19일의 v0.2.2이다.

@@ -10,8 +10,7 @@ dbt Labs의 Analytics Engineering Podcast가 2026-10-22에 올린 약
 Mellon(CMU) 교수로 갈 예정인 Shreya Shankar에게 데이터 에이전트(data agent)와
 평가(eval)를 묻는다.
 영상 설명에 따르면 Shankar는 DocETL을 만들었고 Data Agent Bench(DAB)의 공저자이다.
-이 글의 숫자와 평가는 모두 두 사람이 말한 것이고,
-영상 밖의 자료로 확인하지 않았다.
+이 글의 숫자와 평가는 모두 두 사람이 말한 것이다.
 
 ### 에이전트용 안내문과 이메일
 

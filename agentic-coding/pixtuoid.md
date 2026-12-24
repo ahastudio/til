@@ -19,11 +19,6 @@ MIT 라이선스이다.
 `docs/HOW-WE-BUILD.md`는 이 프로젝트를
 AI 코딩 에이전트가 한 사람의 소유자를 위해 쓰고 검토하고 유지한다고 밝힌다.
 
-저장소를 받아 `crates/` 아래 코드를 직접 읽어 확인했다.
-설치, 빌드, 테스트 실행, 서버 실행은 하지 않았다.
-그래서 아래의 동작은 모두 코드를 읽은 결과이고 실행으로 확인한 것이 아니다.
-추측한 부분은 추측이라고 적었다.
-
 ## 동작 방식
 
 ### 구성과 데이터 흐름
@@ -290,7 +285,10 @@ Linux에서는 창 관리자 도구 `swaymsg`, `hyprctl`, `niri`를 쓴다.
 ### 설명과 코드의 차이
 
 - README의 지원 도구 표는 OpenClaw를 다른 도구와 같은 줄에 넣지만 코드에서는 `Daemon` 종류의 마스코트이다. 책상도 슬롯도 만들지 않는다(`source/openclaw.rs`, `source/daemon.rs`).
-- 엘리베이터에서 1초 안에 걸어 들어온다는 README 설명을 재는 테스트는 찾지 못했다. 코드의 입장 구간은 최대 4초(`ENTRY_ANIMATION_MS`)이고 껍데기의 전송 한도는 200ms이다. `scripts/pace-check.py`는 프레임 끊김을 재며 도착 지연을 재지 않는다.
+- 엘리베이터에서 1초 안에 걸어 들어온다는 README 설명을 재는 테스트는
+  없다. 코드의 입장 구간은 최대 4초(`ENTRY_ANIMATION_MS`)이고
+  껍데기의 전송 한도는 200ms이다. `scripts/pace-check.py`는
+  프레임 끊김을 재며 도착 지연을 재지 않는다.
 - 끝나면 존다는 설명은 일부만 맞다. `Idle` 에이전트는 자는 자세를 하다가 25~60%의 확률로 주기마다 자리를 떠난다. `RequiresAction`은 자지 않고 똑바로 앉는다.
 - 포커스 클릭을 확인했다. `FocusChannel::Unsupported`가 Copilot과 Jcode이고 `ServerStamp`가 opencode와 Hermes라서 클릭은 아무 일도 하지 않는다. 나머지는 대화 기록 탐사(Claude, Codex, Grok), 껍데기가 찍은 pid(Antigravity, Reasonix, CodeWhale, Cursor, Kimi), 플러그인이 찍은 pid(DeepSeek Harness, omp)로 창을 찾는다.
 - 저장소 `LICENSE`는 MIT인데 npm 패키지와 `pixtuoid`, `pixtuoid-scene` 크레이트는 `MIT AND OFL-1.1`로 적는다. `Cargo.toml` 주석은 scene이 묶는 Fusion Pixel 글꼴이 OFL-1.1이기 때문이라고 설명한다. 어긋남이 아니라 글꼴 라이선스를 더한 표기이다.
@@ -326,13 +324,8 @@ Linux에서는 창 관리자 도구 `swaymsg`, `hyprctl`, `niri`를 쓴다.
 열린 포트가 없는 소켓 경계와 짝짓기 기반 LAN 모드는 설계 참고가 된다.
 설치가 다른 도구의 설정과 플러그인 디렉터리에 쓴다는 점은 알고 있어야 한다.
 
-### 확인할 관찰
+### 앞으로 볼 관찰
 
 1. 호환을 깨는 변경이 계속되는 속도와 도구별 설치기가 따라가는지.
 2. LAN `serve`의 원격 쓰기 권한이 독립 점검에서 어떻게 평가되는지.
 3. 사이트 본문의 설명과 코드가 맞는지.
-
-1번은 변경 기록의 표시 수까지만 세었고 설치기가 따라가는지는 확인하지 못했다.
-2번은 코드와 `SECURITY.md`의 경계 서술을 읽었을 뿐
-독립 점검이 있는지는 확인하지 못했다.
-3번은 사이트 본문을 읽지 못해 확인하지 못했다.

@@ -179,7 +179,6 @@ PEP 810은 모드 값으로 `normal`, `all`, `none` 세 가지를 정의하고,
 즉시 임포트를 강제하는 방법으로 권한다.
 그러나 3.15 문서의 `-X lazy_imports`, `PYTHON_LAZY_IMPORTS`,
 `sys.set_lazy_imports()` 설명은 `all`과 `normal` 두 값만 적는다.
-`none`이 실제로 받아들여지는지는 3.15 인터프리터에서 확인하지 않았다.
 
 ### 오류가 나는 시점
 

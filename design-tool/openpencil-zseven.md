@@ -242,7 +242,7 @@ open-pencil/open-pencil(이름이 같은 다른 프로젝트),
 | ------------- | --------------------------------------------------- | ---------------------------------------------------- | ------------------------------------------------- | --------------------------------------- |
 | 파일 철학     | `.op`, 사람이 읽는 Git 친화 JSON                    | `.fig`를 네이티브로 읽고 쓴다                        | `.penpot`, ZIP 안의 JSON[^os-compare]             | `.pen`, 스키마를 공개한 JSON[^pen-dev]  |
 | 구현          | Rust 워크스페이스, 브라우저 엔진 없음               | TypeScript, Vue 3, Tauri v2                          | Clojure와 ClojureScript, 일부 Rust                | 공개된 정보 없음                        |
-| 변경 검토     | 폴더 모드 3방향 병합과 충돌 패널                    | 구조 diff와 patch를 개발 버전에 추가 중[^os-roadmap] | 이 문서가 확인하지 못함                           | 이 문서가 확인하지 못함                 |
+| 변경 검토     | 폴더 모드 3방향 병합과 충돌 패널                    | 구조 diff와 patch를 개발 버전에 추가 중[^os-roadmap] | -                                                 | -                                       |
 | 에이전트      | 에이전트 팀이 공간 단위로 병렬 작업                 | 같은 조작을 GUI, CLI, MCP, `eval`, SDK에서           | 플러그인 API 위의 공식 MCP 서버[^penpot-mcp]      | MCP, WebMCP, CLI, 편집기 확장[^pen-dev] |
 | 코드 내보내기 | React, HTML, Vue, Svelte, Flutter, SwiftUI 등 8가지 | JSX, Tailwind JSX, Storybook                         | Inspect 탭의 SVG, CSS, HTML                       | HTML, CSS, Tailwind[^pen-dev]           |
 | Figma 파일    | `.fig` 가져오기                                     | 읽고 쓰며 충실도 표를 공개                           | 비교 페이지는 가져오기가 없다고 적음[^os-compare] | `.fig` 가져오기[^pen-dev]               |
@@ -302,7 +302,6 @@ pen.dev는 편집기와 CLI와 MCP 호출을 무료 단계에서 제한 없이 �
 디자인하는 날을 월 5일로 막고, 자기 키를 연결해도 이 한도가 계속
 계산된다.[^pen-pricing]
 Figma는 MCP 호출을 무료 플랜에서 월 20회로 제한한다.[^figma-pricing]
-ZSeven의 문서에서 이런 사용 일수나 호출 한도는 찾지 못했다.
 이 문서의 해석으로는 모델 구독을 이미 가진 사용자에게 ZSeven은 추가 비용이 없는
 도구이고, 병렬 에이전트 팀을 돌리는 만큼 모델 비용이 늘어나는 구조다.
 에이전트 팀이 한 요청에 여러 에이전트를 동시에 부르므로,

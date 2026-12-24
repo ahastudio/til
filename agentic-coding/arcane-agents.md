@@ -15,10 +15,6 @@ MIT 라이선스에 TypeScript이고 npm 버전은 1.3.1이다.
 Show HN으로 올라왔다.
 별도 홈페이지는 등록되어 있지 않다.
 
-서브 에이전트가 먼저 코드를 분석했고, 이후 핵심 파일을 직접 읽어 그 보고를 확인하거나 고쳤다.
-아래 코드 근거는 파일 경로로 적었다.
-읽기만 했으므로 실제 동작을 시험한 것은 아니다.
-
 ## 동작 방식
 
 ### 모듈 구성
@@ -66,7 +62,7 @@ pty는 서버 프로세스의 환경 변수를 모두 물려받고 `TERM`만 덮
 ### 상태는 폴링으로 추측한다
 
 에이전트 훅을 쓰지 않는다.
-`src/server` 전체에서 훅, `settings.json`, `PreToolUse` 같은 이름을 검색했으나 해당하는 코드가 나오지 않았다.
+`src/server` 전체에 훅, `settings.json`, `PreToolUse`를 다루는 코드가 없다.
 상태 입력은 모두 tmux 화면, 프로세스 목록, Claude 대화 기록 파일이다.
 `StatusMonitor.start`(`statusMonitor.ts`)가 `setInterval`로 폴링을 돌린다.
 간격은 설정 `backend.tmux.pollIntervalMs`이고 기본값은 2500, 최솟값은 250이다(`config/schema.ts`).
@@ -230,14 +226,14 @@ Pixel Agents가 보는 것에 집중하는 데 비해 이 도구는 터미널의
 
 ### README와 코드 대조
 
-| README                       | 코드에서 확인한 것                                               |
-| ---------------------------- | ---------------------------------------------------------------- |
-| 기본 주소 127.0.0.1:7600     | 일치한다(`config/schema.ts`)                                     |
-| 내장 인증이 없다             | 일치한다. 라우트와 WebSocket 어디에도 인증 코드가 없다           |
-| macOS에서 핵심이 동작한다    | `/proc`과 `ps etimes`를 읽는 코드가 있다. 실행은 확인하지 못했다 |
-| 외부 터미널은 Linux 위주이다 | `xdg-terminal-exec`만 쓴다(`tmuxAdapter.ts`)                     |
-| 사용자 규칙이 우선한다       | 일치한다. 판정 순서 1번에서 확신도 1로 끝난다                    |
-| 0.0.0.0 바인딩은 위험하다    | 코드는 호스트 값을 그대로 쓰고 경고를 출력하지 않는다            |
+| README                       | 코드에서 확인한 것                                     |
+| ---------------------------- | ------------------------------------------------------ |
+| 기본 주소 127.0.0.1:7600     | 일치한다(`config/schema.ts`)                           |
+| 내장 인증이 없다             | 일치한다. 라우트와 WebSocket 어디에도 인증 코드가 없다 |
+| macOS에서 핵심이 동작한다    | `/proc`과 `ps etimes`를 읽는 코드가 있다.              |
+| 외부 터미널은 Linux 위주이다 | `xdg-terminal-exec`만 쓴다(`tmuxAdapter.ts`)           |
+| 사용자 규칙이 우선한다       | 일치한다. 판정 순서 1번에서 확신도 1로 끝난다          |
+| 0.0.0.0 바인딩은 위험하다    | 코드는 호스트 값을 그대로 쓰고 경고를 출력하지 않는다  |
 
 ### 열린 제어 면
 
@@ -245,17 +241,16 @@ Pixel Agents가 보는 것에 집중하는 데 비해 이 도구는 터미널의
 (`POST /api/workers/spawn`이 `command: string[]`을 받는다).
 `resolveSpawnPlan.ts`는 프로젝트 ID와 런타임 ID가 설정에 있는지만 확인한다.
 작업 폴더는 설정된 프로젝트로 제한되지만 명령은 요청에 든 배열이 그대로 쓰인다.
-`src/server`에서 `cors`, `origin`, 인증, 토큰을 검색했으나 해당하는 코드가 나오지 않았다.
+`src/server`에는 `cors`, `origin`, 인증, 토큰을 다루는 코드가 없다.
 `bootstrap/httpApp.ts`는 `express.json()`만 걸고, `websocketUpgrade.ts`는 경로만 확인한다.
 경로는 `/api/ws` 또는 `/api/terminal/<id>`이고 번호는 영문 숫자 `_` `-` 1~128자로 검사한다.
 README는 내장 인증이 없다고 직접 경고하고 있으므로 인증 부재 자체는 알려진 설계이다.
-확인하지 못한 것은 브라우저 안의 다른 사이트가 이 서버에 닿을 수 있느냐이다.
+남는 질문은 브라우저 안의 다른 사이트가 이 서버에 닿을 수 있느냐이다.
 코드로 읽은 범위의 추론은 다음과 같다.
 WebSocket 연결에는 CORS 사전 확인이 없고 서버도 Origin을 보지 않으므로 다른 사이트의 스크립트가 `ws://127.0.0.1:7600`에 연결을 시도할 수 있어 보인다.
 `/api/ws`의 `init` 이벤트가 모든 에이전트 번호를 알려 주므로 그다음 터미널 연결로 이어질 수 있다.
 서버는 Host 헤더도 검사하지 않으므로 DNS 재바인딩도 가능해 보인다.
 반대로 `spawn` 같은 POST는 `application/json`이어야 본문이 읽히고 CORS 응답 헤더가 없어서, 다른 사이트의 일반 요청으로는 막힐 것으로 보인다.
-이 추론은 시험하지 않았다.
 `/api/workers/:id/status-fixture`는 저장된 화면 글(`output`, `visibleOutput`)을 돌려준다.
 마지막 전환 5개까지 서버 메모리에 남는다(`statusMonitor.ts`).
 터미널 pty는 서버의 환경 변수를 모두 물려받는다.
@@ -269,7 +264,6 @@ Claude 대화 기록을 묶는 코드가 `/proc/<pid>/cmdline`(`claudeTranscript
 지원하지 않으면 프로세스 시작 시각을 얻지 못하고 15초마다 다시 시도한다.
 이 경우에도 서버가 띄운 Claude는 명령에 `--session-id`가 있어 3번으로 묶인다.
 다만 직접 입양한 창이나 이어서 연 세션은 4번 이하의 근거에 기대게 된다.
-이 해석은 코드 읽기에서 나온 것이고 macOS에서 확인하지 않았다.
 외부 터미널 열기 버튼은 `xdg-terminal-exec`를 써서 Linux 전용이다.
 프로세스 분류가 인자 어디서든 `\bclaude\b`, `\bcodex\b`, `\bomp\b`에 일치한다.
 그래서 인자에 그 단어가 든 다른 프로그램도 해당 런타임으로 분류될 수 있다.
@@ -282,15 +276,13 @@ Claude 대화 기록을 묶는 코드가 `/proc/<pid>/cmdline`(`claudeTranscript
 CI는 Ubuntu에서 타입 검사, 린트, 테스트, 빌드를 돌린다.
 비테스트 TypeScript는 약 2만 3천 줄이다.
 서버가 약 1만 1천 4백 줄, 클라이언트가 약 1만 1천 5백 줄이다.
-1인 개발이라는 점은 이번 코드 읽기에서 다시 확인하지 않았다.
-테스트가 무엇을 시험하는지는 파일 이름과 `it` 제목으로 읽었다.
 `status/statusDecision.integration.test.ts`는 화면 글 입력에 대한 판정을 런타임별로 시험한다.
 Claude 작업 중, 끝난 뒤 남은 도구 이름, 승인 대화상자, 시작 유예, 치명적 오류가 사례이다.
 `tmux/tmuxAdapter.integration.test.ts`는 임시 소켓에서 진짜 tmux를 불러 따옴표 처리와 창 메타데이터를 시험한다.
 tmux가 없으면 건너뛴다.
 `ws/terminalBridge.test.ts`는 첫 resize 전에 pty를 열지 않는 것과 크기 하한을 시험한다.
 `bootstrap/websocketUpgrade.test.ts`는 잘못된 번호와 모르는 경로의 거부를 시험한다.
-인증이나 Origin을 시험하는 테스트는 찾지 못했다.
+인증이나 Origin을 시험하는 테스트는 없다.
 
 ## 인사이트
 

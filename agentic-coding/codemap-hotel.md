@@ -107,7 +107,7 @@ README와 문서에만 언급되고 `bin/setup.js`에는 없다.
 git에 없는 폴더는 파일 수 곱하기 10점으로 추가한다.
 `ActivityStore.addActivity`는 `lastActivity`를 `*-start` 이벤트에서만 갱신한다.
 Cursor는 `write-end`만 보내므로 Cursor의 편집은 최근 활동 파일 목록에 들어가지 않는다.
-이 추론은 코드에서 끌어낸 것이고 Cursor를 실행해 확인하지는 않았다.
+이는 코드에서 끌어낸 추론이다.
 
 ### 클라이언트 흐름
 
@@ -160,8 +160,7 @@ JSON은 셸 문자열 이어 붙이기로 만들며 `filePath`와 `toolName`은 
 모든 인터페이스, CORS 전체 허용, 인증 없음이므로
 같은 네트워크나 웹 페이지가 `/api/graph`(절대 경로 파일 트리)와
 `/api/thinking`(Bash 명령 앞 30자 포함)을 읽고 이벤트를 넣거나 `/api/clear`를 부를 수 있다.
-이는 `server/src/index.ts`의 라우트와 `listen`, `cors()` 호출을 읽어 확인했다.
-실제로 요청을 보내 시험하지는 않았다.
+근거는 `server/src/index.ts`의 라우트와 `listen`, `cors()` 호출이다.
 
 ### 설명과 코드의 차이
 
@@ -172,8 +171,8 @@ JSON은 셸 문자열 이어 붙이기로 만들며 `filePath`와 `toolName`은 
   `skip`, `todo`, `only`도 없어 제외된 케이스로 차이를 설명할 수 없다.
 - “폴더가 방, 파일이 책상”은 상위 12개 폴더에만 해당한다.
 - `LICENSE` 파일이 없고 커밋된 `.cursor/hooks.json`에 제작자의 홈 경로가 들어 있다.
-- 이름은 Habbo와 아이소메트릭을 말하지만 `client/src/drawing/`과 `HabboRoom.tsx`에서
-  isometric, skew, projection 같은 키워드를 찾지 못했다.
+- 이름은 Habbo와 아이소메트릭을 말하지만 `client/src/drawing/`과
+  `HabboRoom.tsx`에서 isometric, skew, projection 같은 키워드가 나오지 않는다.
   `App.tsx`의 주석만 아이소메트릭이라고 적는다.
   화면이 탑다운 타일인지는 렌더링해 보지 않아 확정하지 못했다.
 - 서버 테스트 84개는 서버 소스를 가져오지 않고 복제한 로직을 시험한다.

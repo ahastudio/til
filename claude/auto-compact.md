@@ -25,7 +25,6 @@ Lydia Hallie(`@lydiahallie`)가 2026년 10월 10일에 올린 트윗이며,
 해법으로 제시된 것은 `/autocompact 400k`이며,
 400K에서 요약하게 해서 메시지가 그만큼 커지지 않게 한다.
 
-`@rohit3a`의 원래 글도 열어 보지 않았다.
 `claude/claude-code-how-it-works.md`가 Claude Code의 전반적인 동작을 다루고,
 이 문서는 그중 자동 압축과 캐시 비용이라는 좁은 주제를 다룬다.
 

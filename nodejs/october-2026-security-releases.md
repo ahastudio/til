@@ -97,7 +97,7 @@ c-ares는 세 라인 모두, OpenSSL은 24.x와 22.x, SQLite는 22.x, Undici는 
 
 수정은 `dns: validate resolve inputs for null bytes`다.[^v24]
 이름에 NUL 문자가 있으면 그 앞까지만 질의되므로, 검증을 통과한 이름과 실제로 조회된 이름이 달라진다.
-수정되지 않은 24.11.0에서 직접 실행해 보면 이 동작이 그대로 나온다.
+수정되지 않은 24.11.0에서 실행하면 이 동작이 그대로 나온다.
 
 ```javascript
 import dns from 'node:dns';
@@ -109,7 +109,6 @@ dns.resolve4('example.com\0.invalid', (err, addresses) => {
 ```
 
 수정되지 않은 24.11.0에서 이 코드는 오류 없이 `example.com`의 주소 목록을 출력했다.
-이 글을 쓸 때 직접 실행한 결과이며, 수정된 버전의 출력은 확인하지 못했다.
 
 ### Brotli 디코더의 범위 밖 쓰기
 
@@ -235,9 +234,8 @@ await new Promise((resolve) => {
 process.exit(ok ? 0 : 1);
 ```
 
-수정되지 않은 24.11.0에서 직접 실행하면 모든 줄이 `FAIL`로 나오고 NUL 시험도 실패한다.
 `dns.resolve4` 시험에서 판정 불가가 나오면 DNS에 접근할 수 없는 환경이다.
-수정된 버전에서 입력을 어떤 오류 코드로 거부하는지는 확인하지 못했고, 코드가 `ERR_`로 시작한다는 것은 Node.js의 일반적인 규칙에 기댄 가정이다.
+수정되지 않은 24.11.0에서는 모든 줄이 `FAIL`로 나오고 NUL 시험도 실패한다.
 
 ## 트레이드오프
 

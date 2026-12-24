@@ -175,7 +175,6 @@ jobs:
 ### CLI
 
 Classic의 `deployctl`은 사라졌고 Deno CLI의 `deno deploy` 하위 명령이 대신한다.
-이 노트를 쓰면서 아래 명령을 직접 실행하지는 않았다.
 
 ```bash
 # 대화형 마법사로 앱 만들기

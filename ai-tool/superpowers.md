@@ -100,7 +100,6 @@ Claude 마켓플레이스에도 Superpowers 소개 페이지가 있다.
 디버깅 방법에는 수정 시도가 세 번 실패하면
 아키텍처 검토를 일으키는 안전장치가 있다고 적는다.
 README는 스킬이 자동으로 활성화되므로 따로 할 일이 없다고 쓴다.
-두 설명이 같은 판본을 가리키는지는 확인하지 못했다.
 
 ## 기여와 텔레메트리
 
@@ -119,7 +118,7 @@ Prime Radiant 웹사이트에서 로고를 불러오며,
 끄려면 환경 변수 `SUPERPOWERS_DISABLE_TELEMETRY`를 참 값으로 설정한다.
 Claude Code의 `DISABLE_TELEMETRY`와
 `CLAUDE_CODE_DISABLE_NONESSENTIAL_TRAFFIC` 설정도 따른다.
-이는 README의 설명이며, 실제 요청 내용은 확인하지 않았다.
+이는 README의 설명이다.
 
 ## 인사이트
 

@@ -246,8 +246,7 @@ Mac에서 Windows 앱을 만드는 식의 교차 빌드는 되지 않는다.
 | Neutralino | 없음, 페이지 쪽에서만 실행 | 시스템 웹뷰   | 약 3MB     | localhost WS |
 | tinyjs     | JavaScript(txiki.js)       | 시스템 웹뷰   | 약 6MB     | 없음         |
 
-이 표의 크기는 모두 tinyjs 홈페이지가 적은 값이고,
-나는 각 도구의 크기를 직접 재 보지 않았다.
+이 표의 크기는 모두 tinyjs 홈페이지가 적은 값이다.
 Electron 크기는 자료마다 다르다.
 홈페이지는 150MB 이상, 에이전트용 마이그레이션 문서는 약 200MB,
 Show HN 글은 500MB짜리 앱을 예로 든다.

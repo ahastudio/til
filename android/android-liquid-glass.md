@@ -279,8 +279,8 @@ Android 대응이 필요하면 `isLiquidGlassSupported`로 분기하고
 | React Native Skia                   | Canvas 안에서 `BackdropBlur`와 `RuntimeShader`     | API 26 이상, Vulkan, RN 0.79 이상                                  | 완전히 직접 그린다. 뒤 화면이 네이티브 뷰면 스냅샷 경로가 필요 | `react-native/react-native-skia.md`                 |
 | Expo UI + 커스텀 Compose 뷰         | Compose 트리 안에서 Compose 라이브러리가 캡처      | 개발 빌드, `Host`                                                  | Haze나 Kyant를 쓸 수 있지만 연결을 직접 만들어야 한다          | `react-native/expo-ui-jetpack-compose-extending.md` |
 
-이 표의 요건은 각 라이브러리의 README와 문서에서
-읽은 것이다.[^sb-install][^overlay][^lgm][^skia-install][^expo-blur-doc]
+이 표의 요건은 각 라이브러리의 README와 문서에 적힌
+것이다.[^sb-install][^overlay][^lgm][^skia-install][^expo-blur-doc]
 
 ### 상황별 선택
 

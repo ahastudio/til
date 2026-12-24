@@ -8,7 +8,7 @@ Show HN: [Show HN: AI for Group Chats](https://news.ycombinator.com/item?id=5020
 
 Boba는 문자 메시지와 웹에서 쓰는 AI 비서이다.
 홈페이지는 목표, 습관, 그룹, 사람, 계획, 가족을 이해하는 AI라고 소개한다.
-서비스를 직접 써 보지 않았고, 아래 내용은 모두 제작사가 홈페이지에서 한 주장이다.
+아래 내용은 모두 제작사가 홈페이지에서 한 주장이다.
 
 - 무료: 구독도 광고도 없고 카드도 필요 없다고 한다.
 - 설치 없음: iPhone은 iMessage, Android는 Google Messages(RCS와 일반 SMS)로 문자를 보내면 된다. 브라우저에서는 `web.boba.app`을 쓴다.

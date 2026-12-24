@@ -7,7 +7,6 @@ HN 토론: <https://news.ycombinator.com/item?id=50441444> (214점, 112개 댓�
 ## 요약
 
 미시간대 뉴스가 2026년 11월 5일에 낸 연구 소개 글이다.
-연구 논문(EMNLP 발표, 제목 “The Language-Energy Divide: Measuring Energy Costs of Multilingual LLM Inference”)과 데이터 스프레드시트는 열지 못했다.
 HN에서 인용된 논문 내용은 댓글의 전언이다.
 
 기사의 핵심 주장은 이렇다.

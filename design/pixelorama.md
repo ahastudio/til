@@ -30,7 +30,7 @@ Pro 버전이 아니라는 것이 FAQ의 설명이다.[^faq]
 경험이 좋지 않다고 itch.io 페이지가 밝힌다.
 Windows와 macOS 설치 파일은 서명되어 있지 않아서
 운영체제가 경고를 띄운다.[^docs-trouble]
-이 문서의 숫자는 2026-10-22에 읽은 값이다.
+이 문서의 숫자는 2026-10-22 기준이다.
 
 ## 목차
 
@@ -76,10 +76,10 @@ Windows와 macOS 설치 파일은 서명되어 있지 않아서
 
 ## 숫자로 본 현황
 
-아래 표는 2026-10-22에 GitHub API,
-itch.io 페이지, Steam 상점 페이지에서 읽은 값이다.
+아래 표는 2026-10-22 기준 GitHub,
+itch.io 페이지, Steam 상점 페이지의 값이다.
 최신 안정판, 릴리스 간격, itch.io 평점과 댓글 수, 별과 포크,
-내려받기 크기는 2026-11-13에 다시 읽어 갱신했다.
+내려받기 크기는 2026-11-13 기준이다.
 저장소와 itch.io 페이지의 값에는 각주를 달지 않았고, Steam 값에만 달았다.
 
 | 항목               | 값                                                                                                                         |
@@ -287,13 +287,13 @@ Pixelorama와 가장 자주 나란히 놓이는 도구는 Aseprite와 LibreSprit
 | 항목           | Pixelorama                    | Aseprite                           | LibreSprite                                              |
 | -------------- | ----------------------------- | ---------------------------------- | -------------------------------------------------------- |
 | 라이선스       | MIT                           | EULA, 일부 모듈은 MIT[^ase-readme] | GPL-2.0, Aseprite 마지막 GPLv2 커밋의 포크[^libresprite] |
-| 가격           | 무료, Steam 판 11,000원       | Steam 21,000원(한국)[^steam-ase]   | 소스 공개, 가격은 이 문서가 확인하지 못함                |
+| 가격           | 무료, Steam 판 11,000원       | Steam 21,000원(한국)[^steam-ase]   | 소스 공개                                                |
 | GitHub 별      | 10,605                        | 40,270                             | 8,623                                                    |
 | 마지막 푸시    | 2026-10-21                    | 2026-10-14                         | 2026-10-21                                               |
-| 스크립팅과 CLI | 확장 API, CLI                 | Lua 스크립팅, CLI[^ase-readme]     | 이 문서는 확인하지 못함                                  |
+| 스크립팅과 CLI | 확장 API, CLI                 | Lua 스크립팅, CLI[^ase-readme]     | -                                                        |
 | 고유한 점      | 타일맵, 3D layer, 레이어 효과 | 애니메이션과 도트 전용 도구가 성숙 | 오래된 Aseprite의 계보                                   |
 
-별과 푸시 날짜는 GitHub API에서 읽은 값이며
+별과 푸시 날짜는 GitHub의 값이며
 각 저장소 페이지에 대응한다.[^ase-readme][^libresprite]
 표의 마지막 줄은 이 문서의 요약이어서 일부는 해석이다.
 Aseprite가 도트 전용 도구에서 앞선다고 본 것은 이 문서의 추정이고,
@@ -315,7 +315,6 @@ Pixelorama에는 모멘텀과 커뮤니티가 있어 보인다는 것이고,
 Godot로 만든 점도 좋다고 했다.[^roflcopter69]
 그 댓글에 Aseprite 사용자 charlie-83이 Pixelorama에는 있고
 Aseprite에는 없는 것이 무엇이냐고 물었다.[^charlie-83]
-내가 읽은 범위에서는 이 질문에 대한 답이 달리지 않았다.
 
 LibreSprite 소개 글에서는 desdenova가 Pixelorama를 처음 알았다며,
 Aseprite가 상용화된 뒤로 LibreSprite만 써 왔기에
@@ -522,11 +521,6 @@ var default_height := 64  ## Found in Preferences. The default height of startup
 var fps := 6.0:
 enum FileFormat { PNG, WEBP, JPEG, SVG, EXR, GIF, ASE, APNG, MP4, AVI, OGV, MKV, WEBM }
 ```
-
-Pixelorama를 내려받아 실행하지 않았고, 위의 CLI 명령, 확장 만들기,
-가져오기와 내보내기 변환, 태블릿 동작,
-안드로이드와 웹 판은 모두 문서와 소스를 읽은 것에 그친다.
-`.pxo` 형식의 내부 구조와 확장 API의 함수 목록도 읽지 않았다.
 
 ## 비평
 

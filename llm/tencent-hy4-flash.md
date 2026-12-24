@@ -10,8 +10,6 @@ GN 토론: <https://news.hada.io/topic?id=37434>
 
 2026년 11월 16일 Tencent가 공개한 Hy4 flash 소개 글이다.
 Hy 모델 가운데 가장 비용 효율이 높다고 내세운다.
-부록의 벤치마크 결과(Appendix)는 텍스트로 읽히지 않아 확인하지 못했고, 그림 1과 2의 숫자도 읽지 못했다.
-직접 써 보지 않았다.
 아래 수치는 모두 Tencent가 적은 값이다.
 같은 계열의 이전 모델은 `llm/tencent-hy4.md`와 `llm/hy4.md`에 정리되어 있다.
 

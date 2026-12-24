@@ -313,11 +313,10 @@ Durable은 `/tree`를 제공하지 않아 빈틈은 구현자의 몫이라고
 다음으로 README가 가리키는 저장소의 예제로
 도구 재실행과 하위 에이전트의 복구를 살펴본다.
 필자는 이 노트에서 작업 단계의 체크포인트 재개만 확인했다.
-모델 호출과 도구 재실행과 휴가 계획 데모는
-모델 키가 필요해 직접 실행하지 못했다.
+모델 호출과 도구 재실행과 휴가 계획 데모는 모델 키가 필요하다.
 
 ```bash
-# Pi 저장소에서 두 데모를 돌리는 명령(글이 안내한 것, 필자는 실행하지 않았다)
+# Pi 저장소에서 두 데모를 돌리는 명령(글이 안내한 것)
 npm install && npm run build
 node packages/coding-agent/src/experimental/durable/main.ts
 node packages/coding-agent/src/experimental/vacation/main.ts

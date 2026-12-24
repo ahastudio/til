@@ -46,9 +46,6 @@ ICC는 이미 Microsoft Office를 오픈소스 대안으로 바꾸는 중이라�
 heise도 같은 사안을 다루면서
 Tweakers를 인용한 The Register를 거쳐 전한다고 밝혔다.[^heise]
 그러니 이 보도는 Tweakers에서 시작해 한두 단계를 거친 이야기다.
-동의 창 뒤에 있어서 열지 않았다.
-따라서 TechSpot이 원 보도를 어디까지 충실히 옮겼는지는 직접 대조하지 못했고,
-대신 공식 저장소와 heise로 사실관계를 확인했다.
 
 ### DAWO는 새 배포판이 아니라 NixOS 위에 올린 구성이다
 

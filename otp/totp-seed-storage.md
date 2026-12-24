@@ -13,7 +13,6 @@ TOTP(Time-Based One-Time Password)로 두 번째 인증을 쓰려면
 이 문서는 그 보관 위치를 둘러싼 세 가지 설계를 각 제품의 공식 도움말로 비교한다.
 Bitwarden의 통합 인증기(integrated authenticator)와 1Password는 비밀번호를 담는
 금고 안에 TOTP 키를 같이 두고, Ente Auth는 TOTP만 전담하는 별도 앱에 키를 둔다.
-세 쪽 모두 직접 설치하거나 써 보지는 않았고, 읽은 것은 제품 도움말 세 페이지다.
 도움말이 말하는 것은 모두 회사의 설명이다.
 
 TOTP 자체의 동작과 서버가 정해야 할 값은 따로 정리했다.

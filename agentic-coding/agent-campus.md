@@ -17,7 +17,6 @@ Agent Campus는 Claude Code 에이전트를 픽셀 사무실의 캐릭터로 보
 README의 출처 표기에 따르면 pablodelucca/pixel-agents에서 갈라져 나온 프로젝트이다.
 
 소개 문구는 “모든 프로젝트가 한 캠퍼스 지도의 사무실이고, 모든 에이전트가 지켜볼 수 있는 캐릭터”이다.
-`webview-ui/`는 파일 목록과 일부 상수만 보았고 렌더링 코드는 끝까지 읽지 못했다.
 
 ## 동작 방식
 
@@ -43,7 +42,7 @@ README의 출처 표기에 따르면 pablodelucca/pixel-agents에서 갈라져 �
 주된 신호는 `~/.claude/projects/<정리된 작업 경로>/<세션>.jsonl`을
 `fs.watch`와 1초 주기 확인으로 읽는 것이다(`src/core/fileWatcher.ts`).
 터미널 에이전트는 글만 쓴 턴의 끝을 5초 침묵으로, 권한 대기를 7초로 추측한다(`src/core/constants.ts`).
-두 값은 `TEXT_IDLE_DELAY_MS = 5000`, `PERMISSION_TIMER_DELAY_MS = 7000`으로 직접 확인했다.
+두 값은 `TEXT_IDLE_DELAY_MS = 5000`과 `PERMISSION_TIMER_DELAY_MS = 7000`이다.
 앱 안의 채팅 에이전트는 Agent SDK가 상태를 알려 주므로 추측이 필요 없다.
 
 훅은 `Stop` 하나뿐이다.
@@ -136,7 +135,6 @@ Show HN 글의 이름은 옛 이름이어서 현재 저장소를 찾으려면 �
 
 ### 설명과 코드의 차이
 
-- 사이트의 층수, 벽 양식, 가구 수 같은 에셋 수치는 확인하지 못했다.
 - Show HN 글에서 작성자 mateovalle은 포켓몬 같은 분위기를 겨냥했고
   에셋과 가구를 더 그릴 예정이라고 답했다.[^mateovalle]
 - 직접 시작한 터미널 세션은 추적하지 않는다.
@@ -172,7 +170,6 @@ Electron 쪽은 컨텍스트 격리와 샌드박스를 켜 두었다.
 Electron 쪽 코드 9,090줄(`electron/main.ts` 한 파일이 3,451줄), 코어 1,804줄,
 화면 2만 3천 줄, 1,173줄의 `CLAUDE.md`가 있다.
 `electron/__tests__/campusServer.test.ts`가 44개로 가장 많고, `authorizeCampus`의 틀린 토큰과 없는 세션 경우도 시험한다.
-시험을 실제로 돌리지는 않았으므로 통과 여부는 확인하지 못했다.
 1인 개발이고 변경 기록에 자체 점검 수정이 많다.
 macOS 설치 파일은 아직 서명되지 않았다고 사이트가 알린다.
 

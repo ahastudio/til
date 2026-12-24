@@ -1057,7 +1057,7 @@ Important 지적의 개수(`normal` 키)를 읽어 판단하라는 것이다.[^c
 제목이 새 변경 없음으로 끝나면 열린 Important가 없다는 뜻이다.[^cc-pr-docs]
 줄이 없으면 0건이 아니라 판정 없음으로 다룬다.[^cc-pr-docs]
 아래 스크립트는 이 순서를 그대로 옮긴 것이다.
-입력은 합성 문자열이고, 실제 체크런 출력으로는 돌려 보지 않았다.
+입력은 합성 문자열이다.
 
 ```python
 """Claude Code Review 체크런의 심각도 줄을 읽어 병합 관문의 판정을 낸다.
@@ -1122,7 +1122,7 @@ fail       | Code review not repeated — earlier findings still open   | 이전
 no_verdict | Code review failed                                       | 심각도 줄이 없다
 ```
 
-체크런을 가져오는 부분은 문서의 절차를 줄인 것이며 실행하지 않았다.
+체크런을 가져오는 부분은 문서의 절차를 줄인 것이다.
 저장소 이름과 커밋은 채워 넣어야 하고, 점검에는 체크런을 읽을 권한이 필요하다.
 
 ```bash

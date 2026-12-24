@@ -14,8 +14,6 @@ Fast-Anything은 Python, Node, Ruby 같은 앱을 프로파일링해서 느린 �
 README의 첫 문장은 전체를 Rust로 다시 쓰지 말고 느린 5%만 다시 쓰라는 것이다.
 
 GitHub의 homepage 항목은 npm 패키지 페이지를 가리킨다.
-이 페이지는 Cloudflare 확인 창에 막혀 열지 못했고, 별도의 프로젝트 사이트는 확인하지 못했다.
-이 문서는 README를 근거로 쓴다.
 
 README가 내세우는 이유는 다음과 같다.
 앱 전체를 Rust로 다시 쓰면 몇 달이 걸리고 컴파일이 길고 `target/` 용량이 크지만

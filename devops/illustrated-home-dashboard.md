@@ -215,8 +215,7 @@ Home Assistant의 UI 편집기는 카드 사이에 요소를 공유할 방법이
 CSS로 카드를 꾸미는 HACS 플러그인 card-mod로 위치를 잡는다.
 
 원문은 YAML 모드 파일이나 card-mod 설정을 공개하지 않았다.
-아래는 Home Assistant 문서와 card-mod README를 바탕으로 구조만 보인 예시이며,
-직접 실행해 보지 않았다.
+아래는 Home Assistant 문서와 card-mod README를 바탕으로 구조만 보인 예시이다.
 파일 이름, 경로, 그리고 `margin-top` 값은 임의로 정한 것이고,
 실제 겹침 정도는 캔버스 비율에 맞춰 조정해야 한다.
 
@@ -339,7 +338,7 @@ hatthew는 대부분 LiDAR 휴대폰이 없고 이 그림 의뢰 비용이
 LiDAR 휴대폰 값과 비슷하다고 반박했다.[^hatthew]
 dolebirchwood는 Reddit 댓글을 근거로 900달러를 들며 싸지는 않지만
 연봉 75만 달러가 있어야 할 금액도 아니라고 했다.[^dolebirchwood]
-이 금액은 원문에 없고, 링크된 Reddit 댓글은 확인하지 못했다.
+이 금액은 원문에 없다.
 ChickeNES는 평범한 사람은 맞춤 그림에 900달러를 쓸 수 없거나 쓸 생각이 없고
 AI 그림이 폭발한 것이 그 선호를 드러낸다고 했다.[^ChickeNES]
 반대편에서 sho_hn은 Krita 포럼의 구인 게시판으로 그림을 의뢰해 본 경험을 들며,

@@ -10,7 +10,6 @@ GN 토론: <https://news.hada.io/topic?id=37115>
 
 AI 비평가 Gary Marcus가 2026년 11월 12일에 자신의 Substack에 올린 짧은 글이다.
 글의 대부분은 Twitter 게시물을 끼워 넣은 것이고, 필자 본인의 서술은 몇 문단이다.
-Eli Lilly CEO의 비판 게시물은 본문에서 텍스트로 확인하지 못했다.
 
 글의 줄거리는 이렇다.
 Marcus는 Anthropic의 IPO를 건드리지 않겠다는 에세이를 올린 직후, Anthropic CEO가 IPO 출시와 묶인 영상에서 Elizabeth Holmes도 얼굴을 붉힐 만한 의학 관련 과장을 했다고 쓴다.

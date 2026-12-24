@@ -147,8 +147,7 @@ README에는 xterm.js, ghostty-web,
 ttyd 같은 기존 선택지와 무엇이 다른지에 대한 비교가 없다.
 jerrythegerbil은 더 오래되어 검증된 것을 원한다면 ttyd가 비교 대상이라고
 제안했다.[^jerrythegerbil]
-theturtletalks의 사례는 한 사람의 추측이어서,
-DOM과 캔버스 차이가 실제 원인인지는 이 글에서 확인하지 못했다.
+theturtletalks의 사례는 한 사람의 추측이다.
 기존 xterm.js 위에 만든 제품이 있다면 바꿀 이유는 DOM 렌더링의 선택과 접근성
 동작이 필요한가에서 출발해야 한다.
 

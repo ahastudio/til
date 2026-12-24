@@ -16,7 +16,6 @@ OpenMAIC(Open Multi-Agent Interactive Classroom)은 THU-MAIC 조직이 공개한
 포크 6,678개, 열린 이슈와 풀 리퀘스트 198개이며 라이선스는 MIT다.
 마지막 푸시는 11월 11일이다.
 README 상단에는 JCST 2026에 실린 논문 “From MOOC to MAIC” 배지가 있다.[^jcst]
-이 논문은 제목, 저자, 게재 정보만 확인했고 본문과 실험은 읽지 않았다.
 
 ## 무엇을 만드는가
 

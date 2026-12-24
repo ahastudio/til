@@ -19,9 +19,6 @@ README도 이 기법이 이 저장소의 발명이 아니라고 밝힌다.
 설치는 `npx skills add danielwh2/sprite-stacking`(Vercel의 skills CLI, Node 22.20 이상)이거나
 `skills/sprite-stacking`을 에이전트의 스킬 폴더에 복사하는 것이다.
 
-코드를 실행하지는 않았다.
-`compute_normals`, `detect_emissive`, `build_html_viewer`와 `viewer.html` 본문은 읽지 않았다.
-
 ## 동작 방식
 
 ### 구성

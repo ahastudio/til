@@ -138,7 +138,6 @@ Orticanoodles는 Wally와 Alita 두 사람으로 이루어진 이탈리아
 Street Art Cities에는 이 페스티벌 이름으로 올라온 Giardini Naxos의 작품이 더
 있고, 작가로는 1983년 로마에서 태어난 Lucamaleonte,[^sac-lucamaleonte] 토리노
 출신 일러스트레이터 Luca Ledda가 있다.[^sac-ledda]
-이 작품들이 어느 해 에디션의 것인지는 항목에서 확인하지 못했다.
 
 ---
 

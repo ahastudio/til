@@ -19,7 +19,6 @@ Node.js Design Patterns의 저자 Luciano Mammino는 이 알파의 변경을 정
 이 문서는 그 글을 소스로 삼았다.
 글이 인용한 공식 릴리스 노트와 Node.js 블로그의 V8 변경 글을 열어 수치와 목록을
 대조했다.[^release][^v8]
-글의 예제 코드는 실행하지 않았다.
 
 ### 지금 써도 되는가
 

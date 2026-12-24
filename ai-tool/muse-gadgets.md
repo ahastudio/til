@@ -30,7 +30,6 @@ SDK는 두 갈래다.
 ESP32 Device SDK는 ESP32 보드에 올리는 펌웨어이고,
 Linux Device SDK는 Raspberry Pi 같은 Linux 컴퓨터를 Muse 기기로 만든다.
 
-나는 이 SDK를 직접 설치하거나 보드에 올려 보지 않았다.
 아래 내용은 사이트, 하위 페이지, 저장소 README에서 확인한 것이다.
 
 ## 구성

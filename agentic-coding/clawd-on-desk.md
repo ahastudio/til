@@ -16,8 +16,6 @@ Clawd on Desk는 AI 코딩 에이전트의 상태에 맞춰 움직이는 데스�
 2026년 3월 18일에 시작되어 마지막 푸시는 11월 24일이다.
 언어는 JavaScript이고 커밋은 약 3,223개이다.
 
-읽은 범위는 각 절에 파일 이름으로 적었고 읽지 못한 부분도 따로 적었다.
-
 ## 동작 방식
 
 ### 모듈 구성
@@ -46,8 +44,8 @@ Codex·Gemini·Kimi·Kiro 로그 감시기 같은 보조 모듈이다.
 설정의 `eventSource` 값은 hook 21개, plugin-event 5개, extension 2개,
 hook+log-poll 1개이다.
 도구마다 훅, 플러그인, 확장, 대화 기록 읽기 중 하나로 상태를 얻는다.
-프로세스 이름은 살아 있는지 확인하는 보조로 쓰인다는 서술은
-설정의 `processNames` 필드로만 확인했고 쓰이는 곳은 끝까지 따라가지 않았다.
+프로세스 이름은 살아 있는지 확인하는 보조로 쓰인다고 하며,
+설정에는 `processNames` 필드가 있다.
 
 - Claude Code: `hooks/install.js`가 `~/.claude/settings.json`에 명령 훅을 쓰고
   `hooks/clawd-hook.js`가 실행된다. 권한 요청은 `127.0.0.1:23333/permission`으로
@@ -187,7 +185,6 @@ Linux는 `xvfb-run`을 쓴다.
 테스트 이름으로 확인한 범위는 서버 경로(`server-route-state`, `server-route-permission`),
 상태(`state`, `tick`), 설치기(`install`, `codex-hook`, `clawd-hook`),
 Remote SSH, Telegram·Feishu·Slack 클라이언트이다.
-각 테스트의 단언 내용은 읽지 않았다.
 
 ## 분석
 
@@ -227,7 +224,6 @@ LAN 모바일 앱, SSH 원격 배포까지 붙었다.
 
 README의 “12가지 애니메이션 상태”는 코드의 상태 수와 맞지 않는다.
 `theme.json`의 `states`는 16개이고 `STATE_PRIORITY`는 12개 이름을 갖는다.
-두 수가 다르므로 README가 어느 쪽을 센 것인지는 확인하지 못했다.
 Telegram 기능은 Go 보조 프로그램이 v0.14에서 은퇴한 뒤
 코드에 옛 방식의 실행 경로가 없고 옛 설정을 안내하는 상태 기계만 남아 있다.
 `package.json`의 설명은 아직 Claude Code만 언급하고 README에는 문장이 끊긴 곳이 있다.
@@ -237,7 +233,6 @@ Telegram 기능은 Go 보조 프로그램이 v0.14에서 은퇴한 뒤
 JavaScript와 TypeScript 소스는 `src`, `hooks`, `agents`, `extensions`, `scripts`, `pwa`
 합계로 약 26.7만 줄이고 `test/`의 JS는 753개 파일에 약 37.2만 줄이다.
 테스트 파일(`.test.js`)은 706개이고 CI 워크플로는 11개이다.
-테스트는 실행하지 않았고 실제 동작과 설치 파일 서명은 확인하지 못했다.
 
 ## 인사이트
 

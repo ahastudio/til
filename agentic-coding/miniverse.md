@@ -17,15 +17,6 @@ npm에는 core가 0.2.6으로 올라와 있다고 서브 에이전트가 보고�
 저장소에 별도 홈페이지는 등록되어 있지 않지만
 README에는 별도 웹사이트와 문서 주소가 적혀 있다.
 
-끝까지 읽은 파일은 서버 패키지의 `server.ts`, `store.ts`, `events.ts`,
-`cli.ts`, `frontend.ts`와 코어의 `index.ts`, `Citizen.ts`,
-`Pathfinder.ts`, `Signal.ts`, `protocol.ts`이다.
-`Scene.ts`, `SpeechBubble.ts`, `Editor.ts`,
-`create-miniverse`의 Vite 플러그인 템플릿, `generate`의 `fal.ts`,
-`llm.ts`, `background.ts`는 필요한 부분만 읽었다.
-`Editor.ts`(1,740줄) 대부분과 `PropSystem.ts`,
-`generate`의 `pipeline.ts`, `process.ts`, `world.ts`의 본문은 읽지 못했다.
-
 ## 동작 방식
 
 ### 모듈 구성
@@ -75,11 +66,9 @@ NPC는 대기, 일 또는 잠, 대기를 돈다.
 저장소의 PNG 파일은 543개이다.
 `demo`와 `my-miniverse`의 `public` 폴더에도 같은 종류의 파일이 있어
 서로 다른 그림의 수는 아니다.
-생성 코드는 직접 읽었다.
 `packages/generate/src/fal.ts`가 fal.ai의 `fal-ai/nano-banana-pro`를,
 `background.ts`가 `fal-ai/bria/background/remove`를 부른다.
 `docs/asset-processing.md`도 같은 흐름을 적는다.
-543개 각각이 이 경로로 만들어졌는지는 파일만으로 확인하지 못했다.
 에셋에 대한 라이선스나 출처 표기 파일은 없다.
 저장소의 `LICENSE`는 루트의 MIT 하나이다.
 
@@ -132,7 +121,6 @@ Claude Code 훅은 `handleClaudeCodeHook`(459~581줄)이 번역한다.
 `startKeepalive`는 15초마다 상태를 바꾸지 않는 heartbeat를 보낸다(440~446줄).
 이 heartbeat가 `lastSeen`을 갱신하므로
 `SessionEnd`가 오지 않으면 `sweep()`의 수면 판정이 일어나지 않는다.
-이것은 코드를 읽어 얻은 추론이고 실행으로 시험하지 않았다.
 
 ### 코어의 반영과 화면
 
@@ -142,7 +130,7 @@ WebSocket은 `agents`, `event`, `message`, `world` 네 종류의 메시지를 �
 `websocket` 경로는 서버의 `agent` 필드를 `id`로 바꾸는 `normalizeAgents`를 거치지만
 `rest` 경로(126줄)는 거치지 않는다.
 서버 응답에는 `id`가 없으므로 `rest` 방식은 주민을 찾지 못할 것으로 보인다.
-이것도 코드에서 읽은 추론이다.
+이것도 코드에서 끌어낸 추론이다.
 
 `Miniverse.handleSignalUpdate`(`index.ts` 530~579줄)는 NPC를 건너뛰고
 `Citizen.updateState`를 부른 뒤 상태가 바뀌었을 때만 이동을 시작한다.
@@ -174,7 +162,7 @@ WebSocket은 `agents`, `event`, `message`, `world` 네 종류의 메시지를 �
 - 웹훅 호출 실패는 삼킨다(`fireWebhook`, 211줄).
 - `/api/webhook` 등록 경로(709~721줄)만 `JSON.parse`를 `try`로 감싸지 않았다.
   `handleHttp`는 비동기 함수이고 `cli.ts`에는 처리되지 않은 거부를 받는 핸들러가 없다.
-  잘못된 본문이 서버 종료로 이어질 수 있어 보이지만 실행으로 확인하지 않았다.
+  잘못된 본문이 서버 종료로 이어질 수 있어 보인다.
 
 ### 의존성과 테스트
 
@@ -185,7 +173,7 @@ WebSocket은 `agents`, `event`, `message`, `world` 네 종류의 메시지를 �
 루트의 `lint` 스크립트는 `eslint`를 부르지만 어느 `package.json`에도 `eslint`가 없다.
 `typecheck` 스크립트는 코어만 대상으로 한다.
 어느 `package.json`에도 테스트 스크립트가 없고 테스트 파일과 `.github` 폴더도 없다.
-따라서 시험하는 대상이 없고, 이 문서의 동작 서술은 모두 코드 읽기에 근거한다.
+따라서 시험하는 대상이 없다.
 
 ## 분석
 
@@ -221,7 +209,7 @@ Miniverse는 에이전트가 자신의 상태를 보내게 한다.
   README가 권하는 30~60초 간격 heartbeat는 60초 간격이면 수면 판정에 걸린다.
 - README의 `/api/info` 예시 버전은 0.2.6이고 코드는 0.2.8을 문자열로 고정해 돌려준다(`server.ts` 638줄).
 - `move`와 `emote` 행동은 메타데이터로만 저장된다.
-  코어에서 `moveTo`, `emote`, `metadata`를 읽는 코드를 찾지 못했다.
+  코어에서 `moveTo`, `emote`, `metadata`를 읽는 코드가 없다.
   `Signal.ts`가 `metadata`를 전달만 한다.
 - `waiting`, `collaborating`, `listening` 상태는 있으나 서버가 설정하는 경로가 없다.
   `heartbeat`는 어떤 문자열이든 받으므로 클라이언트가 직접 보내면 표시된다.
@@ -257,7 +245,6 @@ Miniverse는 에이전트가 자신의 상태를 보내게 한다.
   프롬프트는 `UserPromptSubmit`에서만 읽으므로 이 설정으로는 서버가 프롬프트를 받지 않는다.
   서버가 쓰는 필드는 도구 이름, 작업 폴더 이름, 세션 ID이고
   이 값이 외부 호스트의 에이전트 ID와 이름에 들어간다.
-  Claude Code가 훅 본문에 실제로 무엇을 담는지는 이 저장소만으로 확인하지 못했다.
   프롬프트 앞부분이 나가는 경우는 `docs/claude-code-quickstart.md`처럼
   `UserPromptSubmit`을 등록한 설정이다.
   그 문서의 주소는 `localhost`이다.

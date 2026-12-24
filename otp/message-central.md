@@ -84,7 +84,6 @@ WhatsAppNow 가격표는 Meta의 대화 단가라며 마케팅, 유틸리티,
 WhatsApp OTP 페이지는 SMS만 쓸 때보다 인증 비용을 최대 60% 줄인다고 하지만,
 이 표로 보면 한국과 영국에서는 WhatsApp이 싸고,
 미국과 나이지리아에서는 SMS가 싸다.
-VerifyNow의 WhatsApp OTP 단가가 WhatsAppNow 표와 같은지는 확인하지 못했다.
 
 ### 결제와 환불
 

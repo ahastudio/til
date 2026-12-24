@@ -96,7 +96,6 @@ func main() {
 장면 그래프, 엔티티 시스템, 에디터는 없다.
 설치 문서는 환경 확인용으로
 `go run github.com/hajimehoshi/ebiten/v2/examples/rotate@latest`를 제시한다.
-(이 문서를 쓰면서 예제를 직접 실행하지는 않았다.)
 
 단순한 API 뒤에서 성능을 챙기는 장치도 홈페이지가 밝힌다.
 여러 이미지는 내부적으로 하나의 텍스처 아틀라스에 합쳐지고,

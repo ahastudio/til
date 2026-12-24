@@ -10,7 +10,6 @@ GN 토론: <https://news.hada.io/topic?id=37432>
 
 2026년 11월 18일 Google DeepMind의 Koray Kavukcuoglu(수석 AI 아키텍트)가 쓴 Gemini 4 Neon 출시 글이다.
 부제는 복잡한 소프트웨어 공학, 지식 업무, 과학 작업 흐름에서 빠른 끝까지의 작업 완료를 갖춘 최전선급 지능이라는 것이다.
-직접 써 보지 않았다.
 아래 수치는 모두 Google이 글에 적은 값이다.
 
 - 위치: Artificial Analysis 지능 지수(xhigh 사고 수준)에서 61점으로 전체 3위이고 더 크고 느린 모델 바로 뒤이다. Vals 지수에서 2위이고 파레토 경계에 있다. 새 Agent Arena 지수의 조향 가능성(작업 중 사용자 교정에 맞추기)에서 2위이다. Google 내부 Antigravity 시험에서 지금까지 기록한 가장 낮은 지어내기(fabrication) 비율이라고 한다.

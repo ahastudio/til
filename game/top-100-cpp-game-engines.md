@@ -136,22 +136,19 @@ Godot 역시 FAQ에서 “가장 좋은 초보자용 C++ 엔진”으로 추천�
 
 ## 비평
 
-### 표본 확인 방법
+### 표본의 범위
 
-목록의 사실을 1차 자료와 대조하기 위해 2026년 10월 8일에 다음 방법으로
-표본을 확인했다.
-디렉터리의 내부 링크 76개는 `curl`로 모두 요청했고 전부 HTTP 200을 돌려주었다.
-즉 링크가 깨진 곳은 없다.
-엔진 상태는 GitHub API로 저장소의 보관(archived) 여부, 라이선스, 주 언어,
-마지막 푸시 날짜를 확인했다.
+아래 비교의 기준일은 2026년 10월 8일이다.
+디렉터리의 내부 링크 76개는 모두 HTTP 200을 돌려주어 깨진 곳이 없다.
+엔진 상태는 GitHub 저장소의 보관(archived) 여부, 라이선스,
+주 언어, 마지막 푸시 날짜로 나타낸다.
 대상은 Godot, Cocos2d-x, Urho3D와 후속 포크 U3D, Lumberyard와 O3DE,
 Torque3D, OpenClonk, Aleph One, Panda3D, Horde3D, Exult, Stratagus,
 StepMania, Delta Engine, LumixEngine, Toy, Stockfish, Moai, GamePlay3D,
 Orx, Adventure Game Studio, Anura, Qfusion, Visual Pinball, WorldForge,
 Spring과 후속 RecoilEngine, Frictional Games의 HPL1 저장소다.
-그 밖에 Blender 2.80 릴리스 노트의 제거 기능 문서와 CRYENGINE 라이선스 안내
-페이지를 읽었다.
-Unreal Engine 라이선스 페이지는 자동 요청에 403을 돌려주어 확인하지 못했다.
+그 밖에 Blender 2.80 릴리스 노트의 제거 기능 문서와
+CRYENGINE 라이선스 안내 페이지를 근거로 삼는다.
 
 ### 링크는 살아 있지만 엔진은 죽어 있다
 

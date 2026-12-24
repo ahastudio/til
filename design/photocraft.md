@@ -23,7 +23,6 @@ Adobe Photoshop의 오픈소스 클린룸(clean-room) 재구현이다.
 제품군 전체와 첫 반응, 그리고 README가 내세운 기능 목록은
 `design/artcraft-apps.md`가 이미 다뤘고,
 ArtCraft 본체는 `design/artcraft.md`에 있다.
-앱을 빌드하거나 실행하지는 않았고, 테스트 코퍼스도 내려받아 돌려 보지 않았다.
 
 저장소는 2026년 9월 30일에 만들어졌다.
 2026년 10월 10일 GitHub API 기준으로 별 35,317개, 포크 5,048개이고,

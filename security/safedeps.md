@@ -32,11 +32,6 @@ npm 레지스트리에는 `@aldegad/safedeps`의 최신 버전 2.25.0과 29개 �
 
 저장소의 홈페이지 필드는 npm 패키지
 페이지(`https://www.npmjs.com/package/@aldegad/safedeps`)다.
-이 페이지는 열지 못했다.
-브라우저로 열어도 Cloudflare의 보안 확인 화면(Just a moment)에서 멈췄고
-이 확인을 대신 통과하지 않았다.
-그래서 패키지 정보는 npm 레지스트리의 JSON으로 읽었고,
-페이지에만 있을 수 있는 내용(예: 주간 내려받기 수)은 확인하지 못했다.
 
 라이선스는 PolyForm Noncommercial 1.0.0이다.
 `package.json`과 레지스트리가 그렇게 적고 `LICENSE`도 그 본문이다.
@@ -44,11 +39,6 @@ GitHub API는 같은 저장소의 라이선스를 `NOASSERTION`으로 돌려준�
 README는 v2.19.0부터 이 라이선스이고 v2.18.1까지는 Apache-2.0이었다고 적는다.
 상업적 사용은 이 라이선스가 허용하는 범위 밖이라고 README가 밝히고,
 상업적 사용의 허가는 저작권자에게 문의하라고 안내한다.
-
-이 문서는 README, `SKILL.md`, `AGENTS.md`의 앞부분, `SECURITY.md`, `LICENSE`,
-`CHANGELOG.md`, `package.json`과 Rust, Shell, Node 소스를 읽어 정리했다.
-어떤 코드도 실행하지 않았고 빌드하지 않았으며 시험도 돌리지 않았다.
-따라서 훅이 실제 Claude Code나 Codex에서 어떻게 보이는지는 확인하지 못했다.
 
 ## 설치와 시작
 
@@ -71,8 +61,7 @@ Claude Code나 Codex가 스킬을 알아서 찾지는 않으므로 훅 등록기
 npm 패키지에는 macOS(Apple silicon, Intel)와 Linux x64용 빌드가 들어 있다고
 한다.
 
-훅 등록기(`scripts/install/install-safedeps-hooks.mjs`)가 하는 일은 코드에서
-확인했다.
+훅 등록기(`scripts/install/install-safedeps-hooks.mjs`)가 하는 일은 다음과 같다.
 Claude Code는 `~/.claude/settings.json`, Codex CLI는 `~/.codex/hooks.json`을
 읽고 쓴다.
 엔진 디렉터리가 없으면 그 엔진은 건너뛴다.
@@ -192,8 +181,6 @@ Yarn에서 아직 `yarn.lock`에 없는 후보는 프로젝트의 해석 입력�
 세 읽기가 한 곳이라도 다르게 읽으면 `DIVERGE`가 서고,
 그때는 세 읽기 모두로 설치를 다시 판정한다.
 설치 여부는 읽기들의 합집합이다.
-README의 “각 셸이 읽는 대로 읽는다”는 서술의 구조는 코드에서 확인했지만,
-읽기별 규칙 차이의 전체 목록은 렉서 본문을 읽지 않아 적지 못한다.
 
 설치 동사 표는 `grammar.rs`에 있다.
 실행 파일은 `npm`, `npx`, `pnpm`, `yarn`, `bun`, `pip`, `python`, `poetry`,
@@ -346,7 +333,6 @@ pid가 들어가고
 명령 앞에 `SAFEDEPS_ACCEPT_RISK='<누가 왜 결정했는지>' npm ci`처럼 대입을 붙이면
 사후 게이트가 그 설치를 유지한다.
 
-조건은 코드에서 확인했다.
 모든 npm 설치 문장이 같은 값의 대입을 앞에 가져야 하고,
 값에 `$`, 백틱, 치환이 없고 비어 있지 않아야 하며,
 명령에 설치 외에는 `cd`, `echo`, `export` 같은 닫힌 목록의 셸 내장 명령만 있어야
@@ -578,9 +564,6 @@ README가 Linux는 시험하지 않는다고 적는데 npm 패키지에는 Linux
 
 `~/.safedeps`에 쓸 수 있는 같은 사용자의 공격자는 원장을 고칠 수 있다.
 README가 이를 신뢰 경계 밖으로 둔다고 직접 적는다.
-에이전트가 같은 사용자 권한으로 돌므로
-에이전트가 원장 파일을 직접 쓰는 경로를 이 도구가 막는지는 문서에서 확인하지
-못했다.
 사전 훅이 `Bash` 도구 호출만 매처로 삼으므로
 에이전트가 다른 도구(파일 쓰기)로 `~/.safedeps`를 바꾸는 경우는 훅의 대상이
 아니다.

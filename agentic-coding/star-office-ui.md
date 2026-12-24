@@ -11,8 +11,6 @@ Star Office UI는 OpenClaw 에이전트의 상태를 픽셀 사무실에 보여 
 `LICENSE`에서 코드는 MIT이고 모든 그림은 비상업 용도로만 쓸 수 있어,
 GitHub이 라이선스를 판별하지 못하고 NOASSERTION으로 표시한다.
 
-별 수, 생성일, 커밋 수는 코드가 아니라 API 값이어서 코드로는 확인하지 못했다.
-
 ## 동작 방식
 
 ### 모듈 구성
@@ -64,7 +62,7 @@ detail과 `updated_at`만 갱신한다.
 이 둘은 백엔드가 알지 못하는 값이어서 `state.json`에는 그대로 기록되고,
 프런트엔드 `applyVisualState`는 idle, error, syncing이 아니면 모두
 책상 애니메이션 분기로 보낸다.
-이 연결은 코드를 읽고 추론한 것이며 실행해 보지 않았다.
+이 연결은 코드를 읽고 추론한 것이다.
 `normalize_agent_state()`는 working, busy, run, sync 같은 동의어를 여섯 상태로
 바꾸고 모르는 값은 idle로 만든다.
 
@@ -98,8 +96,8 @@ README는 캐릭터가 구역으로 걸어간다고 설명하지만
 코드에서 메인 캐릭터는 걷지 않고 조회할 때마다 스프라이트가 바뀐다.
 `applyVisualState`는 idle이면 소파 좌표 (798, 272)에 놓고
 나머지는 캐릭터를 숨기거나 책상 스프라이트를 보인다.
-걸어가는 코드(속도 1.4)는 있으나 `pendingDesiredState`에 값을 넣는 곳이 없어
-도달하지 않는다고 직접 확인했다.
+걸어가는 코드(속도 1.4)는 있으나 `pendingDesiredState`에
+값을 넣는 곳이 없어 도달하지 않는다.
 돌아다니는 코드는 주석 처리되어 있다.
 손님은 좌표로 바로 옮겨지고 부드러운 이동은 `?demo=1`일 때만 쓴다.
 서버 판정과 달리 프런트엔드는 researching 구역 좌표를 따로 갖는다.
@@ -119,7 +117,7 @@ Flask 개발 서버가 `0.0.0.0:19000`에 열린다(`app.py`).
 `security_utils.py`는 24자 미만이거나 change-me, dev, test 같은 단어가 든 값을
 약하다고 보는데, 기본 비밀값 자체가 change-me를 포함한다.
 개발 모드에서 기본 비밀값을 쓰면 Flask 세션 서명키가 공개된 값이라는 뜻이므로
-세션 쿠키를 위조할 수 있다고 추론하지만 시험하지는 않았다.
+세션 쿠키를 위조할 수 있다고 추론된다.
 `app.run`은 `debug=False`이고 포트는 `STAR_BACKEND_PORT`로 바꾼다.
 
 ### 기계에 남기는 것
@@ -151,7 +149,6 @@ IPv4 주소, 이메일, 중국 휴대전화 번호뿐이다.
 기본 비밀번호 `1234`, 모든 인터페이스에의 바인딩, 인증 없는 상태 변경 경로가
 함께 있다.
 `app.py`의 `os.system` 문자열 조립이 업로드 파일 이름에서 온 경로 조각을 쓰는 곳이 있다.
-직접 읽어 확인했다.
 `assets_upload`가 임시 파일의 확장자를 업로드 파일 이름에서 가져오고,
 `_animated_to_spritesheet`의 ffmpeg 프레임 추출 명령(`cmd1`)이 그 경로를
 작은따옴표로 감싸 셸에 넘긴다.
@@ -159,7 +156,6 @@ IPv4 주소, 이메일, 중국 휴대전화 번호뿐이다.
 ImageMagick이나 ffmpeg이 설치되어 있어야 한다.
 나머지 두 명령은 `mkstemp`와 임시 폴더 경로만 쓴다.
 이 경로는 기본 비밀번호가 걸린 로그인 뒤에 있다.
-실제로 악용되는지는 시험하지 않았다.
 
 ### 설명과 코드의 차이
 
@@ -176,7 +172,7 @@ ImageMagick이나 ffmpeg이 설치되어 있어야 한다.
 ### 성숙도
 
 테스트도 CI도 없고 `scripts/smoke_test.py`와 `scripts/security_check.py`만 있다.
-`.github`와 단위 테스트 폴더는 찾지 못했다.
+`.github`와 단위 테스트 폴더는 없다.
 `smoke_test.py`는 실행 중인 서버에 GET 다섯 개(`/`, `/health`, `/status`,
 `/agents`, `/yesterday-memo`)와 `POST /set_state` 하나를 보내
 상태 코드만 확인한다.

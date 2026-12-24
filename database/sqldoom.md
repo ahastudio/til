@@ -726,7 +726,7 @@ SQLDoom은 이 농담을 데이터베이스의 실행 엔진에 적용하면서 
 `MULTIPLAYER.md`에 남은 래치 경합과 유휴 작업자 문제가 그 증거다.
 
 CedarDB 블로그에 “Introducing DoomBench - Can Your Data Stack Run DOOM?”이라는
-제목의 글이 따로 있다는 점도 이 방향을 보여 준다(이 글의 내용은 읽지 않았다).
+제목의 글이 따로 있다는 점도 이 방향을 보여 준다.
 `sqlite/neural-network-in-sql.md`에서 다룬 SQL 신경망처럼,
 데이터베이스를 범용 계산 엔진으로 밀어붙이는 데모는
 엔진의 약점을 드러내는 시험대 역할을 한다.

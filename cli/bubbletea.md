@@ -157,9 +157,8 @@ go get charm.land/bubbletea/v2@v2.0.10 charm.land/lipgloss/v2@v2.0.6
 go run .
 ```
 
-이 코드는 Go 1.27.1에서 bubbletea v2.0.10, lipgloss v2.0.6으로 빌드했고,
-80x24 크기의 가상 터미널(pty)에서 실행해
-3.01초 만에 종료 코드 0으로 끝나는 것을 확인했다.
+이 코드는 Go 1.27.1, bubbletea v2.0.10, lipgloss v2.0.6 기준이며,
+80x24 크기의 가상 터미널(pty)에서 약 3초 만에 종료 코드 0으로 끝난다.
 화면에는 3초, 2초, 1초, 0초 순서로 문구가 바뀌었다.
 마지막에 0초가 찍히는 것은 `Update`가 `tea.Quit`을 돌려준 직후에도 루프가
 `View`를 한 번 더 그리기 때문이다.

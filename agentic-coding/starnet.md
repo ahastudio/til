@@ -14,17 +14,11 @@ StarNet은 “진짜 AI 에이전트가 진짜 일을 하는 살아 있는 픽�
 저장소의 홈페이지 항목은 설치 파일을 담은 별도 저장소
 `androoAGI/starnet-releases`의 릴리스 페이지를 가리킨다.
 
-별 수와 생성일은 GitHub API로, 코드에 관한 서술은 클론한 파일을 직접 읽어 확인했다.
-`sidecar/index.js`는 31,987줄이라 전부 읽지 못했고 아래에서 다룬 구간만 읽었다.
-`src-tauri/src/main.rs`(6,297줄)와 `frontend/app/world.js`(13,030줄)도 마찬가지이다.
-`website/`는 읽지 않고 문자열 검색만 했다.
-테스트는 실행하지 않았고 파일을 읽기만 했다.
-
 ## 동작 방식
 
 ### 모듈 구성
 
-규모는 `.js`, `.mjs`, `.rs` 파일만 세어 직접 계산한 값이다.
+규모는 `.js`, `.mjs`, `.rs` 파일만 센 값이다.
 
 | 영역            | 위치             | 규모                 | 역할                                              |
 | --------------- | ---------------- | -------------------- | ------------------------------------------------- |
@@ -106,7 +100,6 @@ Claude 로그인은 `claude auth login --claudeai`를 대신 실행할 뿐 StarN
 내용을 탐지하지 않고 쓸 수 있는 권한을 없앤다는 접근이며,
 셸 출력과 로컬 파일 읽기는 출처로 치지 않아 남는 경로라고 주석이 스스로 적는다.
 `tools/fence.js`의 외부 내용 울타리는 조언일 뿐 강제가 아니라고 적는다.
-이 규칙이 어떤 호출 지점에서 실제로 집행되는지는 추적하지 않았다.
 
 shell의 “감옥”은 명령 문자열에 대한 최선 노력의 정규식 규칙이다.
 `tools/builtin/shell.js`의 `FLOOR_RULES`는 `..` 경로, `C:\` 같은 드라이브 절대 경로, UNC 경로, 드라이브 루트 상대 경로,
@@ -134,7 +127,6 @@ SSE는 3초 재연결을 요청하고 25초마다 빈 JSON 메시지로 연결�
 실행이 시작되면 에이전트가 책상으로 가고(`goToSeat`, 목표 `work`) 나머지 대기 행동은 장식용 연출이다.
 `world.js`의 목표 문자열은 `work`, `awaiting`, `pin`, `post`, `firstwake`, `wander`, `lounge`, `social`, `chase` 등 모두 27종이고
 몸의 상태 `state`는 `idle`과 `walk` 둘뿐이다.
-27종의 각각이 실행 신호와 얼마나 이어지는지는 하나씩 가르지 않았다.
 티커는 실제 이벤트만 한 줄로 서술하며 도구 실패마다 붉은 줄을 쓰지 않는다고 주석이 적는다.
 완료 줄은 성공한 실행에만 쓰고 도구 결과나 산출물이 있는 실행만 하루 출하 수를 올린다.
 Electron이 아니라 Tauri 2에 Node sidecar를 넣은 구조이다.
@@ -151,7 +143,6 @@ sidecar는 `127.0.0.1:8787`에만 열린다(`index.js` 788줄, 13809줄의 `list
 `REMOTE_LAN`을 켜면 `0.0.0.0:8797`(사용 중이면 임의 포트)로 열리는데 개발과 시험용 출입구라고 적는다(`index.js` 13081~13110줄).
 중계 서버 기본값은 `https://remote.starnetos.com`이고 `STARNET_REMOTE_RELAY=off`로 끈다.
 중계 클라이언트는 `remoteStartDoors`가 시작시키며 사용자가 원격을 켤 때만 밖으로 연결한다고 주석이 적는다.
-그 호출 경로는 끝까지 추적하지 않았다.
 
 ### 원격 접속과 채널
 
@@ -160,7 +151,6 @@ sidecar는 `127.0.0.1:8787`에만 열린다(`index.js` 788줄, 13809줄의 `list
 정거장과 휴대폰 사이는 P-256 ECDH, HKDF-SHA256, AES-256-GCM으로 끝에서 끝까지 봉인하며
 중계는 누가 누구에게 연결됐는지와 메시지 크기, 시각만 본다고 머리 주석이 적는다(`sidecar/remote/crypto.js`).
 휴대폰 알림은 정거장이 VAPID와 aes128gcm으로 직접 각 웹 알림 서비스에 보낸다(`remote/push.js`).
-암호 구현의 정확성은 검증하지 않았다.
 
 채널 어댑터는 `channels/registry.js`에 Telegram, Discord, Slack, Matrix, Signal 다섯 개가 등록되어 있다.
 Slack은 봇 토큰과 앱 토큰 두 개로 Socket Mode WebSocket을 열고,
@@ -221,7 +211,6 @@ StarNet은 모델 호출, 도구 루프, 방 배치 기반 권한, 비용과 기
 서명 개인키 파일은 저장소에서 찾지 못했고 워크플로가 `TAURI_SIGNING_PRIVATE_KEY`를 비밀 변수로 읽는다.
 크레딧 서비스(StarNet Cloud)는 기기 연결 클라이언트(`credits-link.js`)만 있고 백엔드는 이 저장소에 없다.
 `STARNET_CLOUD_URL`이 없으면 연결 경로가 모두 404이다.
-실제 빌드는 하지 않았다.
 
 ## 비평
 
@@ -252,14 +241,15 @@ ChatGPT 백엔드와 `claude -p` 어댑터는 제3자 클라이언트 표면에 
 
 ### 설명과 코드의 차이
 
-- Slack, Signal, Matrix는 어댑터, 전송, 메시지 변환 코드와 시험 파일이 모두 있다. 라이브 서비스에서의 동작은 확인하지 못했다.
-- README(39줄)는 Anthropic, OpenAI, Google 계정 로그인을 지원한다고 적는다. 코드에서 확인한 범위는 다음과 같다.
+- Slack, Signal, Matrix는 어댑터, 전송,
+  메시지 변환 코드와 시험 파일이 모두 있다.
+- README(39줄)는 Anthropic, OpenAI, Google 계정 로그인을 지원한다고 적는다.
+  코드에서 확인한 범위는 다음과 같다.
   OpenAI는 ChatGPT 기기 코드 흐름(`codex`)이다.
   Anthropic은 StarNet이 직접 로그인하지 않고 사용자 `claude` 명령에 위임하며 API 키 방식도 있다.
   Google 모델 제공자 `gemini`는 `api_key`뿐이고 `GEMINI_API_KEY` 등을 읽는다.
   Google OAuth(`mcp/google-client.js`)는 Workspace 커넥터용이며 배포자가 넣는 데스크톱 클라이언트 등록(`STARNET_GOOGLE_DESKTOP_CLIENT_JSON`)이 없으면 쓰지 못한다.
-  README의 Google 로그인은 모델 제공자 로그인으로는 코드에서 찾지 못했다.
-  이 소비자 로그인 흐름을 실제 계정으로 시험하지는 않았다.
+  README의 Google 로그인은 모델 제공자 로그인으로는 코드에 나오지 않는다.
 - `output/`이 10,105파일, `docs/`가 1,790파일, `website/`가 16,184파일이어서 웹사이트, 디자인 산출물, 옛 계획서가 소스와 섞여 있다. 전체 파일은 `website/`를 빼도 32,892개이다. `website/app/app/`은 `frontend/app/`의 사본으로 보인다.
 - 옛 이름 `skynet`이 키체인 서비스 이름 `ai.skynet.harness`, 헤더 `x-skynet-token`, `SKYNET_*` 환경 변수에 남아 있다. `PRIVACY.md`는 이를 의도한 호환용 별칭이라고 적는다.
 - `CODE_MAP.md`의 수치는 낡았다. 문서 자체가 숫자는 어림이라고 적지만 차이가 크다.

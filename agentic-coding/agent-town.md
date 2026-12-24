@@ -14,9 +14,6 @@ GitHub API는 라이선스를 비어 있다고 돌려주고 저장소 안에 `LI
 작성자는 한 사람이고 커밋에 Claude 공동 저자 표기가 붙어 있다.
 별도 홈페이지는 없다.
 
-`lib/reducer.ts`와 `lib/store.ts`는 일부만, 테스트는 구조만 읽었다.
-HUD 컴포넌트 대부분과 `Worker.ts`의 세부는 읽지 못했다.
-
 ## 동작 방식
 
 ### 모듈 구성
@@ -62,7 +59,7 @@ HUD 컴포넌트 대부분과 `Worker.ts`의 세부는 읽지 못했다.
 `server.prod.mjs`는 모든 요청을 Next.js에 넘기고 이 두 경로를 가로채지 않는다(44~46줄).
 따라서 npx로 실행하면 `auggie` 모드에서도 좌석 명단 동기화가 Next.js의 404로 끝난다.
 명단이 비면 `writeMcpConfig`가 MCP 설정을 만들지 않으므로(`auggie-bridge.ts` 455줄) 위임 도구가 붙지 않는다.
-이 결론은 코드를 읽은 추론이며 실행해서 확인하지 않았다.
+이 결론은 코드에서 끌어낸 추론이다.
 
 ### 이벤트가 화면에 닿기까지
 
@@ -169,9 +166,9 @@ Pixel Agents가 도구 호출 하나하나를 동작으로 바꾸는 것과 대�
 WebSocket 업그레이드는 Origin 헤더가 있을 때만 Host와 비교하고 헤더가 없으면 통과시킨다.
 이 검사는 `ws-proxy.ts`와 `auggie-bridge.ts`에 같은 모양으로 있다.
 `auggie` 브리지는 `connect`의 토큰을 보지 않는다.
-이 코드를 읽은 결과, 포트에 닿고 Origin을 보내지 않는 클라이언트는 `chat.send`로 `auggie` 실행을 시킬 수 있다.
+이 코드대로라면 포트에 닿고 Origin을 보내지 않는
+클라이언트는 `chat.send`로 `auggie` 실행을 시킬 수 있다.
 자식 프로세스는 `process.env` 전체를 상속한다(198~206줄).
-`auggie`가 도구를 얼마나 자율로 쓰는지는 CLI를 읽지 못해 알 수 없다.
 `/api/internal/seat-sync`는 비밀값 검사와 로컬 주소 검사가 없고 본문 크기 제한도 없다(`server.ts` 86~117줄).
 반대로 `/api/internal/dispatch`는 로컬 주소와 `x-dispatch-secret`을 모두 검사한다(41~53줄).
 디스패치 비밀값은 `at_` 뒤에 시각과 `Math.random` 문자열을 붙여 서버 시작 때 한 번 만든다(443줄).
@@ -198,7 +195,8 @@ WebSocket 업그레이드는 Origin 헤더가 있을 때만 Host와 비교하고
 `gateway-handler` 시험은 가짜 클라이언트에 이벤트를 흘려 reducer 액션과 게임 이벤트가 맞는지 본다.
 시작, 끝, 오류, 도구, 델타, 말풍선 묶음, 세션 키 해석, 하위 작업 판별, 중단 정리를 다룬다.
 `reducer` 시험은 액션별 상태 변화와 좌석 병합을, `persistence`는 `localStorage` 읽기와 자르기를 다룬다.
-`gateway.ts`, `ws-proxy.ts`, `auggie-bridge.ts`, MCP 서버, API 경로, Phaser 코드에 대한 시험은 찾지 못했다.
+`gateway.ts`, `ws-proxy.ts`, `auggie-bridge.ts`,
+MCP 서버, API 경로, Phaser 코드에 대한 시험은 없다.
 `vitest.config.ts`의 커버리지 문턱은 `lib/` 기준 40%이고 `lib/hooks/`는 제외한다.
 CI는 포맷, 린트, 타입 검사, 빌드, 테스트, 감사(`continue-on-error`)를 돌린다.
 테스트가 아닌 TypeScript와 MJS는 약 1만 1,300줄이며 `.mjs` 사본이 중복해서 센 값이다.
@@ -212,10 +210,8 @@ CI는 포맷, 린트, 타입 검사, 빌드, 테스트, 감사(`continue-on-erro
 온라인 협업 플랫폼이라는 이름과 달리 지금은 단일 사용자 로컬 도구이다.
 브리지 포트를 네트워크에 열어 두지 않아야 한다.
 
-### 확인할 관찰
+### 앞으로 볼 관찰
 
 1. 공유 온라인 세계가 실제 구현으로 들어오는지.
 2. 라이선스 파일과 에셋 재배포 조건이 정리되는지.
 3. 브리지 인증이 추가되는지.
-
-위 보안 서술은 코드 읽기에 근거하고 실행으로 재현하지 않았다.

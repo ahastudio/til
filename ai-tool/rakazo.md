@@ -90,8 +90,6 @@ Docker 샌드박스에는 전용 토큰(`SANDBOX_SUPERVISOR_TOKEN`)이 따로 �
 OAuth로 한 달 썼다는 평, Expo 설정을 안내받았다는 평이다.
 선별 기준이 없고 모두 호의적이며, 비교 대상인 Hermes와의 우열은 다른 자료로
 확인해야 한다.
-이 저장소의 `ai-tool/hermes-agent.md`가 다룬 Hermes Agent와 직접 비교한 자료는
-이번에 보지 못했다.
 
 ### 구독을 연결하는 방식은 약관 위험을 사용자에게 넘긴다
 
