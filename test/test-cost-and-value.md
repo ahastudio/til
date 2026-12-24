@@ -285,7 +285,7 @@ Shoulda 예시가 이 문제를 그대로 보여 준다.
 
 ## 참고
 
-- 관련 문서: [테스트 피라미드](test-pyramid.md), [테스트가 새로운 진입 장벽이다](tests-are-the-new-moat.md), [테스트 케이스 축소](test-case-reducers.md), [리뷰 비율이 깨졌다](../code-review/review-ratio-broken.md)
+- 관련 문서: [테스트 피라미드](test-pyramid.md), [오픈소스의 테스트 비공개 전략](tests-are-the-new-moat.md), [테스트 케이스 축소](test-case-reducers.md), [리뷰 비율이 깨졌다](../code-review/review-ratio-broken.md)
 - 저자는 같은 제목으로 GOTO 2018에서 발표도 했다: <https://news.ycombinator.com/item?id=24751123> (1점, 댓글 없음)
 - Hacker News와 Lobste.rs 모두 이 글에 대한 토론이 형성되지 않아 커뮤니티 반응은 반영하지 않았다.
 

@@ -817,7 +817,7 @@ Gilded Rose Kata가 2013년경 GitHub에 공개되고 2018년 기준 800개 이�
 
 ## 관련 문서
 
-- [Tests Are The New Moat](../test/tests-are-the-new-moat.md)
+- [오픈소스의 테스트 비공개 전략](../test/tests-are-the-new-moat.md)
 - [Test Pyramid](../test/test-pyramid.md)
 
 ## 참고

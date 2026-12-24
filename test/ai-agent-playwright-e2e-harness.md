@@ -11,7 +11,7 @@ YouTube: [AI 에이전트를 위한 Playwright E2E 테스트 하네스 구축하
 - [Harness Engineering 종합 가이드](../agentic-coding/harness-engineering.md)
 - [장기 실행 앱의 하네스 설계](../agentic-coding/harness-design-long-running-apps.md)
 - [Playwright](playwright.md)
-- [테스트는 새로운 해자](tests-are-the-new-moat.md)
+- [오픈소스의 테스트 비공개 전략](tests-are-the-new-moat.md)
 
 ## 요약
 
