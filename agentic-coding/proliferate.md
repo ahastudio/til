@@ -216,7 +216,7 @@ README는 다운로드 버튼에 "Download for macOS"라고만 적는다.
 
 그런데 실제로는 그렇지 않다.
 Show HN 스레드에서 shukantpal이 "윈도우 exe에 코드 서명을 해 달라"고 요청했고,
-메인테이너 pablo24602는 진행 중이라며 그동안의 나쁜 윈도우 경험을 사과했다.[^shukantpal]
+메인테이너 pablo24602는 진행 중이라며 그동안의 나쁜 윈도우 경험을 사과했다.[^shukantpal][^pablo-windows]
 즉 윈도우 빌드는 존재하되 서명되지 않은 상태이고,
 README는 그 사실을 아예 적지 않는다.
 모바일도 마찬가지다 — pablo24602는 모바일 접근이 아직 1급 기능이 아니며
@@ -384,3 +384,13 @@ Proliferate가 만들 수 있는 자기 추상의 후보는 “작업(task)”�
 README가 이 개념을 기능 목록의 한 줄로만 두고
 제품의 중심 개념으로 내세우지 않은 것이,
 지금 시점에서 이 프로젝트가 자기 위치를 어떻게 보고 있는지를 보여준다.
+
+---
+
+[^kgrax01]: <https://news.ycombinator.com/item?id=49391574>
+
+[^shukantpal]: <https://news.ycombinator.com/item?id=49391376>
+
+[^pablo-mobile]: <https://news.ycombinator.com/item?id=49392276>
+
+[^pablo-windows]: <https://news.ycombinator.com/item?id=49391682>

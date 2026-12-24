@@ -282,3 +282,39 @@ mchusma가 자기 결론으로 적은 것이 정확히 그 방향인데, 별도�
 그리고 그 준비는 문서화된 작업 방식이며, 어느 단계에서 모델을 썼고 무엇을 사람이 판단했는지를 밝힐 수 있는 상태다.
 공개 저장소의 커밋 이력과 초안 보존과 작업 노트가 그 역할을 하며, 이것들은 표시 체계와 무관하게 이미 존재하는 장치다.
 곧 이 문서가 촉발한 변화에 대응하는 가장 확실한 방법은 새 도구를 사는 것이 아니라 자기 과정을 남기는 오래된 습관이다.
+
+---
+
+[^COAGULOPATH]: <https://news.ycombinator.com/item?id=49253371>
+
+[^Dilettante_]: <https://news.ycombinator.com/item?id=49255085>
+
+[^JohnKemeny]: <https://news.ycombinator.com/item?id=49255555>
+
+[^VCFundedGenYer]: <https://news.ycombinator.com/item?id=49257644>
+
+[^akersten]: <https://news.ycombinator.com/item?id=49257127>
+
+[^benrow]: <https://news.ycombinator.com/item?id=49250761>
+
+[^dragonwriter]: <https://news.ycombinator.com/item?id=49262896>
+
+[^ethin]: <https://news.ycombinator.com/item?id=49250765>
+
+[^m-chrzan]: <https://news.ycombinator.com/item?id=49250930>
+
+[^mchusma]: <https://news.ycombinator.com/item?id=49257983>
+
+[^pshirshov]: <https://news.ycombinator.com/item?id=49256012>
+
+[^sfink]: <https://news.ycombinator.com/item?id=49260091>
+
+[^simonw]: <https://news.ycombinator.com/item?id=49250569>
+
+[^whack]: <https://news.ycombinator.com/item?id=49259508>
+
+[^wrsh07]: <https://news.ycombinator.com/item?id=49257743>
+
+[^bediger4000]: <https://lobste.rs/s/t8du5r/how_claude_marks_ai_generated_content#c_cdhvhf>
+
+[^gkoos]: <https://lobste.rs/s/t8du5r/how_claude_marks_ai_generated_content#c_4kde2l>

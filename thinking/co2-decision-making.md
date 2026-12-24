@@ -227,3 +227,9 @@ Aranet4 같은 개인용 CO2 측정기가 소비자 가격으로 구매 가능�
 “저 사람은 집중력이 부족하다”는 설명이 “저 공간의 CO2가 높다”로 대체될 때, 성과의
 책임 소재가 사람에서 환경 설계로 이동한다.
 이것은 단순한 기술적 진보가 아니라 조직의 책임 범위와 관리의 대상을 바꾸는 변화다.
+
+---
+
+[^josephg]: <https://news.ycombinator.com/item?id=48785162>
+
+[^sarchertech]: <https://news.ycombinator.com/item?id=48787625>
