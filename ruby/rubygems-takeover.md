@@ -281,16 +281,16 @@ GitHub 조직 구성원 자격, rubygems.org 이메일 계정, bundler와 rubyge
 
 ---
 
-[^hn-makeitdouble]: HN 사용자 `makeitdouble`: “A 'boycott' assumes voiced opinions, and I don't think we have anything public about why Sidekiq stopped sponsoring. We assume it's linked to DHH because he's an asshole, but that's just our own theories.”
+[^hn-makeitdouble]: <https://news.ycombinator.com/item?id=45354140>
 
-[^hn-charcircuit]: HN 사용자 `charcircuit`: “Owning a source code project doesn't entitle you to admin in the github organization it belongs to, so I don't get why this article keeps hammering that point. Ownership of rubygems doesn't matter as all that's changing is members of a github organization.”
+[^hn-charcircuit]: <https://news.ycombinator.com/item?id=45349248>
 
-[^hn-softwaredoug]: HN 사용자 `softwaredoug`: “I don't quite get how this happened? Ruby Central can't just reach into my GitHub and declare they own something. Was it under the Ruby central account? Or an org account that decided they 'own' the repo?”
+[^hn-softwaredoug]: <https://news.ycombinator.com/item?id=45348930>
 
-[^hn-throwaway]: HN 사용자 `throwaway346434`: “It is murkier as the involvement of some of the original creators in Ruby Central is there, so there are claims to being the original copyright holder applicable to some areas by a very small number of individuals.”
+[^hn-throwaway]: <https://news.ycombinator.com/item?id=45361335>
 
-[^hn-evolve2k]: HN 사용자 `evolve2k`: “It would seem that HSBT being a maintainer owner AND shopify employee faced a significant conflict of interest... to assume that HSBT themselves were directed by their employer to add Marty as an owner.”
+[^hn-evolve2k]: <https://news.ycombinator.com/item?id=45352145>
 
-[^hn-byroot]: HN 사용자 `byroot`(Jean Boussier)가 위 댓글을 정정했다: “hsbt (no caps) isn't a Shopify employee. He's one of the most active Japanese Ruby core committer, employed by ANPAD, and also part time contractor for Ruby Central, and one of the most active committers to rubygems/bundler.”
+[^hn-byroot]: HN 사용자 `byroot`(Jean Boussier)가 위 댓글을 정정했다: “hsbt (no caps) isn't a Shopify employee. He's one of the most active Japanese Ruby core committer, employed by ANPAD, and also part time contractor for Ruby Central, and one of the most active committers to rubygems/bundler.” <https://news.ycombinator.com/item?id=45352625>
 
-[^hn-evolve2k2]: HN 사용자 `evolve2k`: “For the affected ruby gems core team to strike up a sponsorship agreement and launch a forked ruby gems service. For developers who agree that the original team was treated terribly, it's a one line code change at the top of our Gemfiles to get behind a new gem repository.”
+[^hn-evolve2k2]: <https://news.ycombinator.com/item?id=45352250>

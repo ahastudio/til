@@ -412,22 +412,20 @@ Hanakai는 이미 그 경로를 갖고 있다.
 문제의 원인이 프레임워크가 아니라 수천 명의 개발자가 10년 넘게 만들어 낸 결과였다는 진술은, 프레임워크 선택보다 인력 규모가 지배 변수라는 뜻이다.
 그렇다면 아키텍처 개선으로 해결하겠다는 접근 자체가 잘못된 층위를 겨냥한 것일 수 있으며, 이 페이지는 그 가능성을 검토하지 않는다.
 
-- 이 페이지 자체에 대한 HN이나 Lobste.rs 스레드는 없다. 반응은 Hanami 3.0 발표문에 대한 스레드에서 가져왔다. HN <https://news.ycombinator.com/item?id=48750527> (102점, 30개 댓글), Lobste.rs <https://lobste.rs/s/vyosfg/hanami_3_0_full_bloom> (20점, 3개 댓글). Hanakai 홈페이지 자체도 제출됐으나 4점, 댓글 0개였다.
-- HN 스레드에는 Hanami 코어 팀원 `cllns_ruby`가 참여해 대부분의 비판에 직접 답했다.
-- GeekNews에서 Hanami에 대한 스레드는 찾지 못했다.
+HN 토론에는 Hanami 코어 팀원 `cllns_ruby`가 참여해 대부분의 비판에 직접 답했다.
 - 관련 문서: [Amiko는 미덕 과시일 뿐이며 Hanami로 가야 한다](../rails/amiko-or-hanami.md), [Rails는 완성되었으므로 소수 인원으로 포크할 수 있다](../rails/amiko.md), [Matz가 좋은 사람인지는 중요하지 않다](minaswan.md), [RubyGems와 Bundler 저장소 소유권을 Ruby 코어 팀이 맡는다](rubygems-transition.md), [Rails 20년의 이야기](../rails/documentary.md)
 
 ---
 
-[^hn-paozac]: HN 사용자 `paozac`: “I'm happy someone's challenging the Rails almost-monoculture in the Ruby ecosystem, but Hanami doesn't seem to bring much to the table. Is there anything in this release that Rails hasn't had for years?”
-[^hn-pclowes]: HN 사용자 `pclowes`: “I have loosely followed Hanami for years but never used it or heard of it used in a large codebase. I still don't quite understand what it does all that differently from Rails?... you don't _have_ to write bad code in rails just because a lot of others have... I would say the driver behind those migrations wasn't so much the framework as the extreme flexibility of the code and what that produces with thousands of developers over 10+ years. I don't see how any architecture of Hanami prevents that.”
-[^hn-cllns]: HN 사용자 `cllns_ruby`(Hanami 코어 팀원): “We re-did our homepage recently, and we should make these things clearer. They're legitimate concerns and questions. We agree you don't have to write bad code in Rails, and we don't pretend that we can prevent bad code in Hanami... Really what we're doing is building an *option* for building Ruby apps that may speak better to some people. If you're completely happy with Rails then there's no reason to change... it's completely modular: you can pull parts of Hanami into a Rails app. The most popular one people pull into Rails apps is dry-validation”
-[^hn-poszlem]: HN 사용자 `poszlem`: “I've used Hanami in exactly one production codebase (but it was a huge one)... that app was hands down one of the messiest, most overengineered pile of hot garbage I've ever laid eyes on, and I can't shake the feeling that at least SOME of the blame lands on the framework itself, for nudging you toward a design where you drown in an explosion of tiny classes that do nothing but hide the actual behaviour from you.”
-[^hn-shoqr]: HN 사용자 `shoqr`: “I had the complete opposite experience... we had a client with a Hanami app (version 1). It was one of the best-engineered apps I've worked on - much better than 90% of the Rails apps we were working with at the time.”
-[^hn-desmond]: HN 사용자 `itsdesmond`: “What Hanami brings is an intentional and well-reasoned architecture that supports building maintainable applications. It has taste.”
-[^hn-choi]: HN 사용자 `choilive`: “That statement means nothing. You could say the exact same thing about Rails and have an equally defensible position. What about its architecture makes it better?” 이후 `throwatdem12311`이 “'Nuh uh' Isn't a good rebuttal.”이라고 덧붙였다.
-[^hn-whiskey]: HN 사용자 `xswhiskey`: “It'd be nice to see some benchmarks to compare the before vs after on the perf gains in the Faster by default heading.”
-[^hn-cllns-bench]: HN 사용자 `cllns_ruby`: “I did most of this work and I wanted to add before-and-after benchmarking but I got busy.” RealWorld 프로젝트 구현을 공개한 뒤 Rails 구현과 비교하겠다고 밝혔다.
-[^hn-dima]: HN 사용자 `swe_dima`: “many years ago when Hanami was just getting popular I remember doing benchmarks against Rails when it comes to SQL and was unpleasantly surprised when Rails' ActiveRecord ended up being much faster, despite 'speed' being advertised as one of the advantages”
-[^hn-nine]: HN 사용자 `nine_k`: “Is this still the case? I was able to find only one fresh comparison, and in it they show approximate parity, with Hanami being slightly faster.”
-[^lob-puerco]: Lobste.rs 사용자 `PuercoPop`: “One thing I dislike from both is that they push you to use Modules for namespacing, which combined with Zeitwerk (or another autoloader) is a footgun. Ruby doesn't really have namespaces, its better to embrace the Suffix (or Prefix) convention that Rails follows IMHO.” 이후 “Because it is possible to break code you didn't touch (in other files) by introducing a new constant. Action at a distance bugs are one of the hardest to debug.”라며 `Lobsters::User` 예시로 로드 순서 의존 문제를 설명했다. 같은 글에서 엔드포인트당 클래스 하나, 매개변수 검증, 명시적 뷰 노출을 Rails보다 나은 점으로 꼽았다.
+[^hn-paozac]: <https://news.ycombinator.com/item?id=48751319>
+[^hn-pclowes]: <https://news.ycombinator.com/item?id=48752464>
+[^hn-cllns]: HN 사용자 `cllns_ruby`(Hanami 코어 팀원): “We re-did our homepage recently, and we should make these things clearer. They're legitimate concerns and questions. We agree you don't have to write bad code in Rails, and we don't pretend that we can prevent bad code in Hanami... Really what we're doing is building an *option* for building Ruby apps that may speak better to some people. If you're completely happy with Rails then there's no reason to change... it's completely modular: you can pull parts of Hanami into a Rails app. The most popular one people pull into Rails apps is dry-validation” <https://news.ycombinator.com/item?id=48753723>
+[^hn-poszlem]: <https://news.ycombinator.com/item?id=48754389>
+[^hn-shoqr]: <https://news.ycombinator.com/item?id=48783485>
+[^hn-desmond]: <https://news.ycombinator.com/item?id=48751379>
+[^hn-choi]: <https://news.ycombinator.com/item?id=48752744>
+[^hn-whiskey]: <https://news.ycombinator.com/item?id=48751315>
+[^hn-cllns-bench]: HN 사용자 `cllns_ruby`: “I did most of this work and I wanted to add before-and-after benchmarking but I got busy.” RealWorld 프로젝트 구현을 공개한 뒤 Rails 구현과 비교하겠다고 밝혔다. <https://news.ycombinator.com/item?id=48753755>
+[^hn-dima]: <https://news.ycombinator.com/item?id=48752610>
+[^hn-nine]: <https://news.ycombinator.com/item?id=48754553>
+[^lob-puerco]: Lobste.rs 사용자 `PuercoPop`: “One thing I dislike from both is that they push you to use Modules for namespacing, which combined with Zeitwerk (or another autoloader) is a footgun. Ruby doesn't really have namespaces, its better to embrace the Suffix (or Prefix) convention that Rails follows IMHO.” 이후 “Because it is possible to break code you didn't touch (in other files) by introducing a new constant. Action at a distance bugs are one of the hardest to debug.”라며 `Lobsters::User` 예시로 로드 순서 의존 문제를 설명했다. 같은 글에서 엔드포인트당 클래스 하나, 매개변수 검증, 명시적 뷰 노출을 Rails보다 나은 점으로 꼽았다. <https://lobste.rs/s/vyosfg/hanami_3_0_full_bloom#c_crr7ll>

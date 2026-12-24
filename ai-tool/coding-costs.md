@@ -448,29 +448,29 @@ HN에서 이 함의를 읽은 독자가 있다.
 
 ---
 
-[^hn-terretta]: HN 사용자 `Terretta`(Databricks 제품을 10년 넘게 도입해 왔다고 스스로 밝힘): “this type of post needs to be read with product marketing context in mind.” 라우팅이 가장 중요하다는 반응에 대해 자동 라우팅이 그들이 찾은 가장 큰 토큰 비용 항목을 무너뜨린다는 연구를 언급하며 “curiously not shown in their opening graphic”이라고 적었다.
+[^hn-terretta]: HN 사용자 `Terretta`(Databricks 제품을 10년 넘게 도입해 왔다고 스스로 밝힘): “this type of post needs to be read with product marketing context in mind.” 라우팅이 가장 중요하다는 반응에 대해 자동 라우팅이 그들이 찾은 가장 큰 토큰 비용 항목을 무너뜨린다는 연구를 언급하며 “curiously not shown in their opening graphic”이라고 적었다. <https://news.ycombinator.com/item?id=49221247>
 
-[^hn-wxw]: HN 사용자 `wxw`: “I think the more interesting lever is the fourth they mention: token efficiency... Look at your sessions. Look at how much time and context is being spent on, say, a web search returning dozens of results when one good single-pager doc would've been better.”
+[^hn-wxw]: <https://news.ycombinator.com/item?id=49215375>
 
-[^hn-tosh]: HN 사용자 `tosh`: “Using harnesses that are 'less chatty'... agree, this works, undervalued!” 컨텍스트 창을 아끼는 최소주의 에이전트로 `pi`와 `smol`을 든다.
+[^hn-tosh]: HN 사용자 `tosh`: “Using harnesses that are 'less chatty'... agree, this works, undervalued!” 컨텍스트 창을 아끼는 최소주의 에이전트로 `pi`와 `smol`을 든다. <https://news.ycombinator.com/item?id=49221496>
 
-[^hn-desbo]: HN 사용자 `desbo`: “Of course it has. But is that a good enough measure of value? What about the business and customer outcomes from all the extra lines of code and closed JIRA tickets? Was it worth it?”
+[^hn-desbo]: <https://news.ycombinator.com/item?id=49223815>
 
-[^hn-thelastgallon]: HN 사용자 `thelastgallon`: “But the question remains, AI hasn't shown any explosion in growth/revenue for most companies. The effects seem muted.”
+[^hn-thelastgallon]: <https://news.ycombinator.com/item?id=49218447>
 
-[^hn-williamstein]: HN 사용자 `williamstein`: “As it is, everybody has access to AI, so extensive use of AI should just result in keeping up with the competition. The ROI to spending on AI is 'not dying'.”
+[^hn-williamstein]: <https://news.ycombinator.com/item?id=49218991>
 
-[^hn-pwendell]: 저자 중 한 사람인 HN 사용자 `pwendell`: “We built evals on our own codebase and shared some information about that to allow other companies to replicate. We found our own evals correlated loosely with public generic SWE benchmarks. In large user populations like at Databricks I think the ultimate answer will come from experimentation instead of offline evals.”
+[^hn-pwendell]: <https://news.ycombinator.com/item?id=49216305>
 
-[^hn-ankitmathur]: Databricks의 HN 사용자 `ankitmathur`: “the router takes in the task description and infers what models and harnesses are available and makes a recommendation up-front... it's only changed halfway through if there's a major delta in complexity from the initial judgment. Therefore, most of the time the cache is maintained just as it would be before.”
+[^hn-ankitmathur]: Databricks의 HN 사용자 `ankitmathur`: “the router takes in the task description and infers what models and harnesses are available and makes a recommendation up-front... it's only changed halfway through if there's a major delta in complexity from the initial judgment. Therefore, most of the time the cache is maintained just as it would be before.” <https://news.ycombinator.com/item?id=49228558>
 
-[^hn-jgilias]: HN 사용자 `jgilias`: “I can easily cut my individual AI spend by 50% at least. But I won't, until someone tells me to.” 이유로 이미 생각할 것이 많다는 점, 모델을 낮췄다가 일정이 밀리면 자신이 책임진다는 점, 그리고 왜 자기가 비용을 고민하고 느려질 위험을 감수해야 하느냐는 점을 든다.
+[^hn-jgilias]: HN 사용자 `jgilias`: “I can easily cut my individual AI spend by 50% at least. But I won't, until someone tells me to.” 이유로 이미 생각할 것이 많다는 점, 모델을 낮췄다가 일정이 밀리면 자신이 책임진다는 점, 그리고 왜 자기가 비용을 고민하고 느려질 위험을 감수해야 하느냐는 점을 든다. <https://news.ycombinator.com/item?id=49220599>
 
-[^hn-bisonbear]: HN 사용자 `bisonbear`: “This approach seems fundamentally predicated on being able to evaluate coding agents on your own code by having domain specific evals... Without the insight into agent performance, any changes like this feel like a gamble to save $$ at the cost of developer productivity.”
+[^hn-bisonbear]: <https://news.ycombinator.com/item?id=49215350>
 
-[^hn-notduckrabbit]: HN 사용자 `notduckrabbit`: “it's still alpha at present... the agent broke after the next update... Subjectively I also noticed individual models seemed to be performing somewhat worse when wrapped in the platform's framework, presumably due to the extra context introduced (token use was measurably higher).”
+[^hn-notduckrabbit]: <https://news.ycombinator.com/item?id=49215674>
 
-[^hn-dgellow]: HN 사용자 `dgellow`: “What I take from this is that models are already commoditized, and it's pretty clear nobody has a moat: routing for the models, they can be swapped whenever new models are released, AI labs will have to continue to run on the treadmill non stop or be replaced. Long term I cannot imagine that business will be high margin.”
+[^hn-dgellow]: <https://news.ycombinator.com/item?id=49217052>
 
 [^hn-ianmarcinkowski]: <https://news.ycombinator.com/item?id=49221290>
 [^hn-chis]: <https://news.ycombinator.com/item?id=49216037>

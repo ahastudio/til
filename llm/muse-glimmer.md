@@ -295,28 +295,28 @@ HN에서 데이터셋과 미세 조정 방법과 실행 가능한 코드까지 �
 
 ---
 
-[^hn-manfred]: HN 사용자 `Manfrednotfunny`: “Its not just that you send a sentence to an API endpoint, you always send EVERYTHING to that agent as a context. You want to analyse your spending history? You now send everything to someone.”
+[^hn-manfred]: <https://news.ycombinator.com/item?id=49242197>
 
-[^hn-brandon]: HN 사용자 `brandon272`: “Privacy. Security. Not bulk uploading your trade secrets and intellectual property to Sam and Dario's servers.”
+[^hn-brandon]: <https://news.ycombinator.com/item?id=49243976>
 
-[^hn-imtdb]: HN 사용자 `IMTDb`: “Deepseek flash is open weight, this means we can download and run that model without any connection to deepseek, no data/tokens/usage data ever reaches them. They cannot make us their product.”
+[^hn-imtdb]: <https://news.ycombinator.com/item?id=49242210>
 
-[^hn-ignoramous]: HN 사용자 `ignoramous`가 “Meta did not abandon opensource”라는 반응에 “Open weights*”라고 정정했다.
+[^hn-ignoramous]: HN 사용자 `ignoramous`가 “Meta did not abandon opensource”라는 반응에 “Open weights*”라고 정정했다. <https://news.ycombinator.com/item?id=49242301>
 
-[^hn-cmrdporcupine]: HN 사용자 `cmrdporcupine`: “It's a dense model, not MoE... At 273 GB/s, that gives a bandwidth-only ceiling of about 14.5 tok/s; actual performance would be lower.” 이후 같은 사용자가 “I'm getting ~33tok/sec w/ dflash on it, even bursts up to 60tok/sec”라고 정정했다.
+[^hn-cmrdporcupine]: HN 사용자 `cmrdporcupine`: “It's a dense model, not MoE... At 273 GB/s, that gives a bandwidth-only ceiling of about 14.5 tok/s; actual performance would be lower.” 이후 같은 사용자가 “I'm getting ~33tok/sec w/ dflash on it, even bursts up to 60tok/sec”라고 정정했다. <https://news.ycombinator.com/item?id=49242179> <https://news.ycombinator.com/item?id=49243915>
 
-[^hn-apple]: HN 사용자 `delicious_apple`: “I am running it on a single RTX 3090 (24GB VRAM)... It uses an order of magnitude less VRAM at longer contexts which is a huge advantage over Qwen 3.6 27B”
+[^hn-apple]: <https://news.ycombinator.com/item?id=49246862>
 
-[^hn-pupe]: HN 사용자 `pu_pe`: “Based on the benchmarks, it seems that Muse Glimmer barely edges out against Qwen3.6 27B, except for tool-calling skills (MCP, etc.).”
+[^hn-pupe]: <https://news.ycombinator.com/item?id=49242289>
 
-[^hn-lostmsu]: HN 사용자 `lostmsu`: “We know short context knowledge stuff does not regress with quantization. But I expect agentic intelligence to suffer greatly. If I were to pick one bench, I would like to compare quants on TerminalBench Hard. But then Glimmer already loses to 3.6 27B on it by a large margin.”
+[^hn-lostmsu]: <https://news.ycombinator.com/item?id=49246814>
 
-[^hn-petu]: HN 사용자 `petu`: “readme on huggingface says they've benchmarked the quants -- for 17GB quant reported 1% avg loss across 15 benchmarks (sadly no breakdown).”
+[^hn-petu]: <https://news.ycombinator.com/item?id=49245498>
 
-[^hn-sajith]: HN 사용자 `sajithdilshan`: “Still needs 32-64GB memory to run it locally. 64GB Macbook pro with an M5 chip costs more than 4k Euros in Germany.”
+[^hn-sajith]: <https://news.ycombinator.com/item?id=49242050>
 
-[^hn-sparkling]: HN 사용자 `sparkling`: “Even if you had a 64GB machine: Are you willing to reserve 90% of your memory to run a LLM?”
+[^hn-sparkling]: <https://news.ycombinator.com/item?id=49242111>
 
-[^hn-formerly]: HN 사용자 `formerly_proven`: “As an individual, for average privacy needs (e.g. open source or at-home coding and automation), it's pretty much complete nonsense financially to self-host LLMs currently or select hardware now based on the capability to do so, and pay thousands of bucks extra.”
+[^hn-formerly]: <https://news.ycombinator.com/item?id=49246791>
 
-[^hn-danny]: HN 사용자 `dannyw`가 NVIDIA Nemotron을 들며 “they actually release their pretraining and post-training datasets with some redactions... They also have very good code and playbooks for actually doing a fine-tune, CPT, etc.”라고 적었다.
+[^hn-danny]: HN 사용자 `dannyw`가 NVIDIA Nemotron을 들며 “they actually release their pretraining and post-training datasets with some redactions... They also have very good code and playbooks for actually doing a fine-tune, CPT, etc.”라고 적었다. <https://news.ycombinator.com/item?id=49243586>

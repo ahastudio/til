@@ -294,20 +294,20 @@ HN 스레드에 두 방향의 반응이 모두 있었다는 것이 그 선별이
 
 ---
 
-[^hn-throw]: HN 사용자 `throwfaraway135`: “If you read canceling as part of the 'cancel culture' and not canceling the subscription, then this two statements seam contradictory” 이후 글의 제목과 수치를 주지 않겠다는 문장을 나란히 인용했다.
-[^hn-jakub]: HN 사용자 `jakubadamw`: “But to cancel a subscription for another service entirely, because someone used a blog platform of the same provider to publish something you were repulsed by – this seems like a really bizarre way of managing your emotion. By this logic I should feel compelled to delete my HN account, delete all my social media and cancel all press subscriptions…”
-[^hn-jsdev]: HN 사용자 `jsdevtom`: “And continues to assume that DHH is talking about mass deportation. He's not.” 원문이 한 무리의 점거를 이유로 전체를 추방하자고 말한 것이 아니라는 취지다.
-[^hn-eduction]: HN 사용자 `eduction`: “One thing this post never does is actually meaningfully argue with the core idea of the post that so outraged them... I don't know if I agree with that but the post seems to take it for granted that any reasonable person cannot. To me this is more a fashion statement than an argument.”
-[^hn-f33]: HN 사용자 `f33d5173`: “One seemingly deliberately conflation this post commits is betwee 'gypsy' and 'roma'. The first as a set of actions, the second as an ethnicity divorced from any action of behaviour... But dhh makes it clear what he means by 'gypsy', so one can only interpret this conflation as deliberate.”
-[^hn-chad-read]: 저자 `ChadNauseam`의 답글: “If he said 'Foreigners who refuse housing should be deported.' I would agree. Can you show me where he said that? I read 'gypsies should be deported'” 이후 “Note: I meant 'I read a sentiment along the lines of \”gypsies should be deported\“', I didn't mean to imply he said those words literally”라고 정정했다.
-[^hn-chad-legal]: 저자 `ChadNauseam`의 답글: “That doesn't enrage me, in fact I agree with it. But no one in this story came illegally to Denmark. I'm not sure what gave you that impression.”
-[^hn-kaz]: HN 사용자 `kazinator`: “This is a strawman interpretation of anti-immigration arguments. Non-strawman anti-immigration positions are that immigrants are a problem even if they are all 'good'... Unwanted immigration can simply be the raw numbers: 500 immigrants not being a problem, but 500,000 being a problem, all else being held equal, including 'goodness'.”
-[^hn-steve]: HN 사용자 `steve_adams_86`: “Wolves don't independently get 'out of control' such that they need to be shot. This has been demonstrated across North America and Europe. The perception of wolves being out of control is largely subjective and misguided, and the result of 1. humans encroaching on wild land, 2. human activity limiting wolves' access to food, and 3. humans fearing wolves and wanting there to be fewer of them.”
-[^hn-jjk]: HN 사용자 `jjkaczor`: “While every wolf may be a predator - that does not necessarily mean they are they are dangerous to all potential types of prey.” Farley Mowat의 `Never Cry Wolf`를 근거로 들었다.
-[^hn-chad-eu]: 저자 `ChadNauseam`의 답글: “The people DHH is taking about are EU citizens with a legal privilege by default to live in Denmark” 그리고 “It would be illegal to deport the vast vast majority of Roma in Denmark.”
-[^hn-linux]: HN 사용자 `linuxhiker`가 저자의 덴마크 관련 전제를 인용하며 덴마크의 정책 방향을 보도한 `infomigrants.net` 기사를 제시하고 “No opinion, just statement for your records.”라고 덧붙였다.
-[^hn-andrew]: HN 사용자 `andrewflnr`: “This is trying far too hard to be charitable. Mistake theory is great, and it's good that the article mentions it, but it then also presents sufficient evidence to prove, or at least substantiate, malice. At this point not having 'bad feelings toward DHH' is itself a 'Missing Mood'. At any rate, though, the author took the correct action.”
-[^hn-saghm]: HN 사용자 `saghm`: “The benefit of the doubt only exists as long as there is doubt. Once there's an overwhelming body of evidence that removes any of it, continuing to give it is pretty suspicious, like you mention.”
-[^hn-chad-charity]: 저자 `ChadNauseam`의 답글: “I'd rather be overly charitable 10 times than not charitable enough once... A slight exaggeration of your view might be that some people are irredeemable mutants who need to be ostracized and can't be reasoned with. I won't stay quiet when I strongly disagree with someone, but I don't need to go that far. I think it's a manifestation of the same tendencies that lead to DHH's post.”
-[^hn-buster]: HN 사용자 `busterarm`: “Hey is the only way I can have a public, usable email account anymore... If someone else comes along with a better product maybe I'll consider it.”
-[^hn-kyle]: HN 사용자 `kylemaxwell`: “I think a lot of folks - myself included - canceled our Hey subscriptions years ago when DHH said some other unfortunate things.”
+[^hn-throw]: HN 사용자 `throwfaraway135`: “If you read canceling as part of the 'cancel culture' and not canceling the subscription, then this two statements seam contradictory” 이후 글의 제목과 수치를 주지 않겠다는 문장을 나란히 인용했다. <https://news.ycombinator.com/item?id=49073481>
+[^hn-jakub]: <https://news.ycombinator.com/item?id=49073670>
+[^hn-jsdev]: HN 사용자 `jsdevtom`: “And continues to assume that DHH is talking about mass deportation. He's not.” 원문이 한 무리의 점거를 이유로 전체를 추방하자고 말한 것이 아니라는 취지다. <https://news.ycombinator.com/item?id=49073789>
+[^hn-eduction]: <https://news.ycombinator.com/item?id=49073736>
+[^hn-f33]: <https://news.ycombinator.com/item?id=49075178>
+[^hn-chad-read]: 저자 `ChadNauseam`의 답글: “If he said 'Foreigners who refuse housing should be deported.' I would agree. Can you show me where he said that? I read 'gypsies should be deported'” 이후 “Note: I meant 'I read a sentiment along the lines of \”gypsies should be deported\“', I didn't mean to imply he said those words literally”라고 정정했다. <https://news.ycombinator.com/item?id=49074382> <https://news.ycombinator.com/item?id=49076189>
+[^hn-chad-legal]: <https://news.ycombinator.com/item?id=49076282>
+[^hn-kaz]: <https://news.ycombinator.com/item?id=49073710>
+[^hn-steve]: <https://news.ycombinator.com/item?id=49073937>
+[^hn-jjk]: HN 사용자 `jjkaczor`: “While every wolf may be a predator - that does not necessarily mean they are they are dangerous to all potential types of prey.” Farley Mowat의 `Never Cry Wolf`를 근거로 들었다. <https://news.ycombinator.com/item?id=49073683>
+[^hn-chad-eu]: 저자 `ChadNauseam`의 답글: “The people DHH is taking about are EU citizens with a legal privilege by default to live in Denmark” 그리고 “It would be illegal to deport the vast vast majority of Roma in Denmark.” <https://news.ycombinator.com/item?id=49074614> <https://news.ycombinator.com/item?id=49074646>
+[^hn-linux]: HN 사용자 `linuxhiker`가 저자의 덴마크 관련 전제를 인용하며 덴마크의 정책 방향을 보도한 `infomigrants.net` 기사를 제시하고 “No opinion, just statement for your records.”라고 덧붙였다. <https://news.ycombinator.com/item?id=49075888>
+[^hn-andrew]: <https://news.ycombinator.com/item?id=49073523>
+[^hn-saghm]: <https://news.ycombinator.com/item?id=49073761>
+[^hn-chad-charity]: <https://news.ycombinator.com/item?id=49078620>
+[^hn-buster]: <https://news.ycombinator.com/item?id=49073548>
+[^hn-kyle]: <https://news.ycombinator.com/item?id=49073653>

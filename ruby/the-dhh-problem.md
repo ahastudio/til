@@ -257,23 +257,22 @@ DHH의 정치적 게시물이 Ruby 커뮤니티에서 10년에 걸친 사건들�
 - 원래 주소는 `codon.com/the-dhh-problem`이었고 2014년 5월 13일 HN에 제출되어 65점과 14개 댓글을 받았다. 당시 논점은 TDD 논쟁과 인신공격 여부였다.
 - 2025년 10월 14일 Lobste.rs에 다시 제출되어 117점과 97개 댓글을 받았다. 재조명의 계기는 발표 내용이 아니라 DHH의 배포판 Omarchy와 그 후원을 둘러싼 논란이었다.
 - 스레드에서 이 글이 Lobste.rs의 주제 범위에 맞는지, 그리고 페이지에 영상밖에 없으니 YouTube 링크를 대신 올려야 하는 것 아닌지가 논쟁이 됐다. 후자에 대해서는 페이지에 영상에 대한 갱신 기록이 많이 있다는 반론이 나왔다.
-- 이 발표에 대한 별도의 GeekNews 스레드는 찾지 못했다.
 - 관련 문서: [우리가 좋아하던 dhh는 이미 죽었다](in-praise-of-dhh.md), [Matz가 좋은 사람인지는 중요하지 않다](minaswan.md), [인수 10개월 뒤 Ruby Central에 남은 것을 당사자가 세어 보였다](ruby-central-legacy.md), [RubyGems와 Bundler 저장소 소유권을 Ruby 코어 팀이 맡는다](rubygems-transition.md), [Hanami: 커져도 유지보수되는 Ruby 앱을 위한 프레임워크](hanami.md), [Amiko는 미덕 과시일 뿐이며 Hanami로 가야 한다](../rails/amiko-or-hanami.md)
 
 ---
 
-[^hn-argorak]: HN 사용자 `Argorak`(2014): “He is more attacking the person cult. DHH has an aura that shadows many other voices, so not DHH himself is the problem, but the reception of DHH.”
+[^hn-argorak]: <https://news.ycombinator.com/item?id=7739950>
 
-[^lob-light]: Lobste.rs 사용자 `lightandlight`: “I was worried that the video would be unkind and irrational, but I was pleasantly surprised. It felt like a reasonable character critique, and like it's encouraging us to be excellent to each other rather than trying to earn points by tearing someone down.”
+[^lob-light]: <https://lobste.rs/s/fpri94/dhh_problem_2014#c_pwgebv>
 
-[^hn-meistro]: HN 사용자 `meistro`(2014): “Extremely hard to read. Maybe considering porting the message to a different medium?”
+[^hn-meistro]: <https://news.ycombinator.com/item?id=7739440>
 
-[^hn-ritchiea]: HN 사용자 `ritchiea`(2014): “I don't see how this is making things better... This isn't adding to intelligent dialogue about TDD or best practices any more than the writer is accusing DHH of being detrimental.” 이후 “this strikes me more as an ad hominem attack than real meta commentary.”라고 덧붙였다.
+[^hn-ritchiea]: HN 사용자 `ritchiea`(2014): “I don't see how this is making things better... This isn't adding to intelligent dialogue about TDD or best practices any more than the writer is accusing DHH of being detrimental.” 이후 “this strikes me more as an ad hominem attack than real meta commentary.”라고 덧붙였다. <https://news.ycombinator.com/item?id=7739565>
 
-[^hn-colin]: HN 사용자 `colinbartlett`(2014): “I don't think there's anything wrong with the meta-commentary that the author provides. He is, after all, encouraging everyone to contribute their own commentary in the same way that Fowler, Bernhardt, and Beck did. It's sort of like saying we shouldn't ever discuss or scrutinize the reporting done by news outlets.” 같은 스레드에서 발표 내용을 직접 옮겨 적기도 했다.
+[^hn-colin]: HN 사용자 `colinbartlett`(2014): “I don't think there's anything wrong with the meta-commentary that the author provides. He is, after all, encouraging everyone to contribute their own commentary in the same way that Fowler, Bernhardt, and Beck did. It's sort of like saying we shouldn't ever discuss or scrutinize the reporting done by news outlets.” 같은 스레드에서 발표 내용을 직접 옮겨 적기도 했다. <https://news.ycombinator.com/item?id=7739629>
 
 [^lob-mort]: Lobste.rs 사용자 `mort`: “What people here have haven't mentioned, that I believe is the reason why this has gotten attention again now, is: DHH recently made his own 'distro'/dotfile collection called Omarchy. Framework has very publicly boosted Omarchy on its social media accounts and is sponsoring its development.”
 
 [^lob-lpil]: Lobste.rs 사용자 `lpil`: “The oldest DHH controversy of this sort that I'm aware of is from 2009. There was a conference talk at a major Ruby conference that made heavy use of porn references and images of scantily-clad women... DHH came out in support of the porn themed talk and stated there should be more talks like this, which resulted in similar discussion about whether DHH is a suitable leader for the Ruby community, especially given its focus on being welcoming and progressive at the time.”
 
-[^lob-pushcx]: Lobste.rs 관리자 `pushcx`: “DHH's political postings have led to a decade of events in the Ruby community, and this last month there's a new backend org for gems and an in-progress bundler feature to better support multiple backends. Right now the rule is that how projects are run and the governance criticism that's led to this patch are topical.”
+[^lob-pushcx]: Lobste.rs 관리자 `pushcx`: “DHH's political postings have led to a decade of events in the Ruby community, and this last month there's a new backend org for gems and an in-progress bundler feature to better support multiple backends. Right now the rule is that how projects are run and the governance criticism that's led to this patch are topical.” <https://lobste.rs/s/fpri94/dhh_problem_2014#c_rxnmgf>

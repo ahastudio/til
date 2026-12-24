@@ -248,20 +248,20 @@ Debian 계열이 아닌 배포판은 패키지 형식조차 다르고 문제가 
 
 ---
 
-[^hn-ands]: HN 사용자 `andsmedeiros`: “So Ruby Central will still be running rubygems.org?”
-[^hn-winter]: HN 사용자 `winterqt`: “rubygems.org will still be operated by Ruby Central, though, so you still have to trust them. Given the state of affairs, this is less than ideal, but it's probably a better outcome than nothing changing.”
-[^hn-james]: HN 사용자 `james_marks`: “Matz' action and tone in the announcement is impeccable. Humbling reminder of what greatness looks like.”
-[^hn-moss]: HN 사용자 `white-moss`: “As a Japanese developer, I've been worried about the direction things were going, so it's reassuring to see this.”
-[^hn-joel]: HN 사용자 `joeldrapper`: “These projects were not Ruby Central's in the first place. They were stolen for Ruby Central by a Ruby Core insider, HSBT. This is horrible news.” 이후 André Arko, Colby Swandale, David Rodríguez, Ellen, Josef Šimánek, Martin Emde, Samuel Giddins를 열거했다.
-[^hn-joel-maint]: HN 사용자 `joeldrapper`의 답글: “I'm not talking about who wrote the code. Hundreds of people wrote the code, that's not particularly relevant. I'm talking about who had maintainership of the code and how those maintainers had agreed to govern the project.”
-[^hn-shevy]: HN 사용자 `shevy-java`: “For instance, I pointed out days ago that Hiroshi Shibata did not act solo. Now this is confirmed - it was a matz directive. The main question to ask here is: could he not have made this open AND public from the get go? It would have lessened the confusion for some people.” 발표문을 근거로 한 해석이며 확정된 사실은 아니다.
-[^hn-shevy-when]: HN 사용자 `shevy-java`의 답글: “It was always clear that Hiroshi Shibata didn't act solo without approval. I am not saying he knew the outcome before that, but WHEN was the decision made to take over gems + bundler? I have a slight suspicion that this may have been decided upon months ago already.”
-[^hn-mike]: HN 사용자 `mikemcquaid`: “As someone who spent a bunch of time talking before and after this all went down with current and past RubyGems maintainers, RubyCentral employees, Gem.coop maintainers and Ruby Core folks: this seems like the best outcome that was actually attainable... It also separates the 'running a web service' which has guaranteed hosting costs, requires on-call, etc. from 'running an open source CLI/library' which has no guaranteed costs.”
-[^hn-pebble]: HN 사용자 `pebble`: “Better Ruby core than Ruby Central but still leaves me wondering what the hell happened and slightly sours me on the whole ecosystem.”
-[^hn-gardnr]: HN 사용자 `gardnr`: “Can anyone please explain this in simple terms for a relative outsider?”
-[^hn-joel-source]: HN 사용자 `joeldrapper`의 답글: “Ruby Central is making legal threats to its critics, so I hope you can see why people don't feel safe to come forward on the record. I can tell you that two people with direct knowledge of the situation told me that Shopify demanded that Ruby Central take full control of the RubyGems GitHub organisation and packages. You can believe that I am lying if you want. But I can't directly cite my sources in this case.”
-[^hn-west]: HN 사용자 `westurner`: “Can Gems be served from OCI Container/Artifact registries, which (also) already support signatures?” 이후 `gem cert --build`, `gem install gemname -P HighSecurity`, sigstore-ruby, Trusted Publishing을 열거했다.
-[^hn-shadow]: HN 사용자 `shadowgovt`: “Was there ever a mirror of this dustup in the Linux distro community? I'm unaware of one ever happening, and I'm wondering whether it's because of mere fortune or because there's something about the APT / dpkg model that precludes this kind of messiness... This just feels like a lot of words and energy burned on a problem that ought to be as simple as 'Here's the package, here's its checksum, go to town.'”
-[^hn-zahl]: HN 사용자 `zahlman`: “The fact that you speak of 'the Linux distro community' but also 'the APT / dpkg model' is already telling. Most distros — i.e., everything not derived from Debian — don't even use the same package format. A lot of the problem has been mitigated simply by letting people choose among competitive suites of alternatives.”
-[^hn-dluan]: HN 사용자 `dluan`: “In the long run, having multiple sources like gem.coop is probably a safer and more robust solution. But for RubyGems specifically, the trust was fully lost, through several layers - maintainers, community members, sponsors, etc.”
-[^hn-binary]: HN 사용자 `binary132`: “Decentralized package hosting is the only way.”
+[^hn-ands]: <https://news.ycombinator.com/item?id=45616241>
+[^hn-winter]: <https://news.ycombinator.com/item?id=45616406>
+[^hn-james]: <https://news.ycombinator.com/item?id=45617153>
+[^hn-moss]: <https://news.ycombinator.com/item?id=45616177>
+[^hn-joel]: HN 사용자 `joeldrapper`: “These projects were not Ruby Central's in the first place. They were stolen for Ruby Central by a Ruby Core insider, HSBT. This is horrible news.” 이후 André Arko, Colby Swandale, David Rodríguez, Ellen, Josef Šimánek, Martin Emde, Samuel Giddins를 열거했다. <https://news.ycombinator.com/item?id=45616106>
+[^hn-joel-maint]: <https://news.ycombinator.com/item?id=45625659>
+[^hn-shevy]: HN 사용자 `shevy-java`: “For instance, I pointed out days ago that Hiroshi Shibata did not act solo. Now this is confirmed - it was a matz directive. The main question to ask here is: could he not have made this open AND public from the get go? It would have lessened the confusion for some people.” 발표문을 근거로 한 해석이며 확정된 사실은 아니다. <https://news.ycombinator.com/item?id=45617185>
+[^hn-shevy-when]: <https://news.ycombinator.com/item?id=45617204>
+[^hn-mike]: <https://news.ycombinator.com/item?id=45616304>
+[^hn-pebble]: <https://news.ycombinator.com/item?id=45616798>
+[^hn-gardnr]: <https://news.ycombinator.com/item?id=45616670>
+[^hn-joel-source]: <https://news.ycombinator.com/item?id=45620846>
+[^hn-west]: HN 사용자 `westurner`: “Can Gems be served from OCI Container/Artifact registries, which (also) already support signatures?” 이후 `gem cert --build`, `gem install gemname -P HighSecurity`, sigstore-ruby, Trusted Publishing을 열거했다. <https://news.ycombinator.com/item?id=45619201>
+[^hn-shadow]: <https://news.ycombinator.com/item?id=45617061>
+[^hn-zahl]: <https://news.ycombinator.com/item?id=45621187>
+[^hn-dluan]: <https://news.ycombinator.com/item?id=45616185>
+[^hn-binary]: <https://news.ycombinator.com/item?id=45616232>

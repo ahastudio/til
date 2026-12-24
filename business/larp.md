@@ -292,18 +292,18 @@ NVIDIA가 CoreWeave 지분을 갖고 동시에 CoreWeave 용량을 사는 구조
 
 ---
 
-[^hn-mjfisher]: HN 사용자 `mjfisher`: “It says something about the state of the world that I was genuinely uncertain whether this was actually a joke right until the last paragraph. Very well done.”
+[^hn-mjfisher]: <https://news.ycombinator.com/item?id=48883827>
 
-[^hn-chaboud]: HN 사용자 `chaboud`: “Reads this thinking it's gotta be a joke... continues reading not sure if it's a joke. Relieved to find out it's a joke. I guess that's the joke.”
+[^hn-chaboud]: <https://news.ycombinator.com/item?id=48886356>
 
-[^hn-desktopentree]: HN 사용자 `desktopentree`: “I had serious concerns as an accountant until I realized how familiar everything sounded.”
+[^hn-desktopentree]: <https://news.ycombinator.com/item?id=48885948>
 
-[^hn-nylonstrung]: HN 사용자 `nylonstrung`: “If you go through the most recent YC batches, it's insane how much of their 'customer list' is just other companies in the same or recent batches”
+[^hn-nylonstrung]: <https://news.ycombinator.com/item?id=48884317>
 
-[^hn-alpineman]: HN 사용자 `alpineman`: “they raise a massive round on traction from other YC companies then need to find the real Product Market Fit (enterprise and others) after that round. It's actually very inefficient”
+[^hn-alpineman]: <https://news.ycombinator.com/item?id=48884547>
 
-[^hn-bluegatty1]: HN 사용자 `bluegatty`: “Small companies buying and selling each other's services is probably the #1 thing that other ecosystems should emulate. Getting your first 3 customer is hard, you need an open and empathetic system for that.”
+[^hn-bluegatty1]: <https://news.ycombinator.com/item?id=48893705>
 
-[^hn-bluegatty2]: HN 사용자 `bluegatty`: “Nvidia / OAI etc. are selling each other product which have a fair market value. They're not moving money around with 'no services rendered'. It does however mean that the situation is 'highly leveraged' - and therefor risk is more concentrated, and, they do disclose.”
+[^hn-bluegatty2]: <https://news.ycombinator.com/item?id=48893716>
 
-[^hn-viraj]: HN 사용자 `virajk_31`: “A sent 10K to B, B sent 10K to A, where is 10K coming from? and if it's a circle then how would you report higher revenue..”
+[^hn-viraj]: <https://news.ycombinator.com/item?id=48888782>

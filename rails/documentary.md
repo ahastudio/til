@@ -442,27 +442,27 @@ Tobias Lütke가 David에게서 시장 역학과 관심과 드라마와 사업 �
 
 ---
 
-[^hn-wut]: HN 사용자 `wutwutwat`: “This doc and the Elixir doc don't really capture much imo. They are short and hardly get the origin stories told before ending... they feel kinda like they exist to stroke the egos of those appearing in the film, and not so much to show the community... Give me a 1.5 hour long doc on elixir and rails and get past the patting each other on the backs part and into the struggles over the years, switch back and forth between different uses at different shops, etc.”
+[^hn-wut]: <https://news.ycombinator.com/item?id=38267093>
 
-[^hn-towaway]: HN 사용자 `Towaway69`: “Two figures that inspired me were missing, why the lucky stiff and Ryan Bates from railcasts fame. Otherwise great docu with DHH 'f*uk you' slide which does give an insight into successful open source projects.”
+[^hn-towaway]: <https://news.ycombinator.com/item?id=38249489>
 
-[^hn-lagniappe]: HN 사용자 `lagniappe`: “sad to see _why the lucky stiff left out, but I suppose it is what he'd have wanted.”
+[^hn-lagniappe]: <https://news.ycombinator.com/item?id=38250558>
 
-[^hn-adrian]: HN 사용자 `adrianlmm`: “I saw it and I don't think it make it any justice, Ruby on Rails changed the paradigm of creating web applications with routes instead of files (like PHP, JSP and Webforms did) with the MVC pattern that now is present in every respectable web framework and the documentary doesn't tell that. It was enjoyable though.”
+[^hn-adrian]: <https://news.ycombinator.com/item?id=38250132>
 
-[^hn-jupp-shopify]: HN 사용자 `jupp0r`: “Your model of companies using Rails with 1000s of engineers is almost comically naive. Look at what Shopify and Github have to do to make Rails work for them. Also look at the non Ruby code engineers there are writing and ask yourself why they might be doing it. Rails is not a religion. It can be good at what it does without having to go on a crusade when people point out its substantial limitations.”
+[^hn-jupp-shopify]: <https://news.ycombinator.com/item?id=38251232>
 
-[^hn-jupp-perf]: HN 사용자 `jupp0r`: “Stateless API gateway making HTTP calls to other services, which have response times in seconds for various reasons. Rails throughput ~20 requests per second. Golang rewrite throughput: 200k requests per second. Same hardware.” 이후 “While waiting for the response, a whole rails worker is sitting idle, taking up hundreds of megabytes of memory for seconds.”라고 덧붙였다.
+[^hn-jupp-perf]: HN 사용자 `jupp0r`: “Stateless API gateway making HTTP calls to other services, which have response times in seconds for various reasons. Rails throughput ~20 requests per second. Golang rewrite throughput: 200k requests per second. Same hardware.” 이후 “While waiting for the response, a whole rails worker is sitting idle, taking up hundreds of megabytes of memory for seconds.”라고 덧붙였다. <https://news.ycombinator.com/item?id=38251132> <https://news.ycombinator.com/item?id=38259671>
 
-[^hn-ericb]: HN 사용자 `ericb`: “You're very rarely bottlenecked on CPU in a modern CRUD app, much more often, it is the database. It sounds naive to call the framework that runs github, that almost everyone in the world pushes their code to 'veeeeery slow'...”
+[^hn-ericb]: <https://news.ycombinator.com/item?id=38257195>
 
-[^hn-berkes]: HN 사용자 `berkes`: “But Ruby is one of the slowest languages around. And Rails adds a lot of runtime overhead to that. It really is very slow out of the box. And that matters for virtually no-one, because almost no-one is running their rails app at that scale.”
+[^hn-berkes]: <https://news.ycombinator.com/item?id=38263211>
 
 [^hn-berkes-structure]: HN 사용자 `berkes`: “I used to love this, untill I started to hate it. I am convinced this is a major contributor to why so many Rails apps turn into an unmaintainable mess over years... Rails puts 'the plumbing' up front. Its how it achieves this consistency. My app is never about 'models' or 'http' or 'databases'. My app is about medicine-journals. Or loan-request-management. Or CRM. Rails makes itself important, at the cost of my domain.”
 
-[^hn-jason]: HN 사용자 `jasonwatkinspdx`: “It's a huge benefit for agency/consultant work. You can jump into a project you've never seen before and just know where everything is and how it's wired together. You can be immediately productive. The downside is if you want to do something that cuts 'across the grain' so to speak, things can get messy. Combine that with Ruby's high dynamism and someone trying to be too clever can make a mess fast (alias_method_chain anyone?).”
+[^hn-jason]: <https://news.ycombinator.com/item?id=38256638>
 
-[^hn-dmix]: HN 사용자 `dmix`: “Funny they show pictures of Berlin overlayed with 'Toronto' at @22:16, I guess they meant to say Tobias moved from Germany->Canada but it made me ???.”
+[^hn-dmix]: <https://news.ycombinator.com/item?id=38251122>
 
 [^yt-jop]: YouTube 사용자 `@jopmota`: “Rails has being paying my bills for 20 years and i couldn't be more grateful to all the hands that have been improving this technology for so many years”
 

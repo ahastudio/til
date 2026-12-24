@@ -236,28 +236,28 @@ HN에서 이 게임 정도는 15분 프롬프트면 만들 수 있다는 반응[
 
 ---
 
-[^hn-wxw]: HN 사용자 `wxw`: “I'm not sure I follow how this is actually guaranteed? The fact-checking process mentioned just seems to involve asking AI to review its own work.”
+[^hn-wxw]: <https://news.ycombinator.com/item?id=49235260>
 
-[^hn-gander]: HN 사용자 `Gander5739`: “If the output can't be trusted, and you use another llm whose output can't be trusted to check the untrusted output of the first llm, then you're back where you started.”
+[^hn-gander]: <https://news.ycombinator.com/item?id=49236141>
 
-[^hn-systemerror]: HN 사용자 `Systemerror7A69`: “It's also relying on the assumption that the checking LLM only ever corrects wrong statements and never incorrectly 'corrects' an already correct statement, which might not always be the case as well.”
+[^hn-systemerror]: <https://news.ycombinator.com/item?id=49240052>
 
-[^hn-fluoridation]: HN 사용자 `fluoridation`: “different LLMs can easily consistently hold divergent 'worldviews'... You can't settle questions of fact by survey, you need to test or use reliable sources.”
+[^hn-fluoridation]: <https://news.ycombinator.com/item?id=49239984>
 
-[^hn-author]: 저자인 HN 사용자 `laurentiurad`: “In my experience it depends on how much in detail you want to go. Chip manufacturing is a really opaque industry, so in this particular case LLMs might not even have the training data. However, using it for a high-level introduction into something is usually pretty safe from hallucinations.”
+[^hn-author]: <https://news.ycombinator.com/item?id=49235679>
 
-[^hn-user]: HN 사용자 `user-`: “The little tool it outputted is nice, but click around the stages and the text is not high quality at all. The snippy titles, abbrievated explanations, I wish a few more iterations and thought was put into the actual main textual content. Especially for 'complex' stuff”
+[^hn-user]: <https://news.ycombinator.com/item?id=49235059>
 
-[^hn-dwa]: HN 사용자 `dwa3592`: “i also think the level at which these animations are playing, they are actually hiding the 'complexity' of these topics.”
+[^hn-dwa]: <https://news.ycombinator.com/item?id=49235064>
 
-[^hn-laced]: HN 사용자 `lacedeconstruct`: “I mean I checked the LLM one and I came out more confused about a topic I already know about.”
+[^hn-laced]: <https://news.ycombinator.com/item?id=49234891>
 
-[^hn-spaced]: HN 사용자 `spacedcowboy`: “Another, possibly easier, way is to ask an LLM to give you a quiz on a topic, and then discuss your answers with it. Surprisingly effective.”
+[^hn-spaced]: <https://news.ycombinator.com/item?id=49234998>
 
-[^hn-chasd]: HN 사용자 `chasd00`가 800장 분량의 사내 교육 자료를 AI에게 읽히고 중간중간 퀴즈가 있는 100쪽짜리 학습 안내서를 만들게 해 시험 준비에 잘 통했다고 적었다.
+[^hn-chasd]: HN 사용자 `chasd00`가 800장 분량의 사내 교육 자료를 AI에게 읽히고 중간중간 퀴즈가 있는 100쪽짜리 학습 안내서를 만들게 해 시험 준비에 잘 통했다고 적었다. <https://news.ycombinator.com/item?id=49235203>
 
-[^hn-alot]: HN 사용자 `AlotOfReading`: “I'm also not sure you can really learn chip production from widely available public information. It's a hugely complex industry where the details tend to shape larger strategies.”
+[^hn-alot]: <https://news.ycombinator.com/item?id=49235054>
 
-[^hn-dcreater]: HN 사용자 `dcreater`: “YouTube has so many truly wonderful videos on chip production... it seems like a lot of people are in this ai maxxing phase where they reach for ai for everything despite their being ready, high quality things already available for free”
+[^hn-dcreater]: <https://news.ycombinator.com/item?id=49234901>
 
-[^hn-aswegs]: HN 사용자 `aswegs8`: “I mean, yeah, fun project. But that whole game could be like 15 mins of prompting.”
+[^hn-aswegs]: <https://news.ycombinator.com/item?id=49234795>

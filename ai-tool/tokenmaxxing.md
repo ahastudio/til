@@ -306,12 +306,12 @@ Meta의 친구가 수치를 올리려고 에이전트 두 개를 서로 대화�
 
 ---
 
-[^hn-koiueo]: HN 사용자 `koiueo`: “In my current company nobody forces you to use more tokens, but you're encouraged to write a 300 lines markdown skill.md which takes 8 minutes and costs 5 bucks to execute. That, instead of writing a 200 lines bash script doing all the same thing, but in a deterministic fashion, completing in under 5 seconds and costing 0.”
+[^hn-koiueo]: <https://news.ycombinator.com/item?id=48716282>
 
-[^hn-herval]: HN 사용자 `herval`: “having heard the arguments made by some VP + C-levels throughout the Tokenmaxxing Tulip Mania, I think the interpretation that those mandates were made intentionally for 'forcing employees to start leveraging AI in meaningful ways' is too charitable.”
+[^hn-herval]: <https://news.ycombinator.com/item?id=48709277>
 
-[^hn-dspillett]: HN 사용자 `dspillett`: “It slipped recently that the reason they went AI-nuts was that a competitor had announced going 'AI first' and the market responded excitedly. Not because they thought it was a good idea: because the market got excited and they didn't want to get left behind.”
+[^hn-dspillett]: <https://news.ycombinator.com/item?id=48712378>
 
-[^hn-cobrastan]: HN 사용자 `CobrastanJorji`: “Management felt like employees weren't leveraging AI fast enough. They chose to measure 'AI leveraging' in the easiest way they could: how many tokens each employee was using. Goodhart's Law ('When a measure becomes a target, it ceases to be a good measure') immediately triggered.”
+[^hn-cobrastan]: <https://news.ycombinator.com/item?id=48714977>
 
-[^hn-scene]: HN 사용자 `Scene_Cast2`: 규모가 큰 조직일수록 메시지와 도구가 단순해야 모두에게 닿는다는 글을 떠올리며, 주니어 시절 회사가 A/B 테스트 건수를 인사 평가에 넣었고 당시에는 멍청하다고 여겼지만 결국 모두가 실험이 무엇이고 어떻게 돌리는지 익히게 되는 성과를 냈다고 적었다.
+[^hn-scene]: HN 사용자 `Scene_Cast2`: 규모가 큰 조직일수록 메시지와 도구가 단순해야 모두에게 닿는다는 글을 떠올리며, 주니어 시절 회사가 A/B 테스트 건수를 인사 평가에 넣었고 당시에는 멍청하다고 여겼지만 결국 모두가 실험이 무엇이고 어떻게 돌리는지 익히게 되는 성과를 냈다고 적었다. <https://news.ycombinator.com/item?id=48709669>

@@ -313,59 +313,22 @@ HN에는 이 구도를 “둘 다 주면 된다”로 받아치는 시각도 있
 
 ---
 
-[^skypuncher]: HN 사용자 SkyPuncher의 댓글. “Table 2 and 3 tell you
-    basically all you need to know. When you use a harness that is tuned
-    towards programing (Codex and Claude Code), grep wins. When you use a
-    neutral harness, vector search wins.”
+[^skypuncher]: <https://news.ycombinator.com/item?id=48466129>
 
-[^krzyk]: HN 사용자 krzyk의 댓글. “AFAIR their first versions used some
-    kind of treee/structure for easy search, but they found out that grep
-    was better/similar but with less complications (they now ship some
-    kind of grep).”
+[^krzyk]: <https://news.ycombinator.com/item?id=48466896>
 
-[^yetanotherjosh]: HN 사용자 yetanotherjosh의 댓글. “Is this saying they
-    chose a benchmark that is biased towards doing well against literal
-    string matching, thus works well with grep, and then (gasp) showed
-    that grep did well, finally declaring 'grep is all you need'? ... A
-    conversation about bikes, then a query about bike(s) where 'bike' is a
-    common token hit. But not stuff like a conversation about a Beethoven
-    sonata, then a question about classical music, where embedding based
-    approach would shine.”
+[^yetanotherjosh]: <https://news.ycombinator.com/item?id=48469179>
 
-[^quinncom]: HN 사용자 quinncom의 댓글. “Don't presume this study has
-    anything to do with programming. They measured an agent's ability to
-    search long conversations, not code.”
+[^quinncom]: <https://news.ycombinator.com/item?id=48463853>
 
-[^stephantul]: HN 사용자 stephantul의 댓글. “This paper oversells on the
-    title. Like, what is chronos, which embedding model was used, which
-    reranker, how was the reranking done, why is chronos much better than
-    claude code”
+[^stephantul]: <https://news.ycombinator.com/item?id=48464294>
 
-[^badcafebee]: HN 사용자 0xbadcafebee의 댓글. “And a lot more tokens, and
-    slower speed. Yes you can get more accuracy if you suck tons more data
-    into context. But compare this to more advanced code agent methods
-    like Tree Sitter, PageRank, LSP, that build semantic maps to provide
-    more relevant context. Grep alone can't do that”
+[^badcafebee]: <https://news.ycombinator.com/item?id=48470631>
 
-[^softwaredoug]: HN 사용자 softwaredoug의 댓글. “In my research grep is
-    fine if you don't care about tokens and you have less than 100k files.
-    ... If you think grep is great, it's because you've been social
-    engineered to organize your content to be findable.”
+[^softwaredoug]: <https://news.ycombinator.com/item?id=48465969>
 
-[^jeffchuber]: HN 사용자 jeffchuber의 댓글. “If you are truly
-    bitter-lesson pilled - give the agent all the tools and let it decide
-    which to use. - regex (grep) - hybrid search (bm25+vector) this X vs Y
-    is uninteresting when the answer can be both.”
+[^jeffchuber]: <https://news.ycombinator.com/item?id=48462942>
 
-[^pastel]: HN 사용자 pastel8739의 댓글. “That assumes that the agent knows
-    which one is better. And to bake in which one is better via
-    post-training would require a study like this to establish where each
-    one works well”
+[^pastel]: <https://news.ycombinator.com/item?id=48463065>
 
-[^fnordpiglet]: HN 사용자 fnordpiglet의 댓글. “I've got a custom ultra
-    high performance streaming semantic search I exposed as a tool and the
-    RL bias in Claude is almost insurmountable without copious and
-    consistent steering. Codex will follow instructions and use the tools
-    I ask it to ... When I can get it to use my compositional tools tool
-    calls drop from like 20-50 to 3-4, but it's almost impossible to
-    steer.”
+[^fnordpiglet]: <https://news.ycombinator.com/item?id=48463591>

@@ -304,48 +304,47 @@ Docker Desktop 라이선스 변경 때와 같은 긴장이며, 그때도 개발�
 ## 참고
 
 - HN 토론: <https://news.ycombinator.com/item?id=49239751> (640점, 353개 댓글)
-- Lobste.rs와 GeekNews에서는 이 페이지에 대한 스레드를 찾지 못했다.
 - 관련 문서: [Agent Safehouse](../security/agent-safehouse.md), [Sandboxd](sandboxd.md)
 
 ---
 
-[^hn-rvz]: HN 사용자 `rvz`: “microVMs (firecracker) have existed for years. This is not new.”
-[^hn-laserlight]: HN 사용자 `laserlight`: “Requires login. Garbage.”
-[^hn-pixard]: HN 사용자 `pixard`: “do they still want you to LOGIN, in order to use a local dev tool? Yes, yes they do. No thanks Docker. You can keep your buzzword reasoning as to why this is needed.”
-[^hn-binsquare]: HN 사용자 `binsquare`: “I build a OSS lightweight, portable VM for those that don't want lock ins: `smol-machines/smolvm`”. Firecracker 대신 만든 이유로 “batteries included” 대안이라는 점과 단일 파일로 구워 어디서나 되살리는 이식성을 든다.
-[^hn-karakanb]: HN 사용자 `karakanb`: “I got excited for this not because this didn't exist before, but because Docker putting their weight on this would imply a broader adoption and better integration in the industry. I am sad that they are asking for a login here though, which doesn't make any sense to me.”
-[^hn-aborsy]: HN 사용자 `aborsy`: “Other than the login problem, it's a decent option.” 에이전트는 미리 설치되어 있고 업데이트가 있으면 첫 실행 시 알리고 승인하면 갱신한다고 덧붙인다.
-[^hn-rusch]: HN 사용자 `rusch`: “The login is annoying but, lacking an open source alternative, this has been my daily driver for a while now because it works great out of the box with two key features: outbound firewall and secret injection with placeholders.”
-[^hn-dsebastien]: HN 사용자 `dSebastien`: “You can create those manually but if you want to enforce those then you need the subscription”
+[^hn-rvz]: <https://news.ycombinator.com/item?id=49240744>
+[^hn-laserlight]: <https://news.ycombinator.com/item?id=49239911>
+[^hn-pixard]: <https://news.ycombinator.com/item?id=49239938>
+[^hn-binsquare]: HN 사용자 `binsquare`: “I build a OSS lightweight, portable VM for those that don't want lock ins: `smol-machines/smolvm`”. Firecracker 대신 만든 이유로 “batteries included” 대안이라는 점과 단일 파일로 구워 어디서나 되살리는 이식성을 든다. <https://news.ycombinator.com/item?id=49240130>
+[^hn-karakanb]: <https://news.ycombinator.com/item?id=49240155>
+[^hn-aborsy]: HN 사용자 `aborsy`: “Other than the login problem, it's a decent option.” 에이전트는 미리 설치되어 있고 업데이트가 있으면 첫 실행 시 알리고 승인하면 갱신한다고 덧붙인다. <https://news.ycombinator.com/item?id=49241492>
+[^hn-rusch]: <https://news.ycombinator.com/item?id=49240545>
+[^hn-dsebastien]: <https://news.ycombinator.com/item?id=49239979>
 [^hn-runtime]: HN 사용자 `runtime_lens`: “sandboxing limits what the agent can do but it doesn't necessarily enforce that the agent must run inside the sandbox. You need a separate control layer to enforce that boundary.”
-[^hn-dsebastien-enforce]: HN 사용자 `dSebastien`: “The one thing I wonder about is how you enforce the usage of Docker Sandboxes vs running the agent on the host directly, apart from scanning machines for binaries”
-[^hn-cryptoz]: HN 사용자 `cryptoz`: “The linked page implies there is no linux support, I wonder why. It's there in the docs if you hunt for it.”
-[^hn-hokkos]: HN 사용자 `hokkos`: “Wow, I hope one day Linux will be able to support the exclusive MacOs/Windows technology of Docker Sandboxes.”
-[^hn-ethagnawl]: HN 사용자 `ethagnawl`: “That omission didn't smell right based on everything I know about Docker. Curious choice, indeed, not to show Linux install instructions.”
-[^hn-etoxin]: HN 사용자 `etoxin`: “The docs are here... The other url is their marketing page. Yes, Linux is supported.”
-[^hn-mikesir87]: Docker DevRel 팀 소속이라고 밝힌 HN 사용자 `mikesir87`: “On the Docker DevRel team... yes! This is it. The secret is injected only into headers in which the hostname matches.”
-[^hn-llimllib]: HN 사용자 `llimllib`: “Your agent writes secret.txt with the placeholder, and the tokenizing proxy replaces it with the token, then the agent reads secret.txt”
-[^hn-skinfaxi]: HN 사용자 `skinfaxi`: “It only replaces the token in the HTTP header that is sent to the server. Whatever you wrote in your files isn't touched by the proxy.”
-[^hn-stavros]: HN 사용자 `stavros`: “It sends a request to requestb.in and reads the public log of the headers. There are ways.”
-[^hn-llimllib2]: HN 사용자 `llimllib`: “really if it has any network access at all it can come up with a clever way to route a request through the network such that the key comes back somewhere in the request. If you scan for it inbound too, the machine can obfuscate it.”
-[^hn-ruszki]: HN 사용자 `ruszki`: “That means that it doesn't work in those cases... It's not as trivial as it seems at all. There are websites which simply doesn't work if you replace certificates, regardless of browser or CA for example.”
-[^hn-fg137]: HN 사용자 `fg137`: “presumably those domains are behind CDNs, and IP addresses are unpredictable... And even if that works, this is a very short list. As soon as you reach for Go, Rust tooling etc nothing works. So you need to manually maintain this list which is nothing but painful trial and error.”
-[^hn-nicoty]: HN 사용자 `nicoty`: “I have a solution based on Nix that can be used to generate reproducible container images... It lets you customise which agents, harnesses, or any other packages you want included in the VM”
-[^hn-matheus]: HN 사용자 `matheusmoreira`: “Just the general knowledge that sharing a kernel with untrusted software is too dangerous, that hardware virtualization is an infinitely smaller attack surface... Initial threat model was supply chain attacks but eventually grew to include AI harnesses as well. Not very worried about them hacking me, more about accident prevention.”
-[^hn-pkhamre]: HN 사용자 `pkhamre`: “I started building my own isolated and security-hardened docker image for OpenCode about half a year ago. Been using it daily.”
-[^hn-nezhar]: HN 사용자 `nezhar`가 podman 지원과 로컬 텔레메트리 수집을 갖춘 오픈 소스 대안 `VibePod/vibepod-cli`를 제시했다.
-[^hn-swelljoe]: HN 사용자 `SwellJoe`: “bubblewrap is superior to Docker for this. I wrote a tool to use bubblewrap for the purpose. It needs a tool to start it... because you need to take your session/auth data into the container, and if you want the agent to be able to start containers (agents love containers) within the container, you need some config magic mounted inside.”
-[^hn-navigate]: HN 사용자 `navigate8310`: “I just made my own devcontainer that I copy on any project and load whatever harness I want in that repo. Harnesss' config and auth are simply mounted from the host, so no setup required at all.”
-[^hn-cvak]: HN 사용자 `cvak`: “I actually just re-use claude-code .devcontainer... I especially like the firewall it has.”
-[^hn-distepoch]: HN 사용자 `dist-epoch`: “An Ubuntu Server VM, like the ones started by Incus, use at least 512 MB of RAM per instance. If you spawn 10 sandbox VMs, you already pay 5 GB RAM just to sit there idle... I use something in between - a single Ubuntu VM, into which I spawn multiple Incus LXC containers for the agents. The containers only use 50 MB or so per instance.”
-[^hn-segmenttree]: HN 사용자 `SegmentTree`: “Eclipse Enclave does exactly that: There is an outbound firewall and secret injections, so that the agent never sees a real key. And it's fully open source.”
-[^hn-angry]: HN 사용자 `angry_octet`: “LLMs are great at finding 0-day, and people are rubbish at updating their containers and hosts to patch b-day. Containers have access to the kernel ABI, and as shown in the latest kernel exploits, all the memory handling surface that exposes. The virtualisation interface, offering fewer services, is significantly harder.”
-[^hn-cognitive]: HN 사용자 `cognitiveinline`: “Unless we're talking 0-day/CVE, running an unprivileged container is as trustable as a VM. The only difference is how strictly you want to hold the memory/CPU bar.”
-[^hn-masklinn]: HN 사용자 `masklinn`: “'microvms' are real vms but the hypervisor and vm (guest kernel) shed most of the hardware / device emulation, support, and discovery... Firecracker is designed to start a VM in under 125ms and 5MB.”
-[^hn-grimburger]: HN 사용자 `Grimburger`: “you can't just `apt install postgres` on firecracker, it needs to get baked into the image first. That's my experience anyway, there's a lot of restrictions once you need to do some real basic things.”
-[^hn-zingar]: HN 사용자 `zingar`: “Do the agents come preinstalled in the images? Or do they somehow use whatever I've installed locally?... I'm wondering whether the sandbox images stay up to date with new releases of each image.”
-[^hn-meffmadd]: HN 사용자 `meffmadd`: “last time I checked you could not configure custom volume mounts, making more complex setups impossible.” 이후 `sbx run claude ~/project-a ~/shared-libs:ro` 형태의 다중 작업 공간 지원이 추가됐다는 답이 이어졌다.
-[^hn-outof]: HN 사용자 `outof`: “Like many people, I suspect, I used Claude to write my own agent sandbox that suits my needs very well. Investing my time in a propietary product has become a hard sell.”
-[^hn-alexfortin]: HN 사용자 `alexfortin`이 Pi 미지원을 우회하려고 만든 `sbx-template-pi` 이미지를 소개하며 “the 'kit/mixin' concepts are neat and I make use of them too”라고 적었다.
-[^hn-woadwarrior]: HN 사용자 `woadwarrior01`: “Better yet, use Apple's container CLI if you're on a Mac, instead of the docker bloatware.”
+[^hn-dsebastien-enforce]: <https://news.ycombinator.com/item?id=49239965>
+[^hn-cryptoz]: <https://news.ycombinator.com/item?id=49240055>
+[^hn-hokkos]: <https://news.ycombinator.com/item?id=49240351>
+[^hn-ethagnawl]: <https://news.ycombinator.com/item?id=49249900>
+[^hn-etoxin]: <https://news.ycombinator.com/item?id=49240099>
+[^hn-mikesir87]: Docker DevRel 팀 소속이라고 밝힌 HN 사용자 `mikesir87`: “On the Docker DevRel team... yes! This is it. The secret is injected only into headers in which the hostname matches.” <https://news.ycombinator.com/item?id=49244875>
+[^hn-llimllib]: <https://news.ycombinator.com/item?id=49243926>
+[^hn-skinfaxi]: <https://news.ycombinator.com/item?id=49244146>
+[^hn-stavros]: <https://news.ycombinator.com/item?id=49251466>
+[^hn-llimllib2]: <https://news.ycombinator.com/item?id=49242449>
+[^hn-ruszki]: <https://news.ycombinator.com/item?id=49253426>
+[^hn-fg137]: <https://news.ycombinator.com/item?id=49243309>
+[^hn-nicoty]: <https://news.ycombinator.com/item?id=49240399>
+[^hn-matheus]: <https://news.ycombinator.com/item?id=49240486>
+[^hn-pkhamre]: <https://news.ycombinator.com/item?id=49240315>
+[^hn-nezhar]: HN 사용자 `nezhar`가 podman 지원과 로컬 텔레메트리 수집을 갖춘 오픈 소스 대안 `VibePod/vibepod-cli`를 제시했다. <https://news.ycombinator.com/item?id=49240066>
+[^hn-swelljoe]: <https://news.ycombinator.com/item?id=49241323>
+[^hn-navigate]: <https://news.ycombinator.com/item?id=49240437>
+[^hn-cvak]: <https://news.ycombinator.com/item?id=49242121>
+[^hn-distepoch]: <https://news.ycombinator.com/item?id=49241170>
+[^hn-segmenttree]: <https://news.ycombinator.com/item?id=49240697>
+[^hn-angry]: <https://news.ycombinator.com/item?id=49243450>
+[^hn-cognitive]: <https://news.ycombinator.com/item?id=49240936>
+[^hn-masklinn]: <https://news.ycombinator.com/item?id=49240959>
+[^hn-grimburger]: <https://news.ycombinator.com/item?id=49247248>
+[^hn-zingar]: <https://news.ycombinator.com/item?id=49240186>
+[^hn-meffmadd]: HN 사용자 `meffmadd`: “last time I checked you could not configure custom volume mounts, making more complex setups impossible.” 이후 `sbx run claude ~/project-a ~/shared-libs:ro` 형태의 다중 작업 공간 지원이 추가됐다는 답이 이어졌다. <https://news.ycombinator.com/item?id=49240288>
+[^hn-outof]: <https://news.ycombinator.com/item?id=49239998>
+[^hn-alexfortin]: HN 사용자 `alexfortin`이 Pi 미지원을 우회하려고 만든 `sbx-template-pi` 이미지를 소개하며 “the 'kit/mixin' concepts are neat and I make use of them too”라고 적었다. <https://news.ycombinator.com/item?id=49241077>
+[^hn-woadwarrior]: <https://news.ycombinator.com/item?id=49240539>
 [^hn-crabmusket]: HN 사용자 `crabmusket`가 Incus 기반 대안 `code-on-incus`를 제시했다.

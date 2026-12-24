@@ -318,12 +318,12 @@ Ruby Alliance 후원사 세 곳 중 두 곳이 현 이사 다섯 명 중 두 명
 
 ---
 
-[^hn-baggy]: HN 사용자 `baggy_trough`: “Meanwhile, bundler and rubygems are being maintained ably, if not better, by hsbt.” 이후 “There are a lot of bug fixes and changes happening. Even a very useful feature (cooldowns)... As a user, I have no complaints. Quite the opposite; I've been impressed by how well he is doing with it.”라고 덧붙였다.
+[^hn-baggy]: HN 사용자 `baggy_trough`: “Meanwhile, bundler and rubygems are being maintained ably, if not better, by hsbt.” 이후 “There are a lot of bug fixes and changes happening. Even a very useful feature (cooldowns)... As a user, I have no complaints. Quite the opposite; I've been impressed by how well he is doing with it.”라고 덧붙였다. <https://news.ycombinator.com/item?id=49122640> <https://news.ycombinator.com/item?id=49123212>
 
-[^hn-byroot]: HN 사용자 `byroot`: “> lost 3 of 3 members of the Open Source Committee (Gabi, Mike, Ufuk) — This is rich given they left in big part because of how much abuse they have received by 'supporters' of André & co...”
+[^hn-byroot]: <https://news.ycombinator.com/item?id=49124037>
 
-[^hn-buster]: HN 사용자 `busterarm`: “They aren't 'threatening' to sue Andre. They threatened to sue him in October and haven't retracted it. He also threatened to sue them by raising issues about Bundler trademark. A very common thing that happens in settlement of legal issues... is: 'you drop your claims and I'll drop mine'. He's shaming them for not backing down while he simultaneously will not back down. His framing is disingenuous.”
+[^hn-buster]: <https://news.ycombinator.com/item?id=49123336>
 
-[^hn-anon]: HN 사용자 `anon84873628`: “The post is very clear about what settlement he wants. He's not accepting their terms, and shaming them in the post, because they're not willing to make an apology. You could say that is unreasonable or immature, but whatever.”
+[^hn-anon]: <https://news.ycombinator.com/item?id=49125937>
 
-[^hn-shevy]: HN 사용자 `shevy-java`: “while he mentions the trademark issue, and I have no comment to make about this, ruby itself naturally should provide and have a use case for distributing code to other people. Other languages have that too, see Rust + cargo.”
+[^hn-shevy]: <https://news.ycombinator.com/item?id=49122885>

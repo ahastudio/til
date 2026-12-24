@@ -61,11 +61,6 @@ Graphviz의 DOT은 강력하지만 문법이 거칠고, PlantUML은 Java 런타�
 D2는 읽기 쉬운 단일 문법, 교체 가능한 레이아웃 엔진, 단일 바이너리 배포를
 무기로 그 틈을 노린다.
 
-저장소가 홈페이지로 등록한 주소는 d2lang.com이다.
-읽은 시점(2026년 11월 18일)에 열어
-첫 화면 제목이 “Home | D2 Documentation”임을 확인했다.
-사이트 본문은 읽지 않았고, 사이트의 설명은 제작자의 주장이다.
-
 ## 분석
 
 ### 이미 Mermaid와 Graphviz가 있는데 왜 또 새 DSL인가
@@ -333,17 +328,17 @@ D2의 자동 레이아웃도 같은 구조다.
 
 ---
 
-[^pizza234]: HN 사용자 pizza234의 댓글.
+[^pizza234]: <https://news.ycombinator.com/item?id=33704875>
 
-[^kidsil]: HN 사용자 kidsil의 댓글.
+[^kidsil]: <https://news.ycombinator.com/item?id=33707311>
 
-[^wongarsu]: HN 사용자 wongarsu의 댓글.
+[^wongarsu]: <https://news.ycombinator.com/item?id=33705756>
 
-[^jmb]: HN 사용자 j_m_b의 댓글.
+[^jmb]: <https://news.ycombinator.com/item?id=33708305>
 
-[^alixanderwang_jmb]: HN 사용자 alixanderwang(Terrastruct)의 답글.
+[^alixanderwang_jmb]: <https://news.ycombinator.com/item?id=33709326>
 
-[^leonid]: HN 사용자 LeonidBugaev의 댓글과 alixanderwang의 답글.
+[^leonid]: <https://news.ycombinator.com/item?id=33706552> <https://news.ycombinator.com/item?id=33707916>
 
 [^pyrolistical]: HN 사용자 pyrolistical의 댓글.
 

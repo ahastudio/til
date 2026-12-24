@@ -248,26 +248,26 @@ HN에서 블루 노이즈 텍스처를 GPU에서 쓰는 것이 충분히 빠르�
 
 ---
 
-[^hn-ginko]: HN 사용자 `ginko`: “I find these sites that try to feed you stuff at a bite-sized pace extremely disrespectful.”
+[^hn-ginko]: <https://news.ycombinator.com/item?id=46777645>
 
-[^hn-haritha]: HN 사용자 `haritha-j`: “No better quantum for education than bite sized i think.”
+[^hn-haritha]: <https://news.ycombinator.com/item?id=46781584>
 
-[^hn-sunspark]: HN 사용자 `Sunspark`: “this site is low-key a CV portfolio piece because he isn't just writing about dithering, he's demonstrating that he can research, analyze and then both code and create a site at a level most vibers cannot.”
+[^hn-sunspark]: <https://news.ycombinator.com/item?id=46781485>
 
-[^hn-andrew]: HN 사용자 `AndrewStephens`: “Normally I am not a fan of gimmicky page formats but this series really hits it out of the park with well-considered presentation.”
+[^hn-andrew]: <https://news.ycombinator.com/item?id=46777197>
 
-[^hn-pmunch]: HN 사용자 `PMunch`가 전자잉크 노트북을 만들며 오차 확산 알고리즘과 Bayer와 블루 노이즈를 비교한 기록을 공유했다. 이후 준난수 수열도 시험해 보고 “Looks pretty good! It looks a bit like a dither, but with fewer artifacts. Definitely a 'sharper' look than blue noise”라고 덧붙였다.
+[^hn-pmunch]: HN 사용자 `PMunch`가 전자잉크 노트북을 만들며 오차 확산 알고리즘과 Bayer와 블루 노이즈를 비교한 기록을 공유했다. 이후 준난수 수열도 시험해 보고 “Looks pretty good! It looks a bit like a dither, but with fewer artifacts. Definitely a 'sharper' look than blue noise”라고 덧붙였다. <https://news.ycombinator.com/item?id=46780172>
 
-[^hn-shultays]: HN 사용자 `shultays`: “I had a project with those 7 colour e-paper displays and used dithering and it looked amazing. Crazy how much you could fake with just 7 colours and dithering”
+[^hn-shultays]: <https://news.ycombinator.com/item?id=46781752>
 
-[^hn-story]: HN 사용자 `storystarling`: “I've been looking at this for a print-on-demand project and found that physical ink bleed changes the constraints quite a bit compared to e-paper. In my experience error diffusion often gets muddy due to dot gain, whereas ordered dithering seems to handle the physical expansion of the ink better.”
+[^hn-story]: <https://news.ycombinator.com/item?id=46777300>
 
-[^hn-robinson]: HN 사용자 `robinsonb5`: “there's a reason why traditional litho printing uses a clustered dot screen (dots at a constant pitch with varying size)... pulse width modulation (largely analogous to the traditional printer's dot screen) seems to cope better with imperfections in filters and asymmetries in output drivers than pulse density modulation (analogous to error diffusion dithers).”
+[^hn-robinson]: <https://news.ycombinator.com/item?id=46778574>
 
-[^hn-spicy]: HN 사용자 `spicyjpeg`: PlayStation이 16비트 프레임버퍼의 색 띠를 덜 보이게 하려고 GPU에 4×4 Bayer 행렬을 하드코딩했으며 “On a period-accurate CRT TV using a cheap composite video cable, the picture would get blurred enough to hide away the dithering artifacts; obviously an emulator or a modern LCD TV will quickly reveal them, resulting in a distinct grainy look”라고 적었다.
+[^hn-spicy]: HN 사용자 `spicyjpeg`: PlayStation이 16비트 프레임버퍼의 색 띠를 덜 보이게 하려고 GPU에 4×4 Bayer 행렬을 하드코딩했으며 “On a period-accurate CRT TV using a cheap composite video cable, the picture would get blurred enough to hide away the dithering artifacts; obviously an emulator or a modern LCD TV will quickly reveal them, resulting in a distinct grainy look”라고 적었다. <https://news.ycombinator.com/item?id=46772890>
 
-[^hn-ggam]: HN 사용자 `ggambetta`가 ZX Spectrum 레이트레이서에서 순서 디더링을 썼으며 8×8 픽셀 블록마다 두 색만 쓸 수 있는 제약 때문에 사실상 흑백 디더링이 되었다고 밝혔다.
+[^hn-ggam]: HN 사용자 `ggambetta`가 ZX Spectrum 레이트레이서에서 순서 디더링을 썼으며 8×8 픽셀 블록마다 두 색만 쓸 수 있는 제약 때문에 사실상 흑백 디더링이 되었다고 밝혔다. <https://news.ycombinator.com/item?id=46771746>
 
-[^hn-quag]: HN 사용자 `quag`가 블루 노이즈를 포함해 여러 디더링 방식을 구현해 본 결과 준난수 수열이 가장 좋았다고 적자, `leguminous`가 64×64 블루 노이즈 텍스처가 현대 GPU에서 충분히 빠른데 무슨 이점이 있는지 물으며 시간축 성분을 더하는 문제를 함께 제기했다.
+[^hn-quag]: HN 사용자 `quag`가 블루 노이즈를 포함해 여러 디더링 방식을 구현해 본 결과 준난수 수열이 가장 좋았다고 적자, `leguminous`가 64×64 블루 노이즈 텍스처가 현대 GPU에서 충분히 빠른데 무슨 이점이 있는지 물으며 시간축 성분을 더하는 문제를 함께 제기했다. <https://news.ycombinator.com/item?id=46774477> <https://news.ycombinator.com/item?id=46774612>
 
-[^hn-subproto]: HN 사용자 `subprotocol`: “In chrome it says 'Loading assets, please wait...' and hangs. but it works for me in firefox”
+[^hn-subproto]: <https://news.ycombinator.com/item?id=46771043>

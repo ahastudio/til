@@ -336,17 +336,17 @@ deprecated 하기는커녕 오히려 강화하고 모듈을 정비했다는 사�
 
 ---
 
-[^leoncos]: HN 사용자 `leoncos`의 댓글.
-[^serf]: HN 사용자 `serf`의 댓글.
-[^nicolailolansen]: HN 사용자 `nicolailolansen`의 댓글.
-[^fnands]: HN 사용자 `fnands`의 댓글.
-[^dekhn]: HN 사용자 `dekhn`의 댓글.
-[^wongarsu]: HN 사용자 `wongarsu`의 댓글.
-[^pzo]: HN 사용자 `pzo`의 댓글.
-[^arcanine]: HN 사용자 `arcanine`의 댓글.
-[^nnevatie]: HN 사용자 `nnevatie`의 댓글.
-[^amorroxic]: HN 사용자 `amorroxic`의 댓글.
-[^Joel_Mckay]: HN 사용자 `Joel_Mckay`의 댓글.
-[^Sesse__]: HN 사용자 `Sesse__`의 댓글.
-[^markusMB]: HN 사용자 `markusMB`의 댓글.
-[^plasticeagle]: HN 사용자 `plasticeagle`의 댓글.
+[^leoncos]: <https://news.ycombinator.com/item?id=48422596>
+[^serf]: <https://news.ycombinator.com/item?id=48424903>
+[^nicolailolansen]: <https://news.ycombinator.com/item?id=48457698>
+[^fnands]: <https://news.ycombinator.com/item?id=48457885>
+[^dekhn]: <https://news.ycombinator.com/item?id=48469220>
+[^wongarsu]: <https://news.ycombinator.com/item?id=48458066>
+[^pzo]: <https://news.ycombinator.com/item?id=48459512>
+[^arcanine]: <https://news.ycombinator.com/item?id=48458248>
+[^nnevatie]: <https://news.ycombinator.com/item?id=48458162> <https://news.ycombinator.com/item?id=48462038>
+[^amorroxic]: <https://news.ycombinator.com/item?id=48458538>
+[^Joel_Mckay]: <https://news.ycombinator.com/item?id=48461885>
+[^Sesse__]: <https://news.ycombinator.com/item?id=48463020>
+[^markusMB]: <https://news.ycombinator.com/item?id=48463541>
+[^plasticeagle]: <https://news.ycombinator.com/item?id=48459111>

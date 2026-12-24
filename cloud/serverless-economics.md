@@ -255,5 +255,5 @@ CPU 한 대를 놀리는 비용과 GPU 한 대를 놀리는 비용은 자릿수�
 
 ---
 
-[^hn-brad]: HN 사용자 `bradwood`: “This is at worst a polemic and at best a half-baked argument that doesn't account for half the benefits of serverless. With serverless I have no IP networks to manage and secure, no servers to manage, patch, secure and a whole failure domain I can sidestep. The FTE cost of insourcing all this is simply not considered in this piece.”
-[^hn-glenn]: HN 사용자 `glenngillen`: “TLDR: if you have a serverless function that runs 24/7 it would have been cheaper to just pay for hosting the equivalent compute in a dedicated server yourself. Is anybody surprised by this? I can't say I've ever recalled anybody even pretend that serverless is cheaper for that kind of use case, that's not what it's pitched for. Seems like 37Signals is going to a lot of effort to discredit cloud-based approaches lately, with some straw man arguments.”
+[^hn-brad]: <https://news.ycombinator.com/item?id=34966895>
+[^hn-glenn]: <https://news.ycombinator.com/item?id=35020175>

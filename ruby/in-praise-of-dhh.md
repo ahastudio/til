@@ -2,7 +2,7 @@
 
 원문: [In Praise of dhh](https://okayfail.com/2025/in-praise-of-dhh.html)
 
-Lobste.rs 토론: <https://lobste.rs/s/necwp9/praise_dhh> (120점, 68개 댓글). 이 글 자체에 대한 HN 스레드는 없다.
+Lobste.rs 토론: <https://lobste.rs/s/necwp9/praise_dhh> (120점, 68개 댓글)
 
 ## 요약
 
@@ -404,12 +404,12 @@ Ruby Central이 연 25만 달러를 잃을까 두려워 결정을 내렸다면 �
 
 ---
 
-[^lob-dmathieu]: Lobste.rs 사용자 `dmathieu`: “DHH is not gone. He's always been a brat. It's the world where being a brat is not fine which is gone. All of them are therefore now able to express themselves as they see fit.” 스레드 최다 득표 댓글이다.
-[^lob-dlisboa]: Lobste.rs 사용자 `dlisboa`: “That removes too much personal responsibility from himself for his own opinions. People don't suddenly align themselves with alt-right ideology and science denialism as if afflicted by a disease at no fault of their own. DHH didn't wake up one day and think 'why don't I give this modern take on fascism a chance?', he already had the inception of his current ideals way back when.”
-[^lob-munificent]: Lobste.rs 사용자 `munificent`: “DHH is certainly responsible for who he has become, but the author of this post is not obligated to make their writing about that blame and responsibility if that's not what they want to talk about.”
-[^lob-schneems-device]: Lobste.rs 사용자 `schneems`: “I also think we can be critical of him and appreciative of his prior contributions. I like the duality of making him into two different people as a narrative (if imperfect) device to do that.”
-[^lob-schneems]: Lobste.rs 사용자 `schneems`: “I think it's about control. He is attacking things that people use to otherwise have power over him. Yes, he believes the things he says. But he's emphasizing and focusing on divisive things as a mechanism to drive out those that won't kiss his ring. Or to frame it another way: Even if you agree with his hateful positions: he is not your ally. He will attack you, and the community if it means he retains control.” 자신을 Rails 상위 50위 기여자였고 여러 해 함께 일했다고 밝혔다.
-[^lob-technomancy]: Lobste.rs 사용자 `technomancy`: “It's a good post, but it could use some indication that the title is satirical. I probably saw it three or four times and assumed it was going to be dogshit until I clicked this link... Most people are not going to make it that far; they are going to immediately close the tab. I guess this must be intentional, but I'd like to understand why.”
-[^lob-ekuber]: Lobste.rs 사용자 `ekuber`: “On the other hand, the people that would skip reading this because of the title already have enough context and share positions with the OP on a lot. It also will attract people who would otherwise likely avoid an article critical of DHH and it might change a subset of those peoples' minds.”
-[^lob-mitsuhiko]: Lobste.rs 사용자 `mitsuhiko`: “If you ignore the fact that he's so much in the spotlight, he's been right about a lot (developer ergonomics, conventions over configuration, the taste that he set with Rails, etc.) and wrong on some things (tone, provocation, and a few culture-war takes that land poorly). Measured against other high-profile tech figures, his misses aren't uniquely egregious; he's the classic, opinionated public voice. The current wave of condemnation feels wrong to me.”
-[^lob-author]: 저자 `filipamv`의 답글: “Please read the post. I wrote it precisely for people like you, you are its intended audience. He has moved beyond bad arguments or clumsy framing, he has moved beyond the benefit of the doubt. He is weaponizing your benefit of the doubt, what you are doing right here, and using it against people like me.”
+[^lob-dmathieu]: Lobste.rs 사용자 `dmathieu`: “DHH is not gone. He's always been a brat. It's the world where being a brat is not fine which is gone. All of them are therefore now able to express themselves as they see fit.” 스레드 최다 득표 댓글이다. <https://lobste.rs/s/necwp9/praise_dhh#c_uxlluk>
+[^lob-dlisboa]: <https://lobste.rs/s/necwp9/praise_dhh#c_dtsl7q>
+[^lob-munificent]: <https://lobste.rs/s/necwp9/praise_dhh#c_hz4ubw>
+[^lob-schneems-device]: <https://lobste.rs/s/necwp9/praise_dhh#c_dt4x75>
+[^lob-schneems]: Lobste.rs 사용자 `schneems`: “I think it's about control. He is attacking things that people use to otherwise have power over him. Yes, he believes the things he says. But he's emphasizing and focusing on divisive things as a mechanism to drive out those that won't kiss his ring. Or to frame it another way: Even if you agree with his hateful positions: he is not your ally. He will attack you, and the community if it means he retains control.” 자신을 Rails 상위 50위 기여자였고 여러 해 함께 일했다고 밝혔다. <https://lobste.rs/s/necwp9/praise_dhh#c_htxfva>
+[^lob-technomancy]: <https://lobste.rs/s/necwp9/praise_dhh#c_dcnzy3>
+[^lob-ekuber]: <https://lobste.rs/s/necwp9/praise_dhh#c_cpl6ub>
+[^lob-mitsuhiko]: <https://lobste.rs/s/necwp9/praise_dhh#c_mqmpks>
+[^lob-author]: <https://lobste.rs/s/necwp9/praise_dhh#c_d7acr7>

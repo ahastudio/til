@@ -35,7 +35,7 @@ Linux 7.2는 2026년 6월 28일 첫 릴리스 후보(RC)에 진입할 예정이�
 `strtomem_pad()`와 `memcpy_and_pad()`는 원시 메모리 조작이 필요한 경우에 사용된다.
 `memcpy()`와 `memset()`은 NUL 종료가 아예 필요 없는 바이너리 데이터 복사 맥락에 쓰인다. [^D-Coder]
 
-[^D-Coder]: D-Coder는 “362개 패치는 `strncpy`가 제거된 사용 위치 수이며, 반드시 버그 수를 의미하지는 않는다”고 지적했다. 패치 수와 실제 취약점 수는 구분해야 한다.
+[^D-Coder]: D-Coder는 “362개 패치는 `strncpy`가 제거된 사용 위치 수이며, 반드시 버그 수를 의미하지는 않는다”고 지적했다. 패치 수와 실제 취약점 수는 구분해야 한다. <https://news.ycombinator.com/item?id=48614475>
 
 ### NUL 종료 문자열의 역사적 맥락
 
@@ -44,7 +44,7 @@ Pascal은 문자열 앞에 길이를 저장하는 방식을 채택해 버퍼 오
 Dennis Ritchie 자신도 1990년에 팻 포인터(fat pointer) 타입을 C에 추가할 것을 제안했으나,
 C99, C11을 거쳐 C23에 이르기까지 표준에 채택되지 않았다. [^sirwhinesalot]
 
-[^sirwhinesalot]: sirwhinesalot은 Dennis Ritchie가 1990년 팻 포인터 타입을 제안했으나 표준 위원회가 채택하지 않았음을 지적했다. Walter Bright의 2007년 “C's greatest mistake” 글도 같은 방향의 제안이었지만 C11에도 반영되지 않았다. “우리는 지금 C23인데, 아직도 없다. 대신 `_Generic`과 VLA는 있다!”
+[^sirwhinesalot]: sirwhinesalot은 Dennis Ritchie가 1990년 팻 포인터 타입을 제안했으나 표준 위원회가 채택하지 않았음을 지적했다. Walter Bright의 2007년 “C's greatest mistake” 글도 같은 방향의 제안이었지만 C11에도 반영되지 않았다. “우리는 지금 C23인데, 아직도 없다. 대신 `_Generic`과 VLA는 있다!” <https://news.ycombinator.com/item?id=48616314>
 
 ## 비평
 
@@ -55,7 +55,7 @@ C99, C11을 거쳐 C23에 이르기까지 표준에 채택되지 않았다. [^si
 더 정직한 보도는 “버그를 일으킬 수 있는 패턴의 제거”와 “실제 취약점 수정”을 구분하는 것이다.
 숫자는 크고 설득력 있어 보이지만, 그 의미를 오해하면 작업의 성격을 왜곡할 수 있다.
 
-[^WalterBright]: WalterBright는 “C 코드를 검토할 때마다 `strncpy`를 찾았고 항상 버그를 발견했다”고 말했다. 반복적인 실수 패턴이었다는 현장 증언이다.
+[^WalterBright]: WalterBright는 “C 코드를 검토할 때마다 `strncpy`를 찾았고 항상 버그를 발견했다”고 말했다. 반복적인 실수 패턴이었다는 현장 증언이다. <https://news.ycombinator.com/item?id=48614950>
 
 ### 점진적 기여의 가시성 문제
 
@@ -64,8 +64,8 @@ C99, C11을 거쳐 C23에 이르기까지 표준에 채택되지 않았다. [^si
 이 작업이 6년이 걸렸다는 사실은 단순히 느린 진행이 아니라,
 이런 유형의 작업에 할당 가능한 주의 집중의 한계를 반영한다. [^lambdaone]
 
-[^twothreeone]: twothreeone은 “새 기능에는 쉽게 공로를 인정받지만, 나쁜 기능을 제거하는 일이 오히려 커널처럼 근본적인 것에서는 더 중요하다”고 말했다.
-[^lambdaone]: lambdaone은 “이런 지루한 갈아내기가 시스템 엔지니어링의 진짜 작업이 이루어지는 곳”이라고 표현했다.
+[^twothreeone]: twothreeone은 “새 기능에는 쉽게 공로를 인정받지만, 나쁜 기능을 제거하는 일이 오히려 커널처럼 근본적인 것에서는 더 중요하다”고 말했다. <https://news.ycombinator.com/item?id=48615153>
+[^lambdaone]: lambdaone은 “이런 지루한 갈아내기가 시스템 엔지니어링의 진짜 작업이 이루어지는 곳”이라고 표현했다. <https://news.ycombinator.com/item?id=48614523>
 
 ### 언어 설계 실수와 하위 호환성의 비용
 
@@ -74,7 +74,7 @@ C99, C11을 거쳐 C23에 이르기까지 표준에 채택되지 않았다. [^si
 Linux 커널은 자체적인 결정권이 있었기에 6년 만에 제거할 수 있었지만,
 C 표준 자체에서 `strncpy()`는 여전히 사라지지 않았다. [^mrlonglong]
 
-[^mrlonglong]: mrlonglong은 “NUL 종료 문자열이 컴퓨팅 역사에서 가장 큰 실수라고 생각한다. Pascal 방식의 문자열이 훨씬 안전했을 것”이라고 말했다.
+[^mrlonglong]: mrlonglong은 “NUL 종료 문자열이 컴퓨팅 역사에서 가장 큰 실수라고 생각한다. Pascal 방식의 문자열이 훨씬 안전했을 것”이라고 말했다. <https://news.ycombinator.com/item?id=48613153>
 
 ## 인사이트
 
@@ -92,7 +92,7 @@ C 언어는 문자열을 일급 타입으로 정의하지 않았고, 그 결과 
 개발자들은 어떤 함수를 써야 하는지 항상 선택해야 했다.
 Rust, Go, Python 같은 언어들이 문자열을 일급 타입으로 설계한 이유가 여기 있다.
 
-[^cm2187]: cm2187은 “문자열 데이터타입 하나 없어서 이 많은 고통을 겪어야 했다”고 요약했다.
+[^cm2187]: cm2187은 “문자열 데이터타입 하나 없어서 이 많은 고통을 겪어야 했다”고 요약했다. <https://news.ycombinator.com/item?id=48615643>
 
 ### NUL과 NULL의 혼동이 드러내는 인지 부하
 
@@ -101,7 +101,7 @@ NUL(ASCII 0x00 문자)과 NULL(void* 0 포인터)은 개념적으로 다르지�
 개발자가 암묵적 지식으로 구분해야 한다는 것을 의미한다. [^rswail]
 `strncpy()` 같은 함수의 NUL 종료 버그는 이 혼동이 실제 결함으로 이어진 사례다.
 
-[^rswail]: rswail은 “이 스레드에서 NUL(ASCII 비인쇄 문자, 바이트 값 0)과 NULL(유효한 메모리를 가리키지 않는 포인터, `((void *) 0)`)을 혼동하는 것이 흥미롭다”고 지적했다.
+[^rswail]: rswail은 “이 스레드에서 NUL(ASCII 비인쇄 문자, 바이트 값 0)과 NULL(유효한 메모리를 가리키지 않는 포인터, `((void *) 0)`)을 혼동하는 것이 흥미롭다”고 지적했다. <https://news.ycombinator.com/item?id=48616827>
 
 ### 잘못 설계된 API 하나의 누적 유지보수 비용
 
