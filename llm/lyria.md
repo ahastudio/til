@@ -2,152 +2,185 @@
 
 <https://deepmind.google/models/lyria/>
 
-Google DeepMind가 개발한 AI 음악 생성 모델 시리즈. 텍스트, 이미지, 영상으로부터
-보컬과 다중 악기 트랙을 포함한 고품질 음악을 생성한다.
+## 소개
 
-## Lyria 3
+Google DeepMind가 만드는 음악 생성 모델이다.
+글이나 사진이나 연주를 받아 노래와 여러 악기가 담긴 음원을 만든다.
+2023년 11월의 첫 모델은 YouTube Shorts의 배경 음악을 위한 도구였다.
+2026년 12월 15일에 나온 Lyria 4는 이미 만든 곡의
+일부를 고치는 편집 기능을 앞세운다.
 
-2026년 2월 18일, Google이 Gemini 앱에 Lyria 3를 베타로 출시했다. DeepMind의 가장
-진보된 음악 생성 모델이다.
+## 모델과 이용 경로
 
-<https://blog.google/innovation-and-ai/products/gemini-app/lyria-3/>
+| 모델         | 공개             | 길이        | 입력                      | 쓰는 곳                             |
+| ------------ | ---------------- | ----------- | ------------------------- | ----------------------------------- |
+| Lyria 4      | 2026년 12월 15일 | 45초~5분    | 글, 노래가 없는 연주 음원 | Google Flow Music, Google AI Studio |
+| Lyria 3.5    | 2026년 9월 3일   | 최대 약 3분 | 글, 사진                  | Gemini 앱, Gemini API               |
+| Lyria 3 Clip | 미리보기 판      | 30초        | 글, 사진                  | Gemini API                          |
 
-### 주요 기능
+이 표의 길이와 입력은 Gemini API 문서의 값이다.[^api]
+API에서 Lyria 4는 유료 등급에서만 쓸 수 있고,
+편집을 포함한 요청 한 번에 0.10달러이다.[^api]
+실시간으로 음악을 이어 만들던 Lyria RealTime API는
+2026년 12월 15일에 종료되었다.[^api]
+Gemini 앱의 음악 생성은 18세 이상만 쓸 수 있다.
 
-- **텍스트 → 음악**: 프롬프트로 30초 트랙 생성. 가사, 보컬, 커버 아트까지 자동
-  생성한다. 예: “양말이 짝을 찾는 내용의 코믹 R&B 슬로우 잼”
-- **이미지/영상 → 음악**: 사진이나 영상을 업로드하면 분위기에 맞는 곡을
-  생성한다.
-- **자동 가사 생성**: 이전 버전과 달리 사용자가 가사를 직접 입력할 필요 없이
-  프롬프트 기반으로 자동 생성.
-- **세밀한 제어**: 스타일, 보컬, 템포 등 음악 요소를 사용자가 조정할 수 있다.
+## 주요 기능
 
-### 기술 구조
+### 만들기
 
-Latent Diffusion 아키텍처를 사용한다. Stable Diffusion과 유사하지만 오디오에
-최적화했다. 기존 “주크박스” 방식과 달리 루프를 조합하지 않고 풀 편곡을 처음부터
-생성한다.
+Lyria 4는 글로 적은 설명과 직접 쓴 가사로 곡 전체를 만든다.
+흥얼거린 가락을 악기 연주로 바꾸거나,
+악기 하나의 소리를 바탕으로 나머지 편곡을 채울 수도 있다.
+다만 API에서는 참고 음원으로 노래나 말소리가 없는 연주만 받는다.[^api]
 
-- **Chunk 기반 자기회귀(Autoregression)**: 2초 단위 청크로 오디오를 생성하며,
-  이전 컨텍스트를 참조해 흐름을 유지한다.
-- **양방향 WebSocket**: 실시간 스트리밍을 위한 라이브 연결을 유지한다.
-- **오디오 품질**: 최대 48kHz 스테레오.
-- **장르 지원**: 일렉트로닉, 오케스트라, 재즈, 앰비언트, 팝, 록, 영화 음악 등.
+### 고치기
 
-### 이용 조건
+- 짧은 음원이나 주제를 최대 5분 길이의 곡으로 늘린다.
+- 곡의 한 부분만 다시 만들거나 빈 곳을 채운다.
+- 가락과 창법을 유지하면서 가사를 바꾸거나 다른 언어로 옮긴다.
+- 드럼, 베이스, 보컬처럼 나뉜 stem(악기별 음원)을 따로 떼거나 바꾼다.
+- 가락과 보컬을 유지하면서 장르를 바꾼다.
 
-| 항목        | 내용                                                                 |
-| ----------- | -------------------------------------------------------------------- |
-| 대상        | 18세 이상 Gemini 사용자                                              |
-| 지원 언어   | 영어, 독일어, 스페인어, 프랑스어, 힌디어, 일본어, 한국어, 포르투갈어 |
-| 트랙 길이   | 30초                                                                 |
-| 구독자 혜택 | AI Plus, Pro, Ultra 구독자 한도 상향                                 |
-
-<https://gemini.google/overview/music-generation/>
+복잡한 박자 변화, 긴 전환부,
+일부 언어의 가사 발음은 아직 개선하고 있는 부분이라고 밝힌다.
 
 ## 저작권과 안전장치
 
-### 생성 음악의 저작권
+### 만든 음악의 권리
 
-**Google은 생성물의 소유권을 주장하지 않는다**.
-[Generative AI 추가 약관](https://policies.google.com/terms/generative-ai)에
-따르면 사용자가 자신의 콘텐츠에 대한 지적재산권을 보유한다.
+Google 서비스 약관은 서비스로 만든 독창적인 콘텐츠에
+대해 Google이 소유권을 주장하지 않는다고 적는다.[^tos]
+이는 Google과 사용자 사이의 약속이며,
+그 음악이 저작권으로 보호받는지는 별개의 문제다.
+미국 저작권청은 사람이 표현 요소를 충분히 정한 경우에만 생성형 AI의 결과가
+보호받을 수 있고, 프롬프트를 제공한 것만으로는 부족하다고 결론지었다.[^usco]
 
-다만 몇 가지 제한이 있다.
+### YouTube 수익
 
-- **개인적·비상업적 용도**로 허용된다. 스트리밍 서비스 배포 등 상업적 사용은
-  별도 라이선스 필요.
-- **동일 결과물 가능**: Google이 다른 사용자에게 동일하거나 유사한 콘텐츠를
-  생성할 수 있으며 그 권리를 보유한다고 약관에 명시되어 있다.
-- **무료 vs 유료**: 무료 서비스 이용 시 입력과 생성 결과를 Google 제품 개선에
-  활용할 수 있다. 유료 구독(AI Plus/Pro/Ultra)에서는 사용하지 않는다.
+YouTube의 수익 정책은 독창적이고 진정성 있는 콘텐츠를 요구하고,
+대량으로 만들거나 반복적인 콘텐츠를 수익 대상에서 뺀다.[^yt]
+AI로 만든 음악인지보다 그런 방식으로 찍어 낸 채널인지가 이 정책의 기준이다.
 
-AI 생성 콘텐츠의 저작권은 법적으로 미확정 영역이다. 미국 저작권청은 순수 AI
-생성물에 대해 저작권 등록을 거부한 전례가 있어, 약관상 “사용자가 보유한다”는
-표현과 실제 법적 보호 사이에 간극이 존재한다.
+### 워터마크와 모방 방지
 
-### YouTube 수익화
+모든 음원에는 귀로 구별할 수 없는 SynthID 워터마크가 들어간다.
+API로 만든 Lyria 4의 음원에는 출처를 기록하는 C2PA 메타데이터도 붙는다.[^lyria4]
+Lyria 3를 발표할 때 Google은 특정 가수의 이름을 넣으면
+비슷한 분위기를 내는 넓은 영감으로 받아들인다고 설명했다.[^lyria3]
+Lyria 4의 API 문서는 특정 가수나 목소리나 기존 곡을
+흉내 내라는 요청이 막힐 수 있다고 적는다.[^api]
 
-Gemini 앱에서 생성한 음악을 YouTube 영상의 BGM으로 사용하고 수익화하는 것은
-“상업적 사용”에 해당할 가능성이 높아 현재 약관상 명확하지 않다.
+## 변화 과정
 
-YouTube Dream Track은 별도 경로다. Lyria 3 기반이나 레이블(UMG 등)과의 라이선스
-하에 작동하며, Shorts 크리에이터에게 직접 제공된다. 수익 배분의 세부 조건은
-공개되지 않았다.
+### 2023년의 Lyria와 Dream Track
 
-YouTube 자체의 AI 음악 정책도 고려해야 한다.
+첫 Lyria는 YouTube와 함께 공개되었다.[^first]
+Dream Track은 Charlie Puth, John Legend, Sia 등 참여에 동의한 가수의
+목소리 스타일로 Shorts용 30초 음악을 만드는 실험이었다.[^first]
+YouTube의 Music AI Incubator에서는 가수와
+작곡가와 프로듀서가 도구에 의견을 냈다.[^first]
 
-- AI 음악 수익화 자체는 금지하지 않는다.
-- 대량 생산·반복 콘텐츠는 2025년 7월부터 수익화 제외 대상이다.
-- AI 사용 공개 의무가 2025년 10월부터 적용된다.
-- Content ID 등록은 사실상 어렵다. AI 패턴 유사성, 독점성 증명 불가 등이
-  원인이다.
+### 2026년 2월의 Lyria 3
 
-### SynthID 워터마크
+2026년 2월 18일 Gemini 앱에 들어간 Lyria 3는 설명이나 사진이나 영상으로
+30초 곡을 만들고 가사와 표지까지 붙였다.[^lyria3]
+Google은 이 곡의 목표가 음악 걸작이 아니라 재미있고
+독특한 자기표현이라고 썼다.[^lyria3]
 
-생성된 모든 트랙에 SynthID가 삽입된다. 사람이 인지할 수 없는 워터마크로 AI 생성
-콘텐츠를 식별한다. Gemini 앱에서 파일을 업로드하면 Google AI로 생성된 것인지
-확인할 수 있다.
+### 2026년 초의 경쟁 서비스
 
-### 아티스트 모방 방지
+| 항목   | [Suno](https://suno.com/) | [Udio](https://www.udio.com/) |
+| ------ | ------------------------- | ----------------------------- |
+| 출시   | 2023년 말                 | 2024년 4월                    |
+| 강점   | 속도와 편의성             | 음질과 제어                   |
+| 음반사 | WMG와 합의                | UMG와 합의                    |
 
-특정 아티스트 이름을 프롬프트에 넣으면 직접 모방이 아닌 넓은 의미의 스타일
-영감으로 해석한다. 원본 표현(original expression)을 위한 도구로 설계했다는 것이
-Google의 입장이다.
+## 분석
 
-## 역사
+### 생성에서 편집으로 옮긴 중심
 
-### Lyria (v1) - 2023년 11월
+Lyria 3는 친구에게 보낼 30초 곡을, Lyria 4는 작업실에서 다듬을 곡을 겨냥한다.
+둘을 가르는 것은 길이보다 처음부터 다시 만들지 않고 고칠 수 있는지이다.
+한 번에 만들어진 곡은 마음에 들거나 버리거나 둘 중 하나지만,
+부분을 바꿀 수 있는 곡은 작업의 재료가 된다.
 
-Google DeepMind가 YouTube와 협력하여 공개했다. YouTube Shorts용 음악 생성
-엔진으로 출발했다. 악기와 보컬 포함 고품질 음악 생성, 스타일 변환, 이어
-만들기(continuation) 기능을 지원했다.
+### 두 갈래의 사용자
 
-### Dream Track
+Gemini 앱은 음악을 모르는 사람에게 완성된 곡을 주고,
+Flow Music과 API는 음악을 아는 사람에게 조절할 부분을 준다.
+같은 기술이지만 앞쪽에서는 선택지가 적을수록,
+뒤쪽에서는 많을수록 좋은 도구가 된다.
 
-Lyria 기반의 YouTube 실험 기능이다. Alec Benjamin, Charlie Puth, Charli XCX,
-Demi Lovato, John Legend, Sia, T-Pain 등 아티스트의 음악 스타일로 30초
-사운드트랙을 생성할 수 있었다. 가사, 반주, AI 보컬을 동시에 생성하는 방식이다.
-Lyria 3 출시와 함께 Dream Track이 미국 외 글로벌로 확대되었다.
+## 비평
 
-### Music AI Incubator
+### 학습 자료에 대한 설명의 빈칸
 
-YouTube의 Music AI Incubator에서 아티스트, 작곡가, 프로듀서가 참여해 피드백을
-제공하며 도구를 발전시켰다. 처음부터 새 음악 생성, 스타일 변환, 반주 생성 등의
-도구를 개발했다.
+Google은 Lyria 3를 학습시키며
+저작권과 협력사와의 계약에 매우 유의했다고 밝힌다.[^lyria3]
+그러나 어떤 음원을 어떤 조건으로 썼는지는 말하지 않는다.
+출력을 막는 필터와 워터마크는 결과에 대한 장치이며,
+학습에 쓰인 음악가가 동의하고 보상을 받았는지에 답하지 않는다.
 
-## 다른 AI 음악 생성 서비스와 비교
+### 협력자의 추천으로 채운 품질 근거
 
-| 항목      | Lyria 3            | Suno         | Udio         |
-| --------- | ------------------ | ------------ | ------------ |
-| 출시      | 2026.02            | 2023 말      | 2024.04      |
-| 강점      | 플랫폼 규모        | 속도, 편의성 | 음질, 제어력 |
-| 최신 모델 | Lyria 3            | V5           | Allegro v1.5 |
-| 무료 제공 | Gemini 내장        | 50크레딧/일  | 10크레딧/일  |
-| 플랫폼    | Gemini 앱          | 독립 웹앱    | 독립 웹앱    |
-| 저작권    | 자체 학습, SynthID | WMG 합의     | UMG 합의     |
-
-- [Suno](https://suno.com/): 텍스트 프롬프트로 가사와 보컬 포함 완성곡을
-  생성한다. 무료 ~$30/월. 2024년 RIAA 소송 후 WMG와 합의.
-- [Udio](https://www.udio.com/): 전 DeepMind 엔지니어 창업. 스템 추출, 인페인팅,
-  리믹스 등 세밀한 제어 제공. UMG와 라이선스 계약 체결.
+모델 페이지는 작곡가와 회사 대표의 칭찬을 싣지만
+다른 모델과 비교한 청취 평가는 제시하지 않는다.
+추천한 사람들이 미리 써 본 협력자라는 점도 함께 고려해야 한다.
 
 ## 인사이트
 
-**플랫폼 통합의 위력**. 독립 AI 음악 서비스들이 수천만 사용자를 확보한 반면,
-Google은 7.5억 MAU의 Gemini 앱과 YouTube Dream Track이라는 배포 채널을 보유한다.
-AI 음악 생성이 별도 앱이 아닌 범용 AI 어시스턴트의 기능으로 자리잡는 전환점이 될
-수 있다.
+### 고칠 수 있어야 생기는 작가의 몫
 
-**저작권 선제 대응**. 경쟁 서비스들이 기존 음원 학습으로 소송에 직면한 반면,
-Google은 자체 학습 데이터, SynthID 워터마크, 아티스트 모방 방지 정책으로 저작권
-리스크를 구조적으로 회피하고 있다.
+편집 기능은 편리함을 넘어 권리와도 이어진다.
+미국 저작권청의 기준에서는 프롬프트만으로 부족하고,
+사람이 결과를 창의적으로 배열하거나 고친 부분은 보호받을 수 있다.[^usco]
+구간을 고르고 가사를 쓰고 악기를 다시 연주해 넣는
+과정이 많을수록 사람이 정한 표현도 늘어난다.
+이런 도구로 만든 곡을 발표할 사람은 완성본만이 아니라 어디를
+어떻게 바꾸었는지 작업 기록을 남겨 두어야 한다.
+나중에 자신의 몫을 설명할 근거는 프롬프트가 아니라 그 기록이다.
 
-## 참고 자료
+### 소유권을 주장하지 않는다는 말의 크기
 
-- [Use Lyria 3 to create music tracks in the Gemini app - Google Blog](https://blog.google/innovation-and-ai/products/gemini-app/lyria-3/)
-- [Gemini - Music Generation](https://gemini.google/overview/music-generation/)
-- [Lyria 3 - Google DeepMind](https://deepmind.google/models/lyria/)
-- [Google adds Lyria 3 AI-music model to its Gemini app - Music Ally](https://musically.com/2026/02/18/google-adds-lyria-3-ai-music-model-to-its-gemini-app/)
-- [Transforming the future of music creation - Google DeepMind](https://deepmind.google/blog/transforming-the-future-of-music-creation/)
-- [Generative AI Additional Terms of Service - Google](https://policies.google.com/terms/generative-ai)
+Google이 소유하지 않는다는 말을 내가 소유한다는 뜻으로 읽기 쉽지만 둘은 다르다.
+아무도 독점할 수 없는 곡이라면 다른 사람이 가져다 써도 막기 어렵다.
+개인 영상의 배경 음악에는 문제가 되지 않지만,
+상표처럼 쓸 광고 음악이나 게임의 주제곡에는 큰 차이가 된다.
+음악을 어디에 쓸지에 따라 필요한 것이
+사용 허락인지 독점권인지 먼저 나누어야 한다.
+
+### 배경 음악에서 먼저 사라지는 일
+
+30초 곡과 0.10달러짜리 요청이 가장 먼저 대신하는 것은 유명 가수의 노래가 아니다.
+이름 없이 영상과 매장과 광고에 쓰이던 음악이다.
+이런 일은 많은 연주자와 작곡가가 경력을 시작하고 생계를 잇던 자리이기도 하다.
+Google은 AI가 창작자를 대신하지 않고 돕기를 바란다고
+말하지만, 그 결과는 모델의 기능이 아니라 음악을 사는 쪽의 선택에서 정해진다.
+전문가용 편집 기능의 발전과 신인이 설 자리의 감소는 동시에 일어날 수 있다.
+
+### 닫힌 모델 위에 쌓는 작업의 수명
+
+Lyria RealTime API는 다음 모델로 자동으로 이어 주지 않고 종료되었다.[^api]
+실시간 연주에 이 API를 쓰던 작품은 다른 방법을 찾아야 한다.
+악기는 수십 년 뒤에도 같은 소리를 내지만
+서비스로 제공되는 모델은 회사의 일정에 따라 사라진다.
+오래 공연하거나 유지할 작품이라면 결과 음원과 stem을 직접 보관하고,
+실시간 기능에는 공개 모델인 Magenta RealTime처럼 서비스 종료의
+영향을 받지 않는 것을 쓰는 편이 안전하다.
+
+---
+
+[^first]: Google DeepMind, [Transforming the future of music creation](https://deepmind.google/blog/transforming-the-future-of-music-creation/), 2023-11-16
+
+[^api]: Google AI Studio, [Generate and edit music with Lyria - Gemini API](https://ai.google.dev/gemini-api/docs/music-generation)
+
+[^tos]: Google, [Google Terms of Service](https://policies.google.com/terms)
+
+[^usco]: U.S. Copyright Office, [Copyright Office Releases Part 2 of Artificial Intelligence Report](https://www.copyright.gov/newsnet/2025/1060.html), 2025-01-29
+
+[^yt]: YouTube Help, [YouTube channel monetization policies](https://support.google.com/youtube/answer/1311392)
+
+[^lyria4]: Google AI Studio, [Lyria 4 - Gemini API](https://ai.google.dev/gemini-api/docs/models/lyria-4)
+
+[^lyria3]: Google, [Use Lyria 3 to create music tracks in the Gemini app](https://blog.google/innovation-and-ai/products/gemini-app/lyria-3/), 2026-02-18
