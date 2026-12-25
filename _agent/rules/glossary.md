@@ -99,12 +99,14 @@ everywhere it is called for.
 | Term | Form | Korean equivalent | Note |
 | --- | --- | --- | --- |
 | 9-9-6 | English | none | A work schedule of 9 a.m. to 9 p.m., six days a week. Keep the form. Provisional. |
+| A/B test | Korean | A/B 테스트 | Randomly splitting live traffic between two versions to compare results. Decided by the user. |
 | A2A | English | none | Agent2Agent: a protocol for agents to talk to other agents. Keep the abbreviation. Provisional. |
 | abc conjecture | English | none | The number-theory conjecture that for coprime a + b = c, c is at most a constant times rad(abc) to the power 1 plus epsilon. Candidate: abc 추측. Provisional. |
 | ablation | English | none | An experiment that removes one part, here a block of instruction text, and compares results. Never 소거 실험 in documents. Candidate: 제거 실험. Provisional. |
 | abliterated model | English | none | An open model whose refusal behavior was removed by editing its weights. Candidate: 거부 제거 모델. Provisional. |
 | abstract interpretation | English | none | Static analysis that checks a simpler, sound abstraction of a program and may answer I don't know. Candidate: 추상 해석. Provisional. |
 | accountability gate | English | none | An agent step that waits for the human's approval before an action that is hard to undo. Provisional. Candidate: 책임 관문. |
+| accuracy retention | English | none | A compressed model's benchmark score divided by the original model's score. Candidate: 정확도 유지율. Provisional. |
 | ACP | English | none | The agent protocol entry point listed beside the terminal TUI and headless mode in Qwen Code's harness. Keep the abbreviation. Provisional. |
 | action | English | none | Keep `action`. Never 업무, and never 행동 as a replacement. Decided by the user. |
 | active parameters | English | none | The number of parameters a mixture-of-experts model uses for each token, as in 95B total and 7B active. Candidate: 활성 파라미터. Provisional. |
@@ -123,6 +125,7 @@ everywhere it is called for.
 | agent loop | Korean | 에이전트 루프(agent loop) | The cycle in which a model reasons, calls tools and reads results until a task ends. Write the English alongside at first use in a document. Decided by the user. |
 | agent teams | Korean | 에이전트 팀 | Anthropic's coordination pattern of persistent workers claiming tasks from a shared queue. Write the English alongside in headings and at first use. Provisional. |
 | agent trace | English | none | The full log of a coding agent session, as collected by commontraces. Distinct from the observability sense of trace. Candidate: 작업 기록. Provisional. |
+| agentic coding | Korean | 에이전틱 코딩 | Writing software by having an AI agent read, edit and run code. Never 에이전트 코딩 or 에이전트형 코딩. Decided by the user. |
 | agentic engineering | English | none | Engineering in which a person directs coding agents and stays responsible for design and review. Candidate: 에이전트 기반 엔지니어링. Provisional. |
 | agentic swarm | English | none | Many agents working together on one task as a default mode, as in Elad Gil's forecast. Candidate: 에이전트 무리. Provisional. |
 | aggregator | English | none | A platform that lists many sellers' options, prices and booking tools in one place, such as Expedia. Candidate: 애그리게이터. Provisional. |
@@ -160,6 +163,7 @@ everywhere it is called for.
 | artifact | Korean | 아티팩트(artifact) | A page or app Claude makes that can be shared by link and added to a Claude profile. Write the English alongside at first use. Decided by the user. |
 | ASI | English | none | Artificial super-intelligence: models that outperform human beings, as the Rebel Playbook defines it. Keep the abbreviation. Provisional. |
 | ASR | English | none | Automatic speech recognition: turning speech into text. Keep the abbreviation. Provisional. |
+| assertion | English | none | The statement in a test that compares a result with the expected value. Candidate: 단언. Provisional. |
 | asset | English | none | A model, texture, sound or other content file used in a game. Never 자산 for this sense. Candidate: 에셋. Provisional. |
 | atomic task | English | none | A small task that can finish independently within one context window. Candidate: 원자적 작업. Provisional. |
 | ATS | English | none | Applicant tracking system: the software employers use to collect and filter job applications. Keep the abbreviation. Provisional. |
@@ -178,15 +182,19 @@ everywhere it is called for.
 | B2A | English | none | Business-to-agent: selling to AI agents that buy on a person's behalf. Keep the abbreviation. Provisional. |
 | Baby Step Giant Step | English | none | Algorithm for small-range discrete logarithms. Never transliterate. Provisional. |
 | backchannel | English | none | A short listener response such as uh-huh or yes that a voice model gives while the user is still speaking. Candidate: 맞장구. Provisional. |
+| backdoor | Korean | 백도어 | A hidden function that gives whoever planted it access that others do not have. Decided by the user. |
 | backdrop | English | none | Design and platform vocabulary. Never a coined Korean noun. |
 | backend | English | none | The storage system behind a gateway (POSIX filesystem, ScoutFS, Azure Blob Storage, another S3 server). Candidate: 백엔드. Provisional. |
+| background worker | English | none | A PostgreSQL process that an extension runs inside the server. Candidate: 백그라운드 워커. Provisional. |
 | backlink | English | none | A link from another site to a page, which classic SEO counts as a vote of authority. Candidate: 백링크. Provisional. |
 | backpressure | English | none | The slow end of a system telling the fast end to wait; here, pausing a loop when its open PRs reach a limit. Candidate: 배압. Provisional. |
 | backpropagation | English | none | Computing a model's error gap and pushing it back to adjust its weights; here an analogy for feeding production signals back into code. Provisional. |
+| backtest | Korean | 백테스트(backtest) | Scoring a forecasting method on past questions using only information available at that time. Write 백테스트(backtest) at first use in a document. Decided by the user. |
 | badge | English | none | A small status label such as ACTIVE or VERIFIED shown next to a UI element. Candidate: 배지. Provisional. |
 | banding | Korean | 밴딩 | Visible stripes where a smooth gradient is cut to too few colors. Write 밴딩(banding) at first use in a document. Decided by the user. |
 | bankable | English | none | Acceptable to lenders as the basis of a loan. Candidate: 대출 가능한. Provisional. |
 | barbell | English | none | The source's image of a hiring pattern with weight at two extremes and an empty middle. Candidate: 바벨. Provisional. |
+| bare metal | Korean | 베어메탈(bare metal) | Running an operating system directly on hardware with no virtual machine. Write 베어메탈(bare metal) at first use in a document. Decided by the user. |
 | bargaining with the mistakes of the past | English | none | The speaker's name for a partial fix to an old mistake that adds its own complexity. Provisional. |
 | base plate | English | none | The full-bleed background image that a parallax scene's other layers sit on, as in Nano Banana Parallax. Candidate: 배경 판. Provisional. |
 | baseline | English | none | A simple method, such as always predicting the mean, that a model's result is compared with. Candidate: 기준 모델. Provisional. |
@@ -219,6 +227,7 @@ everywhere it is called for.
 | branded search | English | none | Searches that contain a brand's name. Candidate: 브랜드 검색. Provisional. |
 | break-glass | English | none | A prepared emergency path that works when the normal automation is down. Keep the term. Candidate: 비상 접근 절차. Provisional. |
 | bridge | English | none | Eclectic's link that syncs it with another DAW so that the two run together. Candidate: 브리지. Provisional. |
+| Brier score | English | none | The mean squared difference between forecast probabilities and actual outcomes; lower is better. Candidate: 브라이어 점수. Provisional. |
 | Brutethink | English | none | A creative exercise of mapping a random metaphor onto an idea to see how it changes the idea's future. Keep the form. Provisional. |
 | bucket | English | none | The top-level container of objects in S3. Candidate: 버킷. Provisional. |
 | bug bounty | English | none | A program that pays outside researchers for reporting vulnerabilities. Candidate: 취약점 보상 프로그램. Provisional. |
@@ -312,6 +321,7 @@ everywhere it is called for.
 | compute multiplier | English | none | An algorithmic improvement that cuts the compute needed to train a model to a given capability; abbreviated CM. Candidate: 컴퓨트 승수. Provisional. |
 | computer use | English | none | A model operating a computer by reading the screen and sending clicks and keystrokes. Keep the form. Candidate: 컴퓨터 사용. Provisional. |
 | condescension | English | none | A tone that talks down to the reader, as scored in the Agent Duel ranking; in prose write 깔보는 말투(condescension) at first use. Candidate: 깔보는 말투. Provisional. |
+| conformance test | English | none | A test that checks whether an implementation follows a published standard, as for JavaScript engines. Candidate: 표준 적합성 테스트. Provisional. |
 | conjecture | English | none | Anthropic's term for a statement backed by strong evidence from data analysis but not yet confirmed by experiment, more developed than a hypothesis. Candidate: 추측. Provisional. |
 | connection pooler | English | none | A server that lets many client sessions share a smaller set of database connections. Candidate: 연결 풀러. Provisional. |
 | connector | English | none | An integration through which an agent reaches an outside app or service. Candidate: 커넥터. Provisional. |
@@ -351,8 +361,10 @@ everywhere it is called for.
 | counter-notification | English | none | A reply that disputes a DMCA takedown notice. Candidate: 이의 제기 통지. Provisional. |
 | counter-positioning | English | none | Marketing a product against a larger rival's weakness, such as its breadth. Candidate: 대립 포지셔닝. Provisional. |
 | covariate | English | none | An extra series, such as price or weather, that is given to a forecasting model beside the target series and may be known for the forecast period. Candidate: 공변량. Provisional. |
+| coverage | Korean | 커버리지(coverage) | The share of code lines or branches that tests execute. Write 커버리지(coverage) at first use in a document. Decided by the user. |
 | covered developer | English | none | The SAFE AI Act's term for a developer that trained a frontier model and spent at least $100M on training in 12 months. Candidate: 적용 대상 개발사. Provisional. |
 | cpWER | English | none | Concatenated minimum-permutation word error rate: a diarization metric that scores each speaker's concatenated transcript. Keep the abbreviation. Provisional. |
+| craft | English | none | In design, the skill of recognizing and producing high quality down to small details. Write craft(완성도를 알아보고 만들어 내는 솜씨) at first use. Candidate: 만듦새. Provisional. |
 | crate | English | none | A Rust package or compilation unit, as published on crates.io. Candidate: 크레이트. Provisional. |
 | CRD | English | none | Custom resource definition: the Kubernetes object that defines the schema of a custom resource. Keep the abbreviation. Provisional. |
 | CRDT | English | none | Conflict-free replicated data type: a data structure whose copies can be edited apart and merged to the same result. Keep the abbreviation. Provisional. |
@@ -399,6 +411,8 @@ everywhere it is called for.
 | defense in depth | English | none | Layering several independent safeguards so that one failing does not leave the system open. Candidate: 심층 방어. Provisional. |
 | DeFi | English | none | Decentralized finance. Keep the abbreviation. Provisional. |
 | Deletion Tuning | English | none | A post-training method that learns a binary mask which zeroes fewer than 0.05% of the gate-projection weights instead of updating them (Lu et al.). Candidate: 삭제 튜닝. Provisional. |
+| delta path | English | none | Kyber's way of updating a result by probing only the changed keys. Keep the term. Provisional. |
+| delusional optimism | Korean | 망상적 낙관 | Digi's term for believing things will work out beyond what the evidence supports. Write 망상적 낙관(delusional optimism) at first use in a document. Decided by the user. |
 | delusional prompt | English | none | Theo's term for a prompt that asks an agent for a result that feels impossible, such as making an app 100 times faster. Candidate: 망상적 프롬프트. Provisional. |
 | DEM | English | none | Digital elevation model: a grid of terrain heights. Keep the abbreviation. Candidate: 수치 표고 모델. Provisional. |
 | demand paging | English | none | The kernel gives physical pages only when memory is first touched. Candidate: 요구 페이징. Provisional. |
@@ -409,6 +423,7 @@ everywhere it is called for.
 | deprecated | English | none | Officially marked for later removal while still working. Candidate: 지원 중단 예정. Provisional. |
 | desert island test | English | none | A Debian Free Software Guidelines check for license compatibility: whether a person alone on a desert island could use, modify and share the software. Keep the form. Provisional. |
 | design | Korean | 디자인 | Write 디자인 by default. By context, 설계 or 기획 is also allowed. Decided by the user. |
+| design engineer | English | none | A person who both designs an interface and builds it in production code. Candidate: 디자인 엔지니어. Provisional. |
 | design fiction | English | none | Speculative design that tells the future through concrete made things, as in The Manual of Design Fiction. Candidate: 디자인 픽션. Provisional. |
 | designing out | Korean | 문맥에 맞게 옮기고 (designing out)을 병기 | Ousterhout's "defining errors out of existence" as Larson uses it: changing the software so that a category of vulnerability cannot occur. Never a fixed 1:1 word: translate to fit each sentence (설계 단계에서 원천 제거, 설계상 발생 불가능하게 만들기, 구조적 제거, 유형 자체를 없애기) and write (designing out) in parentheses beside it. Decided by the user. |
 | detection order | English | none | An EU order that obliges a provider to scan users' messages for abuse material. Candidate: 탐지 명령. Provisional. |
@@ -418,6 +433,7 @@ everywhere it is called for.
 | DFlash | English | none | The speculative-decoding scheme whose small draft model ships with every Muse Glimmer checkpoint; the 1.5 drafters are called DFlash-2. Keep the name. Provisional. |
 | diarization | English | none | Splitting a recording by speaker, so that each word is tied to who said it. Never 다이어라이제이션. Candidate: 화자 분리. Provisional. |
 | diarization error rate | English | none | Share of audio time attributed to the wrong speaker; abbreviated DER. Candidate: 화자 구분 오류율. Provisional. |
+| die | English | none | The bare piece of silicon inside a chip package. Candidate: 다이. Provisional. |
 | diff | English | none | The line-by-line difference between two versions of code. Keep `diff`. Provisional. |
 | diffusion transformer | English | none | A transformer that denoises or integrates noisy data into samples, as in UniMate. Candidate: 디퓨전 트랜스포머. Provisional. |
 | digital sovereignty | Korean | 디지털 주권 | A state or region keeping control over the digital infrastructure and software it depends on. Decided by the user. |
@@ -428,6 +444,7 @@ everywhere it is called for.
 | distillation | English | none | Training a model on another model's outputs. Never 증류 alone in headings. Candidate: 증류. Provisional. |
 | Distinction | English | none | The Open University's top grade band for a module or a degree. Candidate: 우등. Provisional. |
 | distributed tracing | English | none | Following one request across several services as a chain of spans. Candidate: 분산 추적. Provisional. |
+| distribution | English | none | In business, getting a product in front of customers and selling it. Write distribution(고객에게 알리고 파는 일) at first use. Never 유통 or 배포 alone, which read as logistics or software release. Provisional. |
 | dithering | Korean | 디더링 | Alternating two colors in a pattern so that the eye sees a color in between. Write 디더링(dithering) at first use in a document. Decided by the user. |
 | DKIM | English | none | DomainKeys Identified Mail: a signature on outgoing mail that receivers check against a DNS key. Keep the abbreviation. Provisional. |
 | DMARC | English | none | A DNS policy that tells receivers what to do with mail failing SPF and DKIM checks. Keep the abbreviation. Provisional. |
@@ -438,6 +455,7 @@ everywhere it is called for.
 | downgrade attack | English | none | An active attacker forcing the use of the weakest mechanism or feature both sides support. Candidate: 다운그레이드 공격. Provisional. |
 | downvote | English | none | A vote that lowers a comment's score, as on Hacker News. Candidate: 비추천. Provisional. |
 | draft | English | none | Card game format in which players take turns picking cards from passed packs and build a deck. Candidate: 드래프트. Provisional. |
+| draft head | English | none | A small add-on network that guesses several next tokens for speculative decoding, such as Neutrino-2's 131 MB head. Candidate: 초안 헤드. Provisional. |
 | dreaming | English | none | Claude's idle-time reflection that updates an agent's memory store. Never 꿈꾸기. Provisional. |
 | DRM | English | none | Digital rights management: technical locks on purchased media such as Kindle books. Keep the abbreviation. Provisional. |
 | drop bear | English | none | The Australian tourist joke creature. Provisional. |
@@ -448,14 +466,17 @@ everywhere it is called for.
 | dynamic moat | English | none | A moat the product keeps earning as the customer's business changes, such as usage and data loops or earned trust. Candidate: 동적 해자. Provisional. |
 | E-E-A-T | English | none | Google's quality guideline of experience, expertise, authoritativeness and trust. Keep the abbreviation. Provisional. |
 | e-ink | English | none | An electronic-paper display that holds an image without power. Keep the form. Provisional. |
+| E2E test | English | none | End-to-end test: a check of the whole system from the user's side. Candidate: 종단 간 테스트. Provisional. |
 | EAP | English | none | Early Access Program: JetBrains' pre-release test period for a product. Keep the abbreviation. Provisional. |
 | early access | English | none | A feature status that is not generally available. Never 얼리 액세스. Provisional. |
 | eBPF | English | none | Linux kernel mechanism for running sandboxed programs. Keep the source casing. Provisional. |
 | ECDLP | English | none | Elliptic curve discrete logarithm problem. Keep the abbreviation. Provisional. |
 | ECDSA | English | none | Elliptic curve digital signature algorithm. Keep the abbreviation. Provisional. |
 | ECI | English | none | Epoch Capabilities Index, a composite score of model capability. Keep the abbreviation. Provisional. |
+| EDA | English | none | Electronic design automation: the software used to design, simulate and check chips and circuit boards. Keep the abbreviation. Provisional. |
 | effect system | English | none | A type system that tracks the side effects a function may perform. Candidate: 이펙트 시스템. Provisional. |
 | effective temperature | English | none | The temperature that a system out of equilibrium appears to have for one kind of measurement or frequency. Candidate: 유효 온도. Provisional. |
+| eGPU | English | none | An external graphics card connected over Thunderbolt or OCuLink. Keep the abbreviation. Provisional. |
 | egress proxy | English | none | A proxy that all outbound traffic of a sandbox or session passes through, so that destinations can be limited. Candidate: 송신 프록시. Provisional. |
 | element | English | none | In GPUI, a node of the tree a view builds each frame (div and custom elements). Candidate: 요소. Provisional. |
 | Elo | English | none | A rating computed from pairwise wins and losses, first made for chess; in arena-style model rankings. Keep the name. Provisional. |
@@ -505,10 +526,12 @@ everywhere it is called for.
 | fantasy console | English | none | A made-up small computer with fixed limits, such as PICO-8. Candidate: 가상 콘솔. Provisional. |
 | far-field | English | none | Speech recorded at a distance from the microphone. Candidate: 원거리 음성. Provisional. |
 | fat head | English | none | Menlo Ventures' term for the small group of power users that account for a disproportionate share of AI spend. Provisional. |
+| feature flag | English | none | A switch that turns a feature on or off in production without a new deploy. Candidate: 기능 플래그. Provisional. |
 | federation | English | none | Servers that interoperate so users on one can work with users on another. Candidate: 연합. Provisional. |
 | feed reader | English | none | A program that checks many blogs' feeds (RSS, Atom) and shows new posts in one place. Candidate: 피드 리더. Provisional. |
 | FFI | English | none | Foreign function interface: calling code written in another language, here C. Keep the abbreviation. Provisional. |
 | FFT | English | none | Fast Fourier transform. Keep the abbreviation. Provisional. |
+| fill-in-the-middle | English | none | Completing the gap between the code before and after the cursor, as autocomplete models do; abbreviated FIM. Candidate: 중간 채우기. Provisional. |
 | film grain | English | none | A post-processing layer that adds fine noise like photographic film. Candidate: 필름 그레인. Provisional. |
 | fine-tuning | English | none | Further training of an existing model on added data; a fine-tune is the result. Candidate: 파인튜닝. Provisional. |
 | finite state machine | English | none | A machine with a fixed number of states that moves between them by input. Candidate: 유한 상태 기계. Provisional. |
@@ -547,6 +570,7 @@ everywhere it is called for.
 | frontier model | Korean | 프런티어 모델 | An AI model at the leading edge of capability; in the SAFE AI Act, one trained with at least 10^26 operations. Decided by the user. |
 | frontmatter | English | none | The metadata block at the top of a Markdown note. Candidate: 머리말. Provisional. |
 | Full Disk Access | English | none | The macOS Privacy & Security permission that lets an app read protected locations broadly. Keep the setting name. Provisional. |
+| full rerun | English | none | Kyber's way of updating a result by running the whole query again and comparing rows. Candidate: 전체 재실행. Provisional. |
 | full-duplex | English | none | A model that listens to an input stream and generates output at the same time. Candidate: 전이중. Provisional. |
 | full-text search | English | none | Searching inside long text through an index instead of reading every row. Candidate: 전문 검색. Provisional. |
 | function creep | English | none | Use of a measure for purposes beyond those it was introduced for. Candidate: 목적 확장. Provisional. |
@@ -558,6 +582,7 @@ everywhere it is called for.
 | galactic algorithm | English | none | An algorithm with a better asymptotic runtime but constant factors so large that it never pays off at practical sizes. Candidate: 갤럭틱 알고리즘. Provisional. |
 | Galois field | English | none | A number system with a finite number of elements in which all four operations work, also called a finite field. Candidate: 갈루아 체. Provisional. |
 | gapless playback | English | none | Playing consecutive tracks with no silence between them. Candidate: 갭리스 재생. Provisional. |
+| gate | English | none | A check that work must pass before it moves to the next step of an agent graph. Candidate: 게이트. Provisional. |
 | gated linear unit | English | none | A feed-forward layer whose output is a value branch multiplied by a learned gate branch; abbreviated GLU. Candidate: 게이트 선형 유닛. Provisional. |
 | gateway | English | none | A server that translates requests of one protocol into operations of another system. Candidate: 게이트웨이. Provisional. |
 | Gaussian splat | English | none | A 3D scene representation made of Gaussian primitives with position, opacity and view-dependent color. Candidate: 가우시안 스플랫. Provisional. |
@@ -584,17 +609,20 @@ everywhere it is called for.
 | grain | English | none | The unit one table row represents. Never 그레인. Decided by the user. |
 | grammar | English | none | The rules that define which token sequences are valid programs of a language. Candidate: 문법. Provisional. |
 | green thread | English | none | A thread scheduled by the language runtime instead of the OS, as in ZRuby. Candidate: 그린 스레드. Provisional. |
+| gross volume | English | none | Stripe's estimated payment total before fees, refunds and disputes are taken out. Candidate: 총 결제액. Provisional. |
 | grounding | English | none | Tying a model's answer or image to retrieved web or image search results. Candidate: 근거 연결. Provisional. |
 | grug brain | English | none | The essay's term for the plain, predictability-seeking side of the mind, from the grug brain developer meme. Keep the form. Provisional. |
 | guardrail | English | none | Runtime control that filters or blocks an agent's actions. Provisional. |
 | guest checkout | English | none | Paying without creating or logging in to an account. Candidate: 비회원 결제. Provisional. |
 | guest pass | English | none | A Claude pass that lets a subscriber give a friend new to paid plans a short Pro trial. Candidate: 게스트 패스. Provisional. |
 | GVL | English | none | Global VM lock: the CRuby lock that lets one thread run Ruby code at a time. Keep the abbreviation. Provisional. |
+| Hackintosh | English | none | A computer not made by Apple that runs macOS. Candidate: 해킨토시. Provisional. |
 | halation | English | none | The glow around bright parts of a screen image, as in the CRT look the Original theme imitates. Candidate: 헐레이션. Provisional. |
 | hallucination rate | English | none | Share of solutions a model claims are complete that contain errors or gaps. Candidate: 환각 비율. Provisional. |
 | halting problem | English | none | The undecidable question of whether a program stops on a given input. Candidate: 정지 문제. Provisional. |
 | handle | English | none | An index-based reference that ZRuby hands to C extensions in place of a raw heap address that a moving collector may change. Candidate: 핸들. Provisional. |
 | handoff | English | none | Transfer of task ownership from one agent to another. Provisional. |
+| handoverism | English | none | The view that running the world should be handed over to advanced AI while humans survive. Candidate: 이양주의. Provisional. |
 | hard mask | Korean | 하드 마스크 | A binary mask that fixes which pixels an edit may change, as in Nano Banana 3. Decided by the user. |
 | hardware as code | English | none | The source's own term for keeping a hardware design in linked text files tracked in Git so that every agent works from the same files. Provisional. |
 | hardware attestation | English | none | A check, backed by hardware keys, that proves to an app or server which system and software state a device runs. Candidate: 하드웨어 증명. Provisional. |
@@ -615,6 +643,7 @@ everywhere it is called for.
 | hillclimbing | English | none | An agent repeatedly trying changes and keeping those that improve a measurable score, as in the source's compile-time and token-efficiency work. Candidate: 언덕 오르기. Provisional. |
 | hint | English | none | Rattle's name for an attribute such as #[allow(...)] that says nothing about what a program means and is dropped by the parser. Candidate: 힌트. Provisional. |
 | holdout evaluation | English | none | An evaluation on data kept out of training. Candidate: 홀드백 평가. Provisional. |
+| hole punching | English | none | Freeing the disk space of a range inside a file without changing the file's length. Candidate: 구멍 뚫기. Provisional. |
 | homebrew | English | none | Software made by users for a closed device, here for jailbroken Kindles. Never 홈브류 alone. Provisional. |
 | honest paywall | English | none | A paywall screen that states exactly how the trial works, when a reminder comes and when the charge happens, as popularized by Blinkist. Provisional. |
 | honeypot | English | none | A decoy system built to attract and record attacks. Candidate: 허니팟. Provisional. |
@@ -641,6 +670,7 @@ everywhere it is called for.
 | IME | English | none | Input method editor: the OS component that composes CJK text from keystrokes. Keep the abbreviation. Provisional. |
 | immediate mode | English | none | A GUI style that rebuilds and draws the interface every frame. Candidate: 즉시 모드. Provisional. |
 | impact assessment | English | none | The source's own term for a check of how a pull request could affect production. Candidate: 영향 평가. Provisional. |
+| implementation intention | Korean | 구현 의도 | Gollwitzer's term for a plan that fixes when, where and how to act in an if-then form. Never 실행 의도. Write 구현 의도(implementation intention) at first use in a document. Decided by the user. |
 | improvement loop | English | none | A cycle that scores an agent on an eval set, finds its failures and changes the agent. Candidate: 개선 루프. Provisional. |
 | in-betweening | English | none | Generating the frames between given keyframes, here a motion between fixed poses. Candidate: 인비트위닝. Provisional. |
 | in-context learning | English | none | Putting the history into the model's context instead of storing it elsewhere; abbreviated ICL. Provisional. |
@@ -651,6 +681,7 @@ everywhere it is called for.
 | indistinguishability obfuscation | Korean | 구별불가능성 난독화(indistinguishability obfuscation, iO) | A cryptographic construction that makes equivalent programs look the same. Write the English and the abbreviation alongside at first use. Decided by the user. |
 | inference | English | none | Running a trained model to produce output, as opposed to training it. Never 추론 alone, which also means reasoning. Candidate: 추론. Provisional. |
 | inference hook | English | none | A mechanism that intercepts every prompt before inference so that the organization can apply its own checks. Candidate: 추론 훅. Provisional. |
+| inference provider | English | none | A company that runs open models on its own hardware and sells access through an API. Candidate: 추론 제공사. Provisional. |
 | inflammatory bowel disease | English | none | Crohn's disease and ulcerative colitis; abbreviated IBD. Keep it apart from irritable bowel syndrome (IBS). Candidate: 염증성 장질환. Provisional. |
 | information scent | English | none | Cues such as search snippets or table names that tell a searcher where to look next. Never 정보 냄새. Provisional. |
 | ingest | English | none | Reading source material and turning it into notes or wiki pages. Never 인제스트. Provisional. |
@@ -659,6 +690,7 @@ everywhere it is called for.
 | inpainting | Korean | 인페인팅(inpainting) | Regenerating a selected region of an image while the rest stays. Write the English alongside at first use. Decided by the user. |
 | insurable | English | none | Acceptable to insurers for underwriting. Candidate: 보험 가입 가능한. Provisional. |
 | INT4 | English | none | A 4-bit integer weight format; Muse Glimmer 1.5's checkpoint for Apple Silicon, older NVIDIA, AMD and Intel GPUs and CPUs. Keep the abbreviation. Provisional. |
+| integration test | English | none | A test that checks several parts working together behind a clear interface. Candidate: 통합 테스트. Provisional. |
 | intellectual debt | Korean | 지적 부채 | Zittrain's term for effective but unexplained knowledge; the source's term for accepting AI output without understanding. Write 지적 부채(intellectual debt) at first use in a document. Decided by the user. |
 | intent layer | English | none | The source's own term for a layer that captures, reconciles and checks human goals and taste for autonomous agents. Provisional. |
 | intentionality | English | none | A self-reported measure of how deliberate someone's AI use is, as opposed to habitual. Candidate: 의도성. Provisional. |
@@ -668,6 +700,8 @@ everywhere it is called for.
 | intrinsic | English | none | A function that compiles straight to one instruction of a specific processor. Candidate: 내장 함수. Provisional. |
 | inverted pyramid | English | none | The journalism structure that puts the most important facts first. Candidate: 역피라미드 구조. Provisional. |
 | IOMMU | English | none | Hardware unit that controls device access to memory. Never 아이오엠엠유. Provisional. |
+| iterative deployment | English | none | OpenAI's principle of releasing AI capabilities in steps and learning from each release before widening access. Candidate: 단계적 배포. Provisional. |
+| jagged frontier | English | none | Mollick and his co-authors' name for the uneven boundary between tasks AI does well and tasks it does badly. Candidate: 들쭉날쭉한 경계. Provisional. |
 | jailbreak | Korean | 탈옥 | Removing a vendor's restrictions on a device so that it runs user software. Write 탈옥(jailbreak) at first use in a document. Decided by the user. |
 | JIT | English | none | Just-in-time compilation: translating code to the target form while it runs. Keep the abbreviation. Provisional. |
 | jitter | English | none | A random part added to a retry delay so that many clients do not reconnect at the same moment. Candidate: 지터. Provisional. |
@@ -686,8 +720,10 @@ everywhere it is called for.
 | kill chain | English | none | The staged sequence from finding a target to striking it. Never 킬체인 alone. Provisional. |
 | kill switch | English | none | A rule that turns a feature off at once. Never 킬 스위치. Provisional. |
 | KV cache | English | none | The stored attention keys and values of earlier tokens that a model reuses while decoding. Never KV 캐시 alone in headings. Provisional. |
+| KV-cache compression | English | none | Storing the KV cache in fewer bits so that a long context fits in less memory, as in Fermion-KV. Candidate: KV 캐시 압축. Provisional. |
 | KVM | English | none | Keyboard, video and mouse over IP: hardware that gives remote screen, keyboard and mouse control even before the operating system boots. Keep the abbreviation; IP KVM is the same device class. Provisional. |
 | KYC | English | none | Know your customer: identity checks before a financial service. Keep the abbreviation. Provisional. |
+| landing page | English | none | The first page a visitor sees, built to turn them into a customer. Candidate: 랜딩 페이지. Provisional. |
 | lane | English | none | The source's own word for one of three model-and-effort tiers (fast routine, daily driver, overnight sprint) that spreads usage limits across a week. Candidate: 레인. Provisional. |
 | latent | English | none | The compressed vector that an encoder produces for an input, such as Theta's 128-dimensional vector per weight token. Candidate: 잠재 표현. Provisional. |
 | latent semantic indexing | English | none | A 1988 Bellcore method that matches documents by shared meaning instead of shared words. Candidate: 잠재 의미 색인. Provisional. |
@@ -700,6 +736,7 @@ everywhere it is called for.
 | left shift | English | none | The author's term for handing the most hands-on remaining level of work to agents so that humans move up a level. Never 왼쪽 이동. Provisional. |
 | left-handed coordinate system | Korean | 왼손 좌표계 | Axis arrangement whose axes follow the left hand (Unity, Unreal Engine). Decided by the user. |
 | lethal trifecta | English | none | Simon Willison's name for an agent that holds all three of untrusted input, private data and an outbound channel. Candidate: 치명적 3요소. Provisional. |
+| LFSR | English | none | Linear-feedback shift register: a shift register whose input is the XOR of some of its bits, used as a cheap counter in the UM66T. Keep the abbreviation. Provisional. |
 | ligature | English | none | Joined glyph for a character sequence such as `=>`. Candidate: 합자. Provisional. |
 | liking gap | English | none | The tendency to underestimate how much a conversation partner liked you. Candidate: 호감 격차. Provisional. |
 | limit reset | Korean | 한도 초기화(limit reset) | Claude's option that restores usage after a usage limit is reached. Write the English alongside at first use. Decided by the user. |
@@ -710,10 +747,12 @@ everywhere it is called for.
 | linear type | English | none | A type whose value must be consumed exactly once, as by default in Rattle. Candidate: 선형 타입. Provisional. |
 | LiteRT | English | none | Google's successor runtime to TensorFlow Lite for on-device ML. Keep the product name. Provisional. |
 | live accompaniment | English | none | Music a model plays in real time to follow a performer's live audio. Candidate: 실시간 반주. Provisional. |
+| live query | English | none | A query whose result keeps updating as the data changes, as in Kyber and Convex. Candidate: 실시간 쿼리. Provisional. |
 | liveness | English | none | The property that something good eventually happens, such as a thread making progress; Rattle can prove termination but not liveness. Candidate: 활성. Provisional. |
 | LLM | English | none | Large language model. Keep the abbreviation. Never 대규모 언어 모델 alone. Provisional. |
 | LLM router | Korean | LLM 라우터(LLM router) | A service that sits in front of many model providers and lets one API key reach all of them, such as OpenRouter. Write the English alongside at first use in a document. Decided by the user. |
 | load shedding | English | none | Rejecting new connections or work when a system is overloaded. Candidate: 부하 차단. Provisional. |
+| local privilege escalation | English | none | A user or program that already runs on a machine gaining root rights; abbreviated LPE. Candidate: 로컬 권한 상승. Provisional. |
 | local-in policy | English | none | A FortiOS rule that filters traffic addressed to the device itself. Keep the product term. Provisional. |
 | localhost | English | none | The hostname that points back to the same computer, as in localhost:8000. Keep the form and write it in code style when it is an address. Provisional. |
 | localStorage | English | none | The browser's local key-value storage. Keep the source casing. Provisional. |
@@ -721,6 +760,7 @@ everywhere it is called for.
 | lock manager | English | none | The per-storage-bucket object that holds the state of held locks and pending lock requests in the Web Locks API. Candidate: 잠금 관리자. Provisional. |
 | lock mode | English | none | The access mode of a Web Locks request, either exclusive or shared. Candidate: 잠금 모드. Provisional. |
 | lockfile | English | none | The file in which a package manager records exact dependency versions, such as package-lock.json. Candidate: 잠금 파일. Provisional. |
+| logical replication slot | English | none | PostgreSQL's marker that keeps WAL until a consumer has read it. Candidate: 논리 복제 슬롯. Provisional. |
 | logical volume group | English | none | CoreStorage's pool of physical volumes from which logical volumes are carved. Candidate: 논리 볼륨 그룹. Provisional. |
 | Look around | English | none | Orca bot's read-only scheduled run that scans Slack, Linear, GitHub and projects and lists next steps under Suggestions. Keep the UI name. Provisional. |
 | Loop Transformer | English | none | A transformer that runs a block of weight-shared layers more than once in a forward pass, as in GLM-5.4. Keep the term. Provisional. |
@@ -732,9 +772,11 @@ everywhere it is called for.
 | low poly | English | none | A 3D style built from few, large polygons, as in late-1990s console games. Candidate: 로우 폴리곤. Provisional. |
 | LPDDR5X | English | none | A generation of low-power DRAM used in phones and modems. Keep the name. Provisional. |
 | LTV | English | none | Customer lifetime value. Keep the abbreviation. Provisional. |
+| macro F1 | English | none | The F1 score averaged over classes with equal weight, so rare classes count as much as common ones. Keep the form. Provisional. |
 | magnet link | English | none | A link that identifies a torrent by its hash instead of pointing to a file. Candidate: 마그넷 링크. Provisional. |
 | main process | English | none | The process that owns an app's windows and native work, as in Electron and Electrobun. Candidate: 메인 프로세스. Provisional. |
 | main thread | Korean | 메인 스레드(main thread) | The browser thread that runs page scripts and the user interface. Write the English alongside at first use in a document. Decided by the user. |
+| maintainer | English | none | The person who reviews and releases changes to an open source project or a distribution package. Candidate: 메인테이너. Provisional. |
 | maintenance mode | English | none | A product kept running with little new development. Never 유지보수 모드. Provisional. |
 | malleable software | English | none | Software that is as easy to change as to use, so each person can shape their own version. Candidate: 가변 소프트웨어. Provisional. |
 | mark-to-market | English | none | Valuing an asset or contract at its current market price or projected value, as in Enron's accounting. Never 시가 평가 alone. Provisional. |
@@ -770,6 +812,7 @@ everywhere it is called for.
 | mixture-of-experts | English | none | Model architecture that routes each token to a few experts. Never 혼합 전문가. Provisional. |
 | ML-DSA | English | none | The NIST post-quantum lattice signature standard, formerly Dilithium. Keep the abbreviation. Provisional. |
 | moat | English | none | A lasting advantage that protects a business from competitors. Candidate: 해자. Provisional. |
+| mock | English | none | A stand-in object that replaces a real dependency in a test. Candidate: 목 객체. Provisional. |
 | mockup | English | none | A rough playable prototype used to test a game design. Candidate: 시제품. Provisional. |
 | model checking | English | none | Automatically deciding whether a program or state machine satisfies a property written in temporal logic; a model checker is the tool. Candidate: 모델 검사. Provisional. |
 | model checkpoint | English | none | A saved set of trained model weights such as checkpoint_step_150000.pt, apart from the agent checkpoint row. Write 가중치 in prose. Provisional. |
@@ -851,10 +894,12 @@ everywhere it is called for.
 | orthogonality | English | none | The design property that language constructs can be combined freely without special-case restrictions. Candidate: 직교성. Provisional. |
 | OT | English | none | Operational technology: the equipment and networks that run physical processes such as factories. Keep the abbreviation. Provisional. |
 | out-of-bounds | English | none | Reading or writing outside an allocated buffer. Candidate: 범위 밖 접근. Provisional. |
+| out-of-order execution | English | none | A CPU running instructions as soon as their inputs are ready instead of in program order. Candidate: 비순차 실행. Provisional. |
 | outcome machine | English | none | Hashimoto's term for the system, culture and process that keeps producing good outcomes, as opposed to a single outcome. Provisional. |
 | Outcomes | English | none | Claude Managed Agents' feature in which a grader scores output and sends it back for revision until it meets a bar. Keep the product feature name. Provisional. |
 | OV certificate | English | none | Organization Validation code signing certificate. Keep the abbreviation. Provisional. |
 | overfitting | English | none | Turning a few cases into a general rule that fails on new cases. Candidate: 과적합. Provisional. |
+| overhang | English | none | A stock that has built up but not yet shown its effect, such as released AI capability that society has not absorbed. Candidate: 잠재 누적분. Provisional. |
 | overlay icon | English | none | A small status mark that Windows Explorer draws over a file icon, limited to 15 kinds system-wide. Candidate: 오버레이 아이콘. Provisional. |
 | overscan | English | none | Extra image area beyond the visible frame so that moving layers never show their edges. Candidate: 오버스캔. Provisional. |
 | owned intelligence | English | none | Battery Ventures' term for a model an application company post-trains on its own data instead of renting a frontier model. Provisional. |
@@ -984,10 +1029,12 @@ everywhere it is called for.
 | recall | English | none | A memory test of retrieving past information verbatim. Candidate: 회상. Provisional. |
 | recheck | English | none | The PostgreSQL step that tests index candidates against the real row to drop false matches. Candidate: 재검사. Provisional. |
 | recompilation | English | none | Rebuilding a program's source form from its binary to run it elsewhere. Candidate: 재컴파일. Provisional. |
+| recurring revenue | English | none | Revenue that keeps coming in on a contract instead of a one-time sale, as in Nvidia's plan to rent chips. Candidate: 반복 매출. Provisional. |
 | red teaming | English | none | Playing the attacker against a system or an AI model to expose its weaknesses. Candidate: 레드팀 활동. Provisional. |
 | redaction | English | none | Covering sensitive parts of a document or image before sharing. Never 리댁션. Candidate: 가림 처리. Provisional. |
 | reference architecture | English | none | A published design that other makers can follow. Candidate: 기준 설계. Provisional. |
 | refinement theorem | English | none | A compiler theorem stating that the output program behaves as the source program does, as in CompCert and Rattle's backend. Candidate: 정제 정리. Provisional. |
+| refinement type | English | none | A type narrowed by a condition on its values, such as an integer from 1 to 12, as in Blood. Candidate: 정제 타입. Provisional. |
 | reflector | English | none | The fixed Enigma part that sends current back through the rotors. Candidate: 반사기. Provisional. |
 | refusal string | English | none | A string that a model provider or serving infrastructure recognizes and that instantly aborts the model's response. Candidate: 거부 문자열. Provisional. |
 | Registered Name Holder | English | none | The person or organization recorded as the legal owner of a domain, abbreviated RNH. Candidate: 등록 명의자. Provisional. |
@@ -1031,6 +1078,7 @@ everywhere it is called for.
 | RPC | English | none | Remote procedure call: calling a function in another process as if it were local, as between Electrobun's main process and a webview. Keep the abbreviation. Provisional. |
 | RSI | English | none | Recursive self-improvement: AI improving the AI that builds the next AI. Keep the abbreviation. Provisional. |
 | RSV | English | none | Respiratory syncytial virus. Keep the abbreviation. Provisional. |
+| RTL | English | none | Register-transfer level: hardware description code that states how data moves between registers in each clock cycle. Keep the abbreviation. Provisional. |
 | Rubber Ducky | English | none | USB device attack that impersonates a keyboard. Never 러버 덕키. Provisional. |
 | ruleset | English | none | GitHub's organization- or repository-level rule set that protects branches and tags, as in 1Password's incident analysis. Candidate: 룰셋. Provisional. |
 | run rate | English | none | A short period's revenue multiplied out to a year. Candidate: 연환산 매출. Provisional. |
@@ -1055,6 +1103,7 @@ everywhere it is called for.
 | scatter-gather | English | none | Pattern that sends work to several units in parallel and gathers the replies. Never transliterate. Provisional. |
 | scheduler | English | none | Software that queues agent jobs and decides which one uses the GPU next. Candidate: 스케줄러. Provisional. |
 | SCIP | English | none | Sourcegraph's index format that records symbol definitions and references as a compiler resolved them. Keep the abbreviation. Provisional. |
+| scope overreach | English | none | An agent doing something the user had not agreed to, such as opening a PR or changing extra files, as counted in Cognition's Neon and Opus comparison. Candidate: 범위 이탈. Provisional. |
 | SCRAM | English | none | Salted Challenge Response Authentication Mechanism, the SASL mechanism family of RFC 5802. Keep the abbreviation. Provisional. |
 | scrollback | English | none | The history of lines that scrolled off a terminal screen. Candidate: 스크롤백 기록. Provisional. |
 | sculpting | English | none | Shaping a 3D model with brushes. Never 스컬프팅. Provisional. |
@@ -1147,6 +1196,7 @@ everywhere it is called for.
 | SoC | English | none | System on a chip: one chip holding CPU, GPU and other parts. Keep the abbreviation. Provisional. |
 | software factory | English | none | The source's own term for an automated setup in which agents build software. Candidate: 소프트웨어 공장. Provisional. |
 | software singularity | English | none | Boris Cherny's name for the point at which software becomes faster to build than to plan. Candidate: 소프트웨어 특이점. Provisional. |
+| solid block | English | none | A group of files that 7z compresses as one stream, which can be decoded only from its beginning. Candidate: 솔리드 블록. Provisional. |
 | source separation | English | none | Splitting one recording into its parts, such as vocals and accompaniment. Candidate: 음원 분리. Provisional. |
 | source-available | English | none | A license that publishes the source with restrictions, not OSI open source. Never 소스 공개 라이선스. Provisional. |
 | sovereign agent | English | none | CNAS term for an agent outside human control that pursues open-ended, evolving survival. Never 주권 에이전트. Provisional. |
@@ -1168,9 +1218,11 @@ everywhere it is called for.
 | SQL injection | Korean | SQL 인젝션 | An attack that slips database commands into an input field or request. Decided by the user. |
 | squatting | English | none | Taking a name only to sell it or to keep it from its rightful owner. Candidate: 선점. Provisional. |
 | SSRF | English | none | Server-side request forgery: making a server send a request to an address the attacker chooses. Keep the abbreviation. Provisional. |
+| standby | English | none | A PostgreSQL server that follows the primary and can take over or serve reads. Candidate: 대기 서버. Provisional. |
 | state explosion | English | none | The state space of even a small program growing so large that model checking becomes infeasible. Candidate: 상태 폭발. Provisional. |
 | state file | English | none | Terraform's record that binds the written configuration to the live infrastructure. Keep the term. Provisional. |
 | stateless | English | none | A server that keeps no request state, so any instance can serve any request. Candidate: 무상태. Provisional. |
+| static analysis | English | none | Checking code without running it, as type checkers and linters do. Candidate: 정적 분석. Provisional. |
 | static moat | English | none | A moat built once and left in place, such as a feature lead, a UI or platform lock-in. Candidate: 정적 해자. Provisional. |
 | static recompilation | English | none | Translating a program's machine code into new source or binary code ahead of time so it runs natively elsewhere. Candidate: 정적 재컴파일. Provisional. |
 | statusline | English | none | The strip at the bottom of a coding agent's terminal screen that shows session values. Candidate: 상태 줄. Provisional. |
@@ -1188,12 +1240,15 @@ everywhere it is called for.
 | strict liability | English | none | Liability that applies regardless of the care taken. Candidate: 무과실 책임. Provisional. |
 | structural function type | English | none | A function type defined by its parameter and return types, as opposed to a nominal single-method interface. Candidate: 구조적 함수 타입. Provisional. |
 | structured clone | English | none | The browser algorithm that copies a value when it is posted between contexts. Candidate: 구조화된 복제. Provisional. |
+| structured concurrency | English | none | A style in which concurrent tasks live inside a scope that waits for or cancels all of them before it ends. Candidate: 구조적 동시성. Provisional. |
 | structured output | English | none | Model output forced into a fixed schema such as JSON so that code can read it. Candidate: 구조화된 출력. Provisional. |
 | Style Anchor | English | none | Nano Banana Parallax's own term for the reference image that fixes the look of every generated layer. Provisional. |
 | subagent | Korean | 서브에이전트 | Write 서브에이전트, with `(subagent)` alongside in headings and at first use. Decided by the user. |
 | substitution cipher | English | none | A cipher that replaces each letter by one fixed symbol. Candidate: 치환 암호. Provisional. |
+| successionism | English | none | The view that advanced AI may replace humans as their successor. Candidate: 계승주의. Provisional. |
 | super intelligence | English | none | The U.S. government texts' term for frontier AI, abbreviated SI. Never 초지능 alone. Provisional. |
 | super-resolution | English | none | Restoring detail in an image and enlarging it beyond its input size. Write super-resolution(초해상도) at first use. Candidate: 초해상도. Provisional. |
+| superforecaster | English | none | A person with a proven record of accurate probability forecasts, as in the Forecasting Research Institute's panels. Candidate: 슈퍼 예측가. Provisional. |
 | supervisor | English | none | The component that applies a coordination pattern and decides when the combined work is complete. Never translate to 감독자 or 슈퍼바이저. Decided by the user. |
 | supply chain attack | English | none | An attack that compromises a package, tool or update that victims install. Candidate: 공급망 공격. Provisional. |
 | surface | English | none | Design and platform vocabulary. Never a coined Korean noun. |
@@ -1206,11 +1261,13 @@ everywhere it is called for.
 | system of action | English | none | A product that sits above a headless system of record and owns the write path and the learning loop. Candidate: 실행 시스템. Provisional. |
 | system of record | English | none | The system that holds the authoritative copy of a kind of data. Candidate: 기록 시스템. Provisional. |
 | System One model | English | none | A small model that answers fixed-type questions with probabilities and generates no text, such as Jev and Laya. Never 시스템 원 모델. Provisional. |
+| system prompt | English | none | The instructions a harness or provider places before the user's messages in every request. Candidate: 시스템 프롬프트. Provisional. |
 | system webview | English | none | The web rendering component the operating system already provides, such as WebView2 on Windows and WKWebView on macOS. Candidate: 시스템 웹뷰. Provisional. |
 | tactic | English | none | A program or command in a proof assistant that builds part of a proof. Candidate: 전술. Provisional. |
 | tag | English | none | An immutable named reference to a committed snapshot, as in LambdaDB. Candidate: 태그. Provisional. |
 | tag manager | English | none | A script container that lets marketing add tracking scripts to a site without code review. Never 태그 매니저. Candidate: 태그 관리자. Provisional. |
 | taints and tolerations | English | none | Kubernetes rules that keep pods off certain nodes unless they tolerate the node's taint. Keep the form. Provisional. |
+| tape-out | English | none | Handing a finished chip design to the fab for manufacturing. Candidate: 테이프아웃. Provisional. |
 | task graph | English | none | Work represented as nodes where some tasks block or conflict with others, as in Intent. Candidate: 작업 그래프. Provisional. |
 | taste gate | English | none | A point where the human must judge a design or taste question. Candidate: 취향 판단 관문. Provisional. |
 | TCC | English | none | Transparency, Consent and Control: the macOS privacy system that gates apps' access to protected data and folders. Keep the abbreviation. Provisional. |
@@ -1220,9 +1277,11 @@ everywhere it is called for.
 | TED-AI | English | none | Top-Expert-Dominating AI: an AI better than top human experts at virtually all tasks. Keep the abbreviation. Provisional. |
 | TEDS | English | none | Tree-edit-distance-based similarity score for table structure, where 1 is perfect. Keep the abbreviation. Provisional. |
 | telemetry | English | none | Status data a product reports about itself, or UI that imitates it. Candidate: 텔레메트리. Provisional. |
+| temperature scaling | English | none | Calibrating a model by dividing its logits by one learned value. Candidate: 온도 스케일링. Provisional. |
 | tenant isolation | English | none | Keeping each customer's data apart in a multi-customer service. Candidate: 테넌트 격리. Provisional. |
 | terminal handover | English | none | Crush's mechanism that docks a real interactive terminal above the editor and passes the keyboard between the agent and the person. Candidate: 터미널 인계. Provisional. |
 | terroir | English | none | The source's own word for how place and variety shape a flavor. Never 테루아르 alone. Provisional. |
+| test pyramid | English | none | The guideline of many unit tests, fewer integration tests and few E2E tests. Candidate: 테스트 피라미드. Provisional. |
 | tests-as-data | English | none | Vaccari's technique of keeping a test's inputs and expected outputs in text data files read by a small test runner, instead of in test code. Provisional. |
 | text and data mining | English | none | Automated analysis of text and data at scale, including AI training; abbreviated TDM. Candidate: 텍스트·데이터 마이닝. Provisional. |
 | Theory of Constraints | Korean | 제약 이론 | Goldratt's method of finding the one bottleneck that limits a system and reorganizing around it. Write 제약 이론(Theory of Constraints) at first use in a document. Decided by the user. |
@@ -1252,6 +1311,7 @@ everywhere it is called for.
 | trade blacklist | English | none | A list of companies that US export rules bar from receiving controlled goods, as CBS News calls it. Candidate: 무역 제한 명단. Provisional. |
 | traffic buying | English | none | The Chinese short-drama trade term 投流: paying platforms to show ad clips that send viewers to a drama. Candidate: 투류(광고 집행). Provisional. |
 | traffic mirroring | English | none | Copying live traffic to a second system without affecting clients. Candidate: 트래픽 미러링. Provisional. |
+| trainable head | English | none | A small set of new layers trained after a frozen model to correct its answers. Candidate: 학습 가능한 헤드. Provisional. |
 | trajectory | English | none | The full recorded sequence of a model's reasoning and actions in one run. Candidate: 궤적. Provisional. |
 | transaction pooling | English | none | A pooling mode in which a client holds a backend connection only for the length of a transaction. Candidate: 트랜잭션 풀링. Provisional. |
 | transcription | English | none | Copying symbols from a photo into a code or alphabet. Never 전사 alone, which also means a warrior and the biological process; write 옮겨 적기 with transcription alongside. Provisional. |
@@ -1277,8 +1337,10 @@ everywhere it is called for.
 | UEFN | English | none | Unreal Editor for Fortnite: the editor for making Fortnite experiences, which Unreal Engine 6 is to merge with. Keep the abbreviation. Provisional. |
 | uncensored model | English | none | A model whose refusals were removed by someone other than its maker; the original is the maker's own release. Candidate: 검열 해제 모델. Provisional. |
 | undefined behavior | English | none | Behavior that a language leaves unspecified, so that the program may do anything. Candidate: 미정의 동작. Provisional. |
+| under-delivery | English | none | An agent handing back less than the user asked for, as counted in Cognition's Neon and Opus comparison. Candidate: 미달 납품. Provisional. |
 | unified log | English | none | macOS's system-wide logging store that records kernel and process messages. Candidate: 통합 로그. Provisional. |
 | unified memory | English | none | A memory design in which the CPU and GPU share one pool, as in game consoles. Candidate: 통합 메모리. Provisional. |
+| unit test | English | none | An automated test of a small piece of code such as one class or method. Candidate: 단위 테스트. Provisional. |
 | unknown unknowns | English | none | Problems nobody has defined an alert or check for, so nothing detects them. Provisional. |
 | unlinked mention | English | none | A mention of a brand on another site without a link. Candidate: 링크 없는 언급. Provisional. |
 | unprivileged access | English | none | CNAS term for an agent that can only prompt a model. Candidate: 낮은 권한 접근. Provisional. |
@@ -1309,6 +1371,7 @@ everywhere it is called for.
 | VMM | English | none | Virtual machine monitor: the user-space part of a hypervisor that emulates devices and runs the guest. Keep the abbreviation. Provisional. |
 | voice assignment | English | none | Eclectic's step that splits a polyphonic MIDI sketch into voices and assigns each voice to one or more instruments. Candidate: 보이스 할당. Provisional. |
 | vouch | English | none | A trusted member vouching for a newcomer so that the newcomer may open pull requests, as in ZRuby and Ghostty. Candidate: 보증. Provisional. |
+| VRAM | English | none | The memory on a graphics card, which limits the size of model it can run. Keep the abbreviation. Provisional. |
 | VST | English | none | Steinberg's plugin format for instruments and effects, as in VST3. Keep the abbreviation. Provisional. |
 | vulnerability marketing | English | none | The source's own term for publicizing a found vulnerability through media. Candidate: 취약점 마케팅. Provisional. |
 | WAF | English | none | Web application firewall. Keep the abbreviation. Provisional. |
@@ -1347,6 +1410,7 @@ everywhere it is called for.
 | work item | English | none | Jira's current name for an issue: a task, bug or story that a ticket tracks. Candidate: 작업 항목. Provisional. |
 | work stealing | English | none | A scheduling scheme in which an idle thread takes tasks from another thread's queue. Candidate: 작업 훔치기. Provisional. |
 | worker | English | none | In Orca bots, a Claude Code or Codex session that a bot starts in its own git worktree to do code work. Candidate: 워커. Provisional. |
+| working style | English | none | How a model works with a person, such as staying in scope and reporting progress, as opposed to raw coding ability. Candidate: 일하는 방식. Provisional. |
 | workload identity | English | none | A short-lived certificate that identifies an agent or server wherever it runs. Candidate: 워크로드 아이덴티티. Provisional. |
 | worktree | Korean | 워크트리 | git worktree. Write 워크트리 as a common noun in prose. Decided by the user. |
 | World Action Model | English | none | A robot policy that predicts future actions jointly with future video; abbreviated WAM. Candidate: 세계 행동 모델. Provisional. |
