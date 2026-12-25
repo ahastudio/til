@@ -62,7 +62,7 @@ README에는 10개의 교차 적용 방침이 명시돼 있다. 주요 내용은
 포함 범위: Jetpack Compose UI 테스팅, JVM 단위 테스트(JUnit4/Mockito/MockK/Turbine),
 온디바이스 인스트루먼트 테스트(Espresso/UiAutomator), ADB 기반 E2E/CI, 테스팅 기초.
 
-의도적 제외 범위: 스크린샷/골든 테스팅(Paparazzi/Roborazzi), 코드 커버리지(JaCoCo/Kover),
+의도적 제외 범위: 스크린샷/골든 테스팅(Paparazzi/Roborazzi), 코드 커버리지(coverage)(JaCoCo/Kover),
 정적 분석(lint/ktlint/detekt), 성능 안정성(자매 리포지토리 `compose-performance-skills`에서 담당).
 
 ## 비평

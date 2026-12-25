@@ -14,7 +14,7 @@ Spec-kit(SDD, Spec-Driven Development) 방법론 실전기다.
 
 Spec-kit은 이 문제를 **스펙 주도 워크플로**로 해결한다.
 워크플로는 constitution → specify ↔ clarify → plan → tasks → analyze → implement
-의 단계로 구성된다. **Constitution**은 코드 스타일·테스트 커버리지·문서화 요구사항
+의 단계로 구성된다. **Constitution**은 코드 스타일·테스트 커버리지(coverage)·문서화 요구사항
 같은 시스템 최상위 규칙을 정의한다. **Specify**는 개발할 기능의 구체적인 요구사항을
 작성하는 단계로, 두서없이 작성해도 spec-kit이 정리해 준다. Figma MCP나 위키 MCP
 같은 외부 도구를 이 단계에서 함께 호출할 수 있다.

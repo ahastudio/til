@@ -106,7 +106,7 @@ C++20 웹과 AI 스택(HTTP/2 클라이언트, 라우터, JSON Schema, MCP와 Op
 SDK, SQLite 바인딩, 도구 인터프리터, 네이티브 웹뷰 셸)을 공통 어휘로 세울 것, 복사해
 쓰는 프로젝트 템플릿(`vcpkg.json`, `CMakePresets.json`)과 자동 의존성 점검을 낼 것이다.
 `fetch_page` 코루틴 예제로 Corosio가 `[ec, n]` 값 쌍과 `co_await`로 TCP를 다루는 모습을
-보이고, C++이 베어메탈, 저지연 거래, 게임 엔진, GPU 추론 커널, 바이너리 ABI 안정성을
+보이고, C++이 베어메탈(bare metal), 저지연 거래, 게임 엔진, GPU 추론 커널, 바이너리 ABI 안정성을
 여전히 쥔다는 말로 맺는다.
 
 ## 분석

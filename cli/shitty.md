@@ -109,8 +109,9 @@ macOS는 SPIRV-Cross를 요구하며 시스템 SDK의 CoreText, Cocoa, Metal, IO
 
 설치는 macOS Apple 실리콘에서 Homebrew 탭으로, 리눅스에서는 `st`와 `pt` 두 브랜드를
 나란히 설치하며, Nix 플레이크도 제공한다.
-테스트는 `./build test`로 전체 네이티브·수입 적합성 스위트를 돌리고, Nix로 일반 체인과
-ASan·UBSan 체인과 커버리지 리포트를 GitHub CI와 동일하게 재현할 수 있다.
+테스트는 `./build test`로 전체 네이티브·수입 적합성 스위트를 돌리고,
+Nix로 일반 체인과 ASan·UBSan 체인과 커버리지(coverage) 리포트를
+GitHub CI와 동일하게 재현할 수 있다.
 네이티브 스위트는 전용 헤드리스 `st_test` 바이너리를 실제 로우 PTY로 구동하며, 프로덕션
 `st` 바이너리는 테스트 제어 진입점을 노출하지 않는다.
 

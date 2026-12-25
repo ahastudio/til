@@ -56,7 +56,7 @@ PDF 구문 분석이 메인 스레드 밖에서 일어난다.
 CHROME, MINIFIED, TESTING, LIB)을 가른다.
 단위 테스트는 Jasmine, 통합 테스트는 Puppeteer이고,
 기준 이미지(reference images)를 쓰는 시각 회귀 시험이 있다.
-README는 코드 커버리지를 Codecov로 추적하며,
+README는 코드 커버리지(coverage)를 Codecov로 추적하며,
 `coverage_search`로 특정 줄이나 함수를 실행하는 기준 시험만 찾아
 돌리거나 기준 이미지를 다시 만들 수 있다고 설명한다.
 번역은 Firefox Nightly에서 가져오므로 직접 고치지 않는다.

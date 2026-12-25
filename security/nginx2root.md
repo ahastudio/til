@@ -128,8 +128,8 @@ nginx2root를 빼고 26건으로 늘었다고 쓰고, AI를 쓴 연구가 잘 �
 빨리 버그를 찾는다고 말한다.
 맺음에서는 이 버그들이 수년간의 보안 검토를 거치고도 완전 자동화된 Xint 스캔이
 찾을 때까지 남았다고 쓴다.
-데모 영상과 AWS, GCP, Azure, 베어메탈 시연은 nginx2root.com에서 볼 수 있다고
-한다.
+데모 영상과 AWS, GCP, Azure,
+베어메탈(bare metal) 시연은 nginx2root.com에서 볼 수 있다고 한다.
 
 ## 분석
 

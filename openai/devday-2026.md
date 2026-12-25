@@ -15,7 +15,7 @@ OpenAI는 지속적인 책임을 맡는 에이전트와 사람과 AI가 함께 �
 
 첫 묶음은 새로운 작업 방식이다.
 Dots는 사용자에게 중요한 것을 알아가며 항상 사용자를 대신해 일하는 상시 작동(always-on) 에이전트로, 지원 시장의 Pro와 Business Premium에 제공되고 Enterprise·Edu·Healthcare는 관리자가 켜야 하는 베타(기본값 꺼짐)다.
-GPT-6.1 Sol은 GPT-6 Sol의 대규모 업그레이드로, 에이전트 코딩과 컴퓨터 사용, 전문 업무에 강하며 Astra에 가까운 지능을 Astra 표준 입출력 토큰 가격의 5분의 1로 제공한다.
+GPT-6.1 Sol은 GPT-6 Sol의 대규모 업그레이드로, 에이전틱 코딩과 컴퓨터 사용, 전문 업무에 강하며 Astra에 가까운 지능을 Astra 표준 입출력 토큰 가격의 5분의 1로 제공한다.
 Ultrafast는 속도가 가장 중요한 작업용 프리미엄 속도 등급으로, Codex에서 최대 8배(초당 300토큰), API에서 최대 6배 빠른 토큰 생성을 제공한다.
 GPT-6 Astra Ultrafast는 API와 Pro 500·Enterprise의 ChatGPT Work와 Codex에서 쓸 수 있고, GPT-6.1 Sol Ultrafast는 곧 나온다.
 Private Intelligence는 Private Safety Processing을 곁들인 Zero Data Retention으로 OpenAI 직원이 원문에 접근하지 않고 자동화된 안전 검토를 하게 하며, 기밀 컴퓨팅을 결합한 Private Inference는 올가을 프리뷰로 나온다.

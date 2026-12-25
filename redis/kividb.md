@@ -89,7 +89,7 @@ ENCODING`이 그렇게 답하지만, 필드 TTL이 있는 작은 해시의 순�
 
 ## 성능
 
-### 베어 메탈 측정
+### 베어메탈(bare metal) 측정
 
 AWS Graviton3의 `c7gn.metal`을 32코어로 제한하고 같은 배치 그룹의 두 번째
 기기에서 memtier_benchmark로 부하를 건 측정이다.

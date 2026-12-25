@@ -17,7 +17,7 @@ Lobste.rs 토론: <https://lobste.rs/s/hk8yw5/steel_bank_common_lisp_2_5_9> (45�
 Steel Bank Common Lisp(SBCL)는 홈페이지가 스스로를 고성능 Common Lisp
 컴파일러라고 소개하는 오픈소스 프로젝트다.
 ANSI Common Lisp용 컴파일러와 런타임 시스템에 더해 디버거, 통계 프로파일러,
-코드 커버리지 도구 등을 갖춘 대화형 환경을 함께 제공한다.
+코드 커버리지(coverage) 도구 등을 갖춘 대화형 환경을 함께 제공한다.
 홈페이지 기준 지원 운영체제는 Linux, 여러 BSD, macOS, Solaris, Windows다.
 이 글을 쓰는 2026년 10월 7일 현재 최신 버전은 2026년 9월 26일에 나온 2.6.9다.
 

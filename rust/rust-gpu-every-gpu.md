@@ -63,8 +63,8 @@ enum, 트레이트와 제네릭의 단형화, `#[inline]`, 구조체 조합,
 
 ### CPU에서 시험하는 개발 주기
 
-커널이 표준 Rust라서 CPU에서 유닛 테스트, gdb와 lldb 디버깅,
-`println!`, `proptest` 같은 속성 기반 시험, 코드 커버리지를 쓸 수 있다.
+커널이 표준 Rust라서 CPU에서 유닛 테스트, gdb와 lldb 디버깅, `println!`,
+`proptest` 같은 속성 기반 시험, 코드 커버리지(coverage)를 쓸 수 있다.
 GPU가 없는 CI에서도 로직을 시험할 수 있고,
 SwiftShader나 lavapipe 같은 소프트웨어 Vulkan 드라이버로
 Vulkan 커널 신호를 얻어 비싼 NVIDIA GPU 시간을 아낄 수 있다고 한다.

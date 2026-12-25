@@ -40,7 +40,7 @@ LLGo는 Go 1.20 이상 소스 코드와 호환되며 Go 1.27 언어 문법 전�
 그래서 C를 직접 호출할 때 Go에서 C로의 스택 전환이나 스케줄러 전환이 필요 없고, 표준 Go에서 잦은 C 호출을 비싸게 만드는 cgo 오버헤드를 피한다는 설명이다.
 
 기본 가비지 컬렉터는 보수적(conservative) BDWGC(libgc)다.
-베어메탈 임베디드 타깃에서는 TinyGo에서 파생된 보수적 mark-and-sweep 컬렉터를 쓴다.
+베어메탈(bare metal) 임베디드 타깃에서는 TinyGo에서 파생된 보수적 mark-and-sweep 컬렉터를 쓴다.
 `nogc` 빌드 태그로 가비지 컬렉션을 끌 수 있다.
 
 ```sh

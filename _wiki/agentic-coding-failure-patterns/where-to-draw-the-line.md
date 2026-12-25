@@ -1,6 +1,6 @@
 # 어디까지 자율을 주고 어디서 개입해야 하는가
 
-[← 에이전트형 코딩의 실패/함정 패턴](index.md)
+[← 에이전틱 코딩의 실패/함정 패턴](index.md)
 
 앞선 네 주제 — [돌이킬 수 없는 사고들](irreversible-incidents.md),
 [자율성이 검증을 잠식하는 구조](autonomy-erodes-verification.md),

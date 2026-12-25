@@ -35,7 +35,7 @@ C++ 20,728자, TypeScript 18,591자가 뒤따른다.
 Rust에는 `extras.md` 8,333자가 추가로 있다.
 
 프런트매터의 `description`이 발동 조건을 정한다.
-테스트 작성, 커버리지 추가, 테스트 개선 요청 전반에 발동하며,
+테스트 작성, 커버리지(coverage) 추가, 테스트 개선 요청 전반에 발동하며,
 특히 왕복(round-trip), 불변식, 계약 같은 속성이 있는 코드에서 그렇다고 적는다.
 명시적 발동 키워드로 “property-based tests”, “PBT”, “hegel”, “fuzz”,
 “generative tests”, “randomized testing”, “test with random inputs”, “shrinking”이 열거되고,

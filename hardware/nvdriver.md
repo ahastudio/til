@@ -93,9 +93,9 @@ nvdriver를 비교한다.
 | CUDA Graph 50개 연산 재생     | 76.17µs           | 80.20µs           | 95.0% 일치 |
 | PCIe 고정 메모리 H2D / D2H    | 12.39 / 13.16GB/s | 12.40 / 13.16GB/s | 100% 일치  |
 
-8장짜리 베어메탈 서버(`geodd03`, VRAM 256GiB)에서는 HBM2 STREAM Triad 합계
-8.33TB/s, 8-GPU NCCL AllReduce(FP16 256MiB) 버스 대역폭 59.71GB/s, PyTorch DDP
-트랜스포머 497,072tok/s를 적는다.
+8장짜리 베어메탈(bare metal) 서버(`geodd03`, VRAM 256GiB)에서는
+HBM2 STREAM Triad 합계 8.33TB/s, 8-GPU NCCL AllReduce(FP16 256MiB) 버스
+대역폭 59.71GB/s, PyTorch DDP 트랜스포머 497,072tok/s를 적는다.
 CUDA 동작 일치 시험 모음(v19)은 77/77 항목을 통과했다고 한다.
 
 ### 저장소의 다른 파일이 말하는 상태

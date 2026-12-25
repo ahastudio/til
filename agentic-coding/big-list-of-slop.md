@@ -178,7 +178,7 @@ HN에서 ethnrob은 예전에는 깔끔한 코드를 쓴 서로를 칭찬했는�
 후자를 잃어 가고 있다고 했다.[^ethnrob]
 Lobste.rs에서 colonelpanic은 기업 코드베이스가
 유지보수 불가능한 쓰레기 더미가 되는 데 10년쯤 걸렸는데
-에이전트 코딩으로는 2년에서 3년이면 되리라고 했다.[^colonelpanic]
+에이전틱 코딩으로는 2년에서 3년이면 되리라고 했다.[^colonelpanic]
 MatheusRich는 Validate, Don't Parse를 두고 LLM이 소심하고
 방어적인 코드를 쓴다며 공감했다.[^MatheusRich]
 whjms는 Anthropic 모델로 Java를 짜게 하면 곳곳에 널 검사를 넣어 끔찍했고

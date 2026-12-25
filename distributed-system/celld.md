@@ -170,7 +170,7 @@ celld는 Durable Object를 해방한다고 하지만, Cloudflare가 제공하는
 이 격차가 중요한 이유는 Durable Object의 매력이 상당 부분 Cloudflare의 글로벌 네트워크에서
 나오기 때문이다.
 한 HN 사용자가 회의를 표했다 — Cloudflare는 전 세계에 걸친 즉시 지리 동기화를 주는데 그것은
-celld로 이기기 어렵고, 그렇다면 주요 대륙마다 베어메탈을 사야 하느냐는 것이다[^zuzululu].
+celld로 이기기 어렵고, 그렇다면 주요 대륙마다 베어메탈(bare metal)을 사야 하느냐는 것이다[^zuzululu].
 다른 사용자가 균형 잡힌 답을 했다 — Cloudflare는 잘 돌 때는 훌륭하지만 Durable Object가 꽤
 비쌀 수 있어, 흥분했다가도 가격을 계산해 보면 진정된다는 것이다[^jitl-price].
 이 교환은 celld의 자리를 규정한다 — celld는 “Cloudflare보다 낫다”가 아니라 “Cloudflare가 비싸거나

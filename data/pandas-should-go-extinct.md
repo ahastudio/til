@@ -48,7 +48,7 @@ Redshift 테이블의 평균 행 크기가 1KB이고,
 대안 비교는 1 Billion Row Challenge로 이루어진다.
 10억 행 CSV에서 기상 관측소별 최소·평균·최대를 구하는 과제이고
 경쟁에서 채택된 최속 Java 구현이 1.5초였다.
-원 과제는 32코어 128GB의 Hetzner 베어메탈이었지만
+원 과제는 32코어 128GB의 Hetzner 베어메탈(bare metal)이었지만
 저자는 AWS `m7a.8xlarge`를 썼다고 밝힌다.
 Pandas 구현은 CSV를 읽고 그룹화한 뒤 집계하는 순차적·즉시 실행이고,
 Polars는 `scan_csv`로 지연 평가를 구성한 뒤 `.collect(new_streaming=True)`로

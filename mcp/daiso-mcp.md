@@ -34,7 +34,7 @@ Supabase `agent_requests` 테이블에 저장된다.
 2026년 7월 18일부터 올리브영·CGV·CU·GS25·롯데마트의 검색을 포함한 공개 GET API에 IP당 하루
 합산 3,000회(KST 기준) 호출 제한을 적용했고, 한도를 넘는 사용이 필요하면 오픈소스이므로 저장소를
 직접 배포하라고 안내한다.
-100% 코드 커버리지 배지와 Better Stack 실시간 상태 페이지, Cloudflare Workers 30일 호출량 그래프를
+100% 코드 커버리지(coverage) 배지와 Better Stack 실시간 상태 페이지, Cloudflare Workers 30일 호출량 그래프를
 README에 노출하며, `daiso_get_display_location`(다이소 진열 위치)이나 CGV 프로바이더 같은 기능은
 외부 기여자들이 구현했다.
 

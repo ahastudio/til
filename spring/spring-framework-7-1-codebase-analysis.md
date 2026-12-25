@@ -78,7 +78,7 @@ freeze gate가 `DefaultListableBeanFactory.java:603`으로, JUnit4 import의
 확인할 수 있고, 환각이 끼어들 여지가 줄어든다. AI 에이전트가 코드베이스
 분석을 작성할 때 환각 문제의 표준 답이 되어가는 패턴이다.
 
-### Agentic Coding 워크플로우의 노출
+### 에이전틱 코딩 워크플로우의 노출
 
 분석 주체가 “Team Big Five 에이전트 팀”이고 `performance-monitor`가
 교차 검증을 수행했다는 메타데이터는 이 보고서가 사람 단독 저작물이

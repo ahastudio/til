@@ -102,7 +102,7 @@ README는 newlib 위에서 OS 없이 도는
 Cortex-M 마이크로컨트롤러용 교차 빌드를 설명한다.
 `make PLATFORM=baremetal`은 기본으로 Cortex-M7을 겨냥하고
 `MCU_FLAGS`로 다른 코어를 고를 수 있다.
-베어메탈 빌드는 단일 스레드이고 pthread 호출은 스텁이어서
+베어메탈(bare metal) 빌드는 단일 스레드이고 pthread 호출은 스텁이어서
 `pthread_create`가 `ENOSYS`로 실패하며, 스레드 풀은 시작하지 못하고
 비동기 스케줄링은 작업을 그 자리에서 실행하는 쪽으로 물러난다.
 할당은 고정된 `.bss` 풀(기본 약 140KiB)에서 나오고

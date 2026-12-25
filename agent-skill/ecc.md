@@ -75,7 +75,7 @@ ECC에서는 증거를 동반한 RED → GREEN → REFACTOR 게이트 워크플�
 `skills/rust-testing/SKILL.md`는 11,798자다.
 프런트매터의 설명은
 “단위 테스트, 통합 테스트, 비동기 테스트, 속성 기반 테스트,
-모킹, 커버리지를 포함한 Rust 테스트 패턴. TDD 방법론을 따름”이며,
+모킹, 커버리지(coverage)를 포함한 Rust 테스트 패턴. TDD 방법론을 따름”이며,
 `metadata: origin: ECC`가 붙는다.
 
 “작동 방식”은 일곱 단계다 —

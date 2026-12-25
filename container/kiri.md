@@ -117,7 +117,7 @@ README의 38개는 여기에 영어를 더한 수로 보이고, 이는 이 문�
 
 ### 리눅스 비교에는 조건과 약점이 함께 적혀 있다
 
-`bench/ubuntu-2026-10-26.md`는 이 비교를 베어메탈이 아니라 WSL 2 위의 우분투에서 했다고 밝힌다.
+`bench/ubuntu-2026-10-26.md`는 이 비교를 베어메탈(bare metal)이 아니라 WSL 2 위의 우분투에서 했다고 밝힌다.
 같은 기록은 Kiri가 지는 항목도 적는다.
 게시된 포트(published port)를 통한 iperf3 처리량이 Kiri 10.3Gbit/s, Docker Engine 100.7Gbit/s로 Kiri가 열 배 낮았다.
 Kiri가 포트 중계를 사용자 공간에서 하기 때문이라고 설명한다.

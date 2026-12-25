@@ -21,7 +21,7 @@ Hugging Face, Together AI, GMI Cloud, OpenRouter에서 받아 쓸 수 있고 Fir
 같은 날 뒤에 열린다고 한다.
 
 회사의 핵심 주장은 두 가지다.
-첫째, 에이전트 코딩 평가인 TerminalBench 2.1에서 80.52점을 받아 미국 오픈 웨이트
+첫째, 에이전틱 코딩 평가인 TerminalBench 2.1에서 80.52점을 받아 미국 오픈 웨이트
 모델 중 최고 성적(SOTA)이라고 한다.
 비교 대상으로 든 모델은 Reflection Beam 501B(80.1),
 Meta Muse Spark Open 816B(76.4), Thinking Machines Inkling 975B(63.8),
@@ -175,7 +175,7 @@ pcwelder는 OpenRouter의 GMI Cloud 호스팅에서 도구 호출 실패율이 �
 컨텍스트 길이 131k 제한을 무시했다는 단서도 달았다.
 한 사람의 한 번의 시험이고 호스팅 설정이 모델 탓과 구분되지 않으므로 결론을 낼
 수는 없다.
-그래도 발표문의 에이전트 코딩 주장이 도구 호출의 안정성으로 이어지는지는 따로
+그래도 발표문의 에이전틱 코딩 주장이 도구 호출의 안정성으로 이어지는지는 따로
 확인해야 한다는 신호다.
 
 ## 인사이트

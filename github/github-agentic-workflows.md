@@ -76,7 +76,7 @@ gh aw add-wizard githubnext/agentics/weekly-research
 - **daily-team-status** - 팀 활동 요약
 - **repo-ask** - `/ask`로 저장소에 대해 질문
 - **code-simplifier** - 코드 가독성 개선
-- **test-coverage-improver** - 테스트 커버리지 확대
+- **test-coverage-improver** - 테스트 커버리지(coverage) 확대
 - **dependabot-pr-bundler** - Dependabot PR 통합
 
 전체 목록: <https://github.com/githubnext/agentics>

@@ -65,7 +65,7 @@ Run:ai는 KAI Scheduler를 함께 배포하고 그 위에 공정 분배, 선점,
 분할 GPU, 부서와 프로젝트의 할당량 계층을 더한다.
 NVIDIA GPU Operator는 노드에 GPU를 노출하고 설정하는 쪽이라 보완 관계이고,
 Kubeflow, Ray, Argo Workflows처럼 작업을 제출하는 도구와도 보완 관계다.
-Slurm은 베어메탈 HPC 배치의 대안으로 분류한다.
+Slurm은 베어메탈(bare metal) HPC 배치의 대안으로 분류한다.
 
 README는 적용 범위도 스스로 밝힌다.
 한 쿠버네티스 GPU 자원을 여러 팀이 나눠 쓰며 할당량과 멀티 테넌트

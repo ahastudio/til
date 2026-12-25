@@ -38,7 +38,7 @@ WASM 빌드 ghostty-web, OrbStack, cmux와 herdr 같은 에이전트 도구가 �
 - ABI 안정성: 시맨틱 버저닝을 따르고, 모든 객체는 불투명 핸들이며, 값은 열거형 키 기반의 getter와 setter로 읽고 쓴다. 새 헤더로 오래된 라이브러리를 링크하면 충돌 대신 `GHOSTTY_UNSUPPORTED`가 돌아온다. CI는 Linux에서 libabigail로 기준선과 비교하고, ELF에서는 내보낸 기호에 버전을 붙인다.
 - 패키징: 서명된 소스 타르볼과 의존성 타르볼을 내서 배포판이 오프라인으로 빌드할 수 있고, SONAME, pkg-config, CMake 설정을 제공한다.
 - 의존성과 라이선스: MIT이며 런타임에 libc 외에는 필요 없고, SIMD용 simdutf와 Highway, 유니코드 표, Kitty 그래픽용 Wuffs를 컴파일해 넣는다. 카피레프트 코드는 없고 의존성은 기계가 읽는 목록으로 낸다.
-- 이식성: Linux(glibc, musl), macOS, iOS, FreeBSD, Windows, Android, WebAssembly를 빌드하고 테스트한다. 베어메탈 RISC-V와 ARM 등은 빌드만 한다.
+- 이식성: Linux(glibc, musl), macOS, iOS, FreeBSD, Windows, Android, WebAssembly를 빌드하고 테스트한다. 베어메탈(bare metal) RISC-V와 ARM 등은 빌드만 한다.
 
 자원 사용에 대해서는 스레드를 만들지 않고 할당자를 바꿀 수 있다고 한다.
 글쓴이는 4코어 8GB 리눅스 서버에서 쉘이 살아 있는 터미널 1만 개를 띄웠고,

@@ -30,7 +30,7 @@ Anthropic이 아니라 고객이 통제하는 클라우드에 저장해 제로 �
 능력 면에서 발표는 Fable 5.1이 코딩·지식 노동·장기 실행 과제의 새 기준을
 세운다고 주장하며 벤치마크 표를 제시한다.
 Terminal-Bench-Science 0.1(에이전트형 과학 연구) 52.6%(Fable 5 24.7%, Opus 5
-29.0%, GPT-5.6 Sol 22.4%), Terminal-Bench 4.0(에이전트 코딩) 55.8%(Mythos
+29.0%, GPT-5.6 Sol 22.4%), Terminal-Bench 4.0(에이전틱 코딩) 55.8%(Mythos
 60.9%), GDPval-AA v2 1853, OSWorld 2.0, Humanity's Last Exam, AutomationBench
 31.4%, CursorBench 3.2.0 73.4% 등이다.
 단, Fable 5.1은 프로덕션 안전장치를 켠 채 평가돼 안전장치가 개입한 과제에서

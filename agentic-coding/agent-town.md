@@ -197,7 +197,7 @@ WebSocket 업그레이드는 Origin 헤더가 있을 때만 Host와 비교하고
 `reducer` 시험은 액션별 상태 변화와 좌석 병합을, `persistence`는 `localStorage` 읽기와 자르기를 다룬다.
 `gateway.ts`, `ws-proxy.ts`, `auggie-bridge.ts`,
 MCP 서버, API 경로, Phaser 코드에 대한 시험은 없다.
-`vitest.config.ts`의 커버리지 문턱은 `lib/` 기준 40%이고 `lib/hooks/`는 제외한다.
+`vitest.config.ts`의 커버리지(coverage) 문턱은 `lib/` 기준 40%이고 `lib/hooks/`는 제외한다.
 CI는 포맷, 린트, 타입 검사, 빌드, 테스트, 감사(`continue-on-error`)를 돌린다.
 테스트가 아닌 TypeScript와 MJS는 약 1만 1,300줄이며 `.mjs` 사본이 중복해서 센 값이다.
 `.ts`와 `.tsx`만 세면 약 1만 200줄이다.

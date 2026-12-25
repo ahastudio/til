@@ -64,7 +64,7 @@ pub fn validate(bytes: &[u8]) -> bool
 AMD EPYC Milan KVM에서 잰 값으로 28개 unicode_lipsum 파일의
 기하 평균이 simdutf 9.6.0(AVX2)의 1.305배다.
 ASCII에서는 1.01배, 일부 희소 입력과 잘못된 입력에서는 뒤진다.
-bare metal 결과는 아직 없다고 스스로 밝힌다.
+베어메탈(bare metal) 결과는 아직 없다고 스스로 밝힌다.
 
 ## rattle-mac
 

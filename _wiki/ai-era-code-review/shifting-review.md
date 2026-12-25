@@ -157,7 +157,7 @@ Tan 스스로도 자신의 방식이 사실상 “불 꺼진 공장”이라고
 관련: 결정론적 강제와 텍스트 지침의 경계는
 [하네스 엔지니어링의 결정론적 강제와 텍스트 지침의 경계](../harness-engineering/deterministic-vs-prompted.md)에,
 스펙과 TDD가 에이전트에 대해 하는 일과 못 하는 일은
-[에이전트형 코딩의 실패/함정 패턴의 스펙/TDD가 하는 일과 못 하는 일](../agentic-coding-failure-patterns/spec-and-tdd-as-guardrails.md)에,
+[에이전틱 코딩의 실패/함정 패턴의 스펙/TDD가 하는 일과 못 하는 일](../agentic-coding-failure-patterns/spec-and-tdd-as-guardrails.md)에,
 자율과 개입의 경계선은
 [어디까지 자율을 주고 어디서 개입해야 하는가](../agentic-coding-failure-patterns/where-to-draw-the-line.md)에 있다.
 

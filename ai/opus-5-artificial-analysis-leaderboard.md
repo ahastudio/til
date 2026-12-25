@@ -39,7 +39,7 @@ Claude Opus 5(High Effort) 59점 순이다.
 
 Intelligence Index v4.1은 아홉 개 평가를 결합한다.
 GDPval-AA v2(에이전트 기반 실제 업무), τ³-Banking(에이전트 도구 사용),
-Terminal-Bench v2.1(에이전트 코딩·터미널 사용), SciCode(코딩),
+Terminal-Bench v2.1(에이전틱 코딩·터미널 사용), SciCode(코딩),
 Humanity's Last Exam(추론·지식), GPQA Diamond(과학적 추론), CritPt(물리학 추론),
 AA-Omniscience(지식 정확도와 비환각률), AA-LCR(장문맥 추론)이다.
 추론 모델의 확장 사고 시간도 성능 측정에 반영된다.

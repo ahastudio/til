@@ -10,7 +10,7 @@ GN 토론: <https://news.hada.io/topic?id=34222>
 
 Tailscale의 Kabir Sikand와 Kevin Purdy가 2026년 9월 22일 데이터 평면 성능 개선 계획을 공개했다.
 글은 Tailscale의 핵심 가치가 NAT 통과, 곧 까다로운 네트워크에서도 경로를 찾아내는 일이지만, 인터넷 프로토콜에는 데이터 평면의 성능도 중요하다는 말로 시작한다.
-그동안 Linux의 TCP 처리량을 높이고, wireguard-go로 베어 메탈에서 10Gb/s를 넘기고, 세그멘테이션 오프로드로 UDP 기반 앱의 처리량을 4배 넘게 올렸으며, Peer Relays 같은 기능을 만들어 왔다.
+그동안 Linux의 TCP 처리량을 높이고, wireguard-go로 베어메탈(bare metal)에서 10Gb/s를 넘기고, 세그멘테이션 오프로드로 UDP 기반 앱의 처리량을 4배 넘게 올렸으며, Peer Relays 같은 기능을 만들어 왔다.
 그 덕분에 CI, 에이전트 워크플로, 원격 개발 환경, 로봇 엣지 장치, 대량 데이터 작업에도 Tailscale을 쓸 수 있게 됐지만, 더 빠르게 만들 수 있다고 본다.
 
 첫 번째 개선은 작은 패킷의 메모리 낭비를 줄이는 것이다.

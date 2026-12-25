@@ -147,18 +147,18 @@ num_code_suggestions_per_chunk = 4
 
 ### `[pr_reviewer]`
 
-| 옵션                                | 기본값  | 설명                    |
-| ----------------------------------- | ------- | ----------------------- |
-| `require_score_review`              | `false` | 1~10 점수 포함 여부     |
-| `require_tests_review`              | `true`  | 테스트 커버리지 검토    |
-| `require_estimate_effort_to_review` | `true`  | 리뷰 난이도 추정        |
-| `require_security_review`           | `true`  | 보안 취약점 검토        |
-| `require_can_be_split_review`       | `false` | PR 분리 권고 여부       |
-| `num_max_findings`                  | `3`     | 최대 지적 항목 수       |
-| `enable_review_labels_effort`       | `true`  | 노력도 레이블 자동 부착 |
-| `enable_review_labels_security`     | `true`  | 보안 레이블 자동 부착   |
-| `persistent_comment`                | `true`  | 기존 리뷰 댓글 업데이트 |
-| `require_todo_scan`                 | `false` | TODO 주석 탐지          |
+| 옵션                                | 기본값  | 설명                           |
+| ----------------------------------- | ------- | ------------------------------ |
+| `require_score_review`              | `false` | 1~10 점수 포함 여부            |
+| `require_tests_review`              | `true`  | 테스트 커버리지(coverage) 검토 |
+| `require_estimate_effort_to_review` | `true`  | 리뷰 난이도 추정               |
+| `require_security_review`           | `true`  | 보안 취약점 검토               |
+| `require_can_be_split_review`       | `false` | PR 분리 권고 여부              |
+| `num_max_findings`                  | `3`     | 최대 지적 항목 수              |
+| `enable_review_labels_effort`       | `true`  | 노력도 레이블 자동 부착        |
+| `enable_review_labels_security`     | `true`  | 보안 레이블 자동 부착          |
+| `persistent_comment`                | `true`  | 기존 리뷰 댓글 업데이트        |
+| `require_todo_scan`                 | `false` | TODO 주석 탐지                 |
 
 ### `[pr_code_suggestions]` (`/improve`)
 

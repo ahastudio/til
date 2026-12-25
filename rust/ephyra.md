@@ -24,8 +24,9 @@ README도 별도 프로젝트 사이트로 연결하지 않는다.
 
 핵심 아이디어는 autoresearch 방식의 hill-climbing 최적화를
 property-based testing에 결합하는 것이다.
-속성(property)이 주어지면 Ephyra는 먼저 단순하고 유효한 테스트 케이스 생성기를
-쓰고, 코드 커버리지를 재고, 아직 닿지 못한 영역에 이르도록 생성기를 최적화한다.
+속성(property)이 주어지면 Ephyra는 먼저 단순하고
+유효한 테스트 케이스 생성기를 쓰고, 코드 커버리지(coverage)를 재고,
+아직 닿지 못한 영역에 이르도록 생성기를 최적화한다.
 README는 이를 coverage-guided fuzzing(CGF)과 견준다.
 CGF가 유망한 입력을 변형하는 연역적 방법이라면 Ephyra는 유망한 입력을 찾을
 것이라는 가설로 생성기를 고쳐 쓰는 귀납적 방법이라는 것이다.

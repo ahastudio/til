@@ -16,7 +16,7 @@ Contrastive Language Models(CLM)는 상태(state)와 행동(action)을 잇는 �
 README가 내세우는 숫자는 세 가지다.
 CLM-8B는 Nemotron Q&A 쌍 6천만 개로 사전 학습하고, 합성 하드 네거티브(hard negative) 3천만 개로 중간 학습하고, 에이전트 궤적 100만 개로 사후 학습했다.
 컴퓨터 사용, 게임, 도구 호출 과제에서 Jev와 비슷한 성능을 내면서 지연 시간은 최대 9배 낮다고 한다.
-가벼운 미세 조정을 거쳐 에이전트형 코딩 벤치마크의 검증자(verifier)로 쓰면 Terminal-Bench 2.1에서 87.6%, DeepSWE에서 81.6%로 새 최고 성적을 낸다고 주장한다.
+가벼운 미세 조정을 거쳐 에이전틱 코딩 벤치마크의 검증자(verifier)로 쓰면 Terminal-Bench 2.1에서 87.6%, DeepSWE에서 81.6%로 새 최고 성적을 낸다고 주장한다.
 
 ## 동작 방식
 
@@ -130,7 +130,7 @@ peter_d_sherman은 블로그에서 Nemotron DQA 사전 학습 한 번이 RTX 409
 
 ## 비평
 
-### 에이전트 코딩 “최고 성적”은 CLM의 점수가 아니라 선택의 점수다
+### 에이전틱 코딩 “최고 성적”은 CLM의 점수가 아니라 선택의 점수다
 
 README의 가장 눈에 띄는 숫자는 DeepSWE 81.6%와 Terminal-Bench 2.1 87.6%다.
 Hacker News에서 vessenes는 이 숫자를 믿지 않는다며, Astra x-high의 DeepSWE pass@1이 74% 안팎이라고 반박했다.[^vessenes]
@@ -177,7 +177,7 @@ Jev를 둘러싼 이 저장소의 문서들에는 Jevlike, Jev Ultrafast, 25줄�
 
 ### 생성 모델의 점수를 올리는 가장 싼 길은 더 나은 선택자다
 
-CLM이 에이전트 코딩에서 보여 준 것은 엄밀히 말하면 선택 능력이다.
+CLM이 에이전틱 코딩에서 보여 준 것은 엄밀히 말하면 선택 능력이다.
 Opus 5나 Fable 5가 여러 해답을 만들고, CLM은 그중 하나를 고른다.
 vatsachak의 말처럼 이것이 성능을 몇 %포인트 올리는 정도라 해도,[^vatsachak] 그 몇 포인트를 수백 밀리초와 작은 헤드 하나로 얻는다는 점은 가볍지 않다.
 

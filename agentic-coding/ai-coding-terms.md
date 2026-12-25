@@ -151,7 +151,7 @@ Karpathy 자신도 1년 뒤 이를 되돌아봤다.
 Kent Beck은 augmented coding을 vibe coding과 구분한다.
 vibe coding에서는 시스템의 동작만 신경 쓰고 오류가 나면 AI에게 다시 넘기지만,
 augmented coding에서는
-코드와 복잡도와 테스트와 커버리지를 신경 쓴다고 그는 설명한다.[^beck1]
+코드와 복잡도와 테스트와 커버리지(coverage)를 신경 쓴다고 그는 설명한다.[^beck1]
 가치 체계는 손으로 코딩할 때와 같아서 정돈되고 동작하는 코드를 원하고,
 다만 그 코드를 거의 타이핑하지 않는다는 것이다.[^beck1]
 
@@ -223,7 +223,7 @@ agentic engineering은 전문 엔지니어가 기존 전문성을 증폭하는 �
 
 ### Agentic Coding
 
-Claude Code 문서는 Claude Code를 agentic coding 환경이라 부른다.
+Claude Code 문서는 Claude Code를 에이전틱 코딩 환경이라 부른다.
 질문에 답하고 기다리는 chatbot과 달리 파일을 읽고 명령을 실행하며 변경하고,
 사용자가 지켜보거나 방향을 바꾸거나 자리를 비워도
 스스로 문제를 풀어 간다는 설명이다.[^ccdocs]

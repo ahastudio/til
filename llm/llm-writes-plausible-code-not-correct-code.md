@@ -151,7 +151,7 @@ RLHF 이전의 베이스 모델에서는 측정 가능한
 SQLite는 ~156,000줄의 C다.
 전 세계 1조 개 이상의 활성 DB에서 실행된다.
 
-- 100% 분기 커버리지
+- 100% 분기 커버리지(coverage)
 - 100% MC/DC (Modified Condition/Decision Coverage)
   — DO-178C 항공 소프트웨어 Level A 기준
 - 테스트 스위트가 라이브러리의 **590배**
