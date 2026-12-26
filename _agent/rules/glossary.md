@@ -300,6 +300,7 @@ everywhere it is called for.
 | cold build | English | none | A build from a clean environment with nothing cached, as on Laravel Cloud. Candidate: 콜드 빌드. Provisional. |
 | cold read | English | none | An agent that has not seen the PR description describes a change from the diff alone, and a judge grades how well the two agree. Candidate: 콜드 리드. Provisional. |
 | cold start | English | none | The extra delay when a serverless function runs without a warm instance. Candidate: 콜드 스타트. Provisional. |
+| cold storage | English | none | Keeping private keys on devices that are not connected to a network. Candidate: 콜드 스토리지. Provisional. |
 | cold switch | English | none | Switching to a longer cache lifetime after the first miss. Never 콜드 전환. Provisional. |
 | collaboration agent | English | none | An AI agent for sessions whose goal evolves as the person works, as opposed to an automation (delegation) agent that carries out a well-defined task. Candidate: 협업 에이전트. Provisional. |
 | collaborative filtering | English | none | Recommending items from the behavior of similar users or items. Candidate: 협업 필터링. Provisional. |
@@ -429,6 +430,7 @@ everywhere it is called for.
 | detection order | English | none | An EU order that obliges a provider to scan users' messages for abuse material. Candidate: 탐지 명령. Provisional. |
 | determinism | English | none | The property that the same inputs always give the same simulation state. Candidate: 결정성. Provisional. |
 | deterministic simulation testing | English | none | Testing by running a system in a simulator that replays the same events exactly, as FoundationDB does. Candidate: 결정론적 시뮬레이션 테스트. Provisional. |
+| device passthrough | English | none | Giving a guest VM or sandbox direct access to a physical device, as with VFIO. Candidate: 장치 패스스루. Provisional. |
 | devirtualization | English | none | Replacing a dynamic method call with a direct call once the receiver class is known. Candidate: 가상 호출 제거. Provisional. |
 | DFlash | English | none | The speculative-decoding scheme whose small draft model ships with every Muse Glimmer checkpoint; the 1.5 drafters are called DFlash-2. Keep the name. Provisional. |
 | diarization | English | none | Splitting a recording by speaker, so that each word is tied to who said it. Never 다이어라이제이션. Candidate: 화자 분리. Provisional. |
@@ -463,6 +465,7 @@ everywhere it is called for.
 | DSL | English | none | Domain-specific language. Keep the abbreviation. Candidate: 도메인 특화 언어. Provisional. |
 | duty cycle | English | none | The legal share of time a radio may transmit in an unlicensed band. Candidate: 송신 시간 비율. Provisional. |
 | dwarf reed snake | English | none | The small Southeast Asian snake of the Toho University rolling study. Never a coined Korean name. Provisional. |
+| dwell time | English | none | How long a reader stays on a post before moving on, used as a ranking signal. Candidate: 체류 시간. Provisional. |
 | dynamic moat | English | none | A moat the product keeps earning as the customer's business changes, such as usage and data loops or earned trust. Candidate: 동적 해자. Provisional. |
 | E-E-A-T | English | none | Google's quality guideline of experience, expertise, authoritativeness and trust. Keep the abbreviation. Provisional. |
 | e-ink | English | none | An electronic-paper display that holds an image without power. Keep the form. Provisional. |
@@ -486,6 +489,7 @@ everywhere it is called for.
 | end-of-turn detection | English | none | Deciding that a user has finished speaking so that the agent may answer; abbreviated EOT. Candidate: 발화 종료 감지. Provisional. |
 | end-to-end driving policy | English | none | A single learned model that maps camera video directly to steering and acceleration instead of passing through hand-written rules, as in openpilot 1.0. Candidate: 종단 간 주행 정책. Provisional. |
 | end-to-end encryption | English | none | Encryption on the sender's device that only the recipient's device can undo. Candidate: 종단 간 암호화. Provisional. |
+| engagement rate | English | none | The share of impressions that drew a like, reply, repost or other action. Candidate: 참여율. Provisional. |
 | engram | English | none | DeepSeek's lookup table of stored vectors that a commenter says can sit on SSD instead of VRAM. Keep the term. Provisional. |
 | enshittification | English | none | Cory Doctorow's term for a product's gradual decline in quality, which the source applies to a codebase. Never 엔시티피케이션. Provisional. |
 | entity | English | none | In GPUI, a value of type T that the framework owns and hands out as an Entity<T> handle. Candidate: 엔티티. Provisional. |
@@ -513,6 +517,7 @@ everywhere it is called for.
 | executor | English | none | The scheduler that runs a framework's foreground and background tasks, as in GPUI. Candidate: 실행기. Provisional. |
 | EXIF | English | none | The metadata block of camera settings, date and GPS position in a JPEG photo. Keep the abbreviation. Provisional. |
 | exokernel | English | none | An OS design that exposes hardware resources so each application manages its own. Never 엑소커널. Provisional. |
+| export control | Korean | 수출 통제 | A government rule that limits who abroad may receive a technology, here access to AI models. Provisional. |
 | extension pack | English | none | VirtualBox's closed-source add-on package, which now holds only the Intel PXE ROM and the OCI integration. Keep the form. Provisional. |
 | external data | English | none | Tensor data that ONNX stores in files beside the model file. Candidate: 외부 데이터. Provisional. |
 | extractor | English | none | The Projections part that turns a codebase into a structured JSON extraction. Never 추출기. Provisional. |
@@ -536,6 +541,7 @@ everywhere it is called for.
 | fine-tuning | English | none | Further training of an existing model on added data; a fine-tune is the result. Candidate: 파인튜닝. Provisional. |
 | finite state machine | English | none | A machine with a fixed number of states that moves between them by input. Candidate: 유한 상태 기계. Provisional. |
 | Firestorm | English | none | The name of the M1's four high-performance CPU cores; its efficiency cores are Icestorm. Keep the name. Provisional. |
+| fiscal sponsorship | English | none | An arrangement in which a nonprofit acts as the legal and financial host of a project that has no entity of its own. Candidate: 재정 후원. Provisional. |
 | fit score | English | none | Switchly's AI percentage that says how well a resume matches a job description. Candidate: 적합도 점수. Provisional. |
 | fitness function | English | none | A measurable definition of better that a system is optimized against. Provisional. |
 | fixed layout | English | none | A document format whose line and page breaks are the same for every reader, unlike reflowing HTML. Candidate: 고정 레이아웃. Provisional. |
@@ -624,6 +630,7 @@ everywhere it is called for.
 | handoff | English | none | Transfer of task ownership from one agent to another. Provisional. |
 | handoverism | English | none | The view that running the world should be handed over to advanced AI while humans survive. Candidate: 이양주의. Provisional. |
 | hard mask | Korean | 하드 마스크 | A binary mask that fixes which pixels an edit may change, as in Nano Banana 3. Decided by the user. |
+| hard negative mining | English | none | Retraining a classifier on the examples it gets most wrong. Candidate: 어려운 음성 예시 발굴. Provisional. |
 | hardware as code | English | none | The source's own term for keeping a hardware design in linked text files tracked in Git so that every agent works from the same files. Provisional. |
 | hardware attestation | English | none | A check, backed by hardware keys, that proves to an app or server which system and software state a device runs. Candidate: 하드웨어 증명. Provisional. |
 | hardware root of trust | English | none | The hardware-anchored base of trust for firmware signatures. Never a coined Korean noun. Provisional. |
@@ -649,6 +656,7 @@ everywhere it is called for.
 | honeypot | English | none | A decoy system built to attract and record attacks. Candidate: 허니팟. Provisional. |
 | honeytoken | English | none | A decoy piece of data, such as a fake key or hostname, placed where only an unauthorized actor would read it, so that reading it raises an alarm. Candidate: 허니토큰. Provisional. |
 | hook | English | none | A defined point where a harness calls outside code. Never 훅. Provisional. |
+| hooking | English | none | The opening lines of a post written to stop a scrolling reader. Never 훅. Candidate: 후킹. Provisional. |
 | hoop snake | English | none | The mythical snake of US folklore that rolls like a hoop. Provisional. |
 | hot mitochondria paradox | English | none | The source's own name for the conflict between measured warm mitochondria and heat conduction limits. Provisional. |
 | HSM | English | none | Hardware security module that holds a signing key; a cloud HSM is the same service hosted remotely. Keep the abbreviation. Provisional. |
@@ -821,6 +829,7 @@ everywhere it is called for.
 | model routing | English | none | Choosing a different model per task or per step of a task by speed, cost and strength. Candidate: 모델 라우팅. Provisional. |
 | model-agnostic | English | none | Built so that any model provider can be swapped in. Candidate: 모델 비종속. Provisional. |
 | model-based testing | Korean | 모델 기반 테스트(model-based testing) | Testing that drives a real system through generated sequences of actions against a stated model of its rules, abbreviated MBT. Write the English alongside at first use in a document. Decided by the user. |
+| moderation | English | none | Managing what content an application shows or removes. Never 검열, which means censorship. Candidate: 콘텐츠 관리. Provisional. |
 | module | Korean | 모듈 | One course unit of the Open University, an eight-month course examined at the end. Write 모듈(module) at first use in a document. Decided by the user. |
 | monkey patching | English | none | Changing the behavior of existing classes and methods at runtime, as Ruby allows. Candidate: 몽키 패치. Provisional. |
 | monorepo | English | none | One repository that holds many projects built together, as Rattle's Bazel setup assumes. Candidate: 모노레포. Provisional. |
@@ -859,6 +868,7 @@ everywhere it is called for.
 | Neural Quantize | English | none | Eclectic's local model that reads the rhythm of a played part, including triplets mixed with straight notes, and quantizes it. Keep the product feature name. Provisional. |
 | nonce | English | none | A number used once, such as the per-signature random value of ECDSA. Never 논스. Provisional. |
 | nonequilibrium fluctuations | English | none | Random motion driven by energy flows, not by thermal equilibrium alone. Candidate: 비평형 요동. Provisional. |
+| normal technology | English | none | Narayanan and Kapoor's view of AI as a technology like electricity whose effects arrive slowly. Candidate: 평범한 기술. Provisional. |
 | normalization of deviance | English | none | Diane Vaughan's term for risk becoming accepted as normal because nothing has gone wrong yet. Candidate: 일탈의 정상화. Provisional. |
 | notarization | English | none | Apple's signing check for apps distributed outside the App Store. Candidate: 공증. Provisional. |
 | NPU | English | none | Neural processing unit: a chip block for neural-network inference, such as Apple's Neural Engine and Intel AI Boost. Keep the abbreviation. Provisional. |
@@ -882,6 +892,7 @@ everywhere it is called for.
 | operator | English | none | A Kubernetes controller that installs and runs an application, as in Peat. Candidate: 오퍼레이터. Provisional. |
 | OPFS | English | none | Origin private file system: the browser's private per-site file storage. Keep the abbreviation. Provisional. |
 | opset | English | none | A versioned set of operator definitions that an ONNX model imports. Candidate: 연산자 집합. Provisional. |
+| optimizer | English | none | The algorithm that updates a model's weights during training. Candidate: 최적화 알고리즘. Provisional. |
 | optionality | English | none | Keeping as many futures open as possible, such as selling, keeping the company or merging, instead of betting on one. Candidate: 선택지 확보. Provisional. |
 | oracle | English | none | The rule that decides whether a test result is correct. Never 오라클 alone in prose where it could be read as the company. Provisional. |
 | oracle problem | Korean | 오라클 문제(oracle problem) | The testing problem that no cheap rule exists to tell whether an output is correct. Write the English alongside at first use in a document. Decided by the user. |
@@ -1009,6 +1020,7 @@ everywhere it is called for.
 | quadgram | English | none | Any run of four consecutive characters in a text, used to score how language-like a decoded text is. Candidate: 4-그램. Provisional. |
 | quadratic attention | English | none | Full self-attention whose cost grows with the square of length. Provisional. |
 | quadratic sieve | English | none | A sub-exponential integer factoring algorithm. Candidate: 이차 체. Provisional. |
+| qualified view | English | none | A view that counts toward Twitter creator payouts: a paying user saw the post in the home timeline. Candidate: 유효 조회수. Provisional. |
 | quality gate | English | none | An automated first check that a contribution must pass before human review. Candidate: 품질 관문. Provisional. |
 | quant | English | none | A quantized build of a model at a given bit width, such as Q4_K_M. Candidate: 양자화 빌드. Provisional. |
 | quantization | English | none | Storing model weights in fewer bits to shrink memory use. Candidate: 양자화. Provisional. |
@@ -1040,6 +1052,7 @@ everywhere it is called for.
 | Registered Name Holder | English | none | The person or organization recorded as the legal owner of a domain, abbreviated RNH. Candidate: 등록 명의자. Provisional. |
 | registrar | English | none | A company accredited to register and transfer domain names for owners, such as Wix, Porkbun or Namecheap. Candidate: 도메인 등록기관. Provisional. |
 | registry | English | none | A published list from which the shadcn CLI downloads component source into a project by URL. Candidate: 레지스트리. Provisional. |
+| regression test | Korean | 회귀 테스트(regression test) | A test rerun after each change to confirm that what worked before still works. Write the English alongside at first use in a document. Provisional. |
 | regulatory capture | Korean | 규제 포획(regulatory capture) | A regulated industry shaping the rules so that they protect incumbents and block competitors. Write the English alongside at first use in a document. Decided by the user. |
 | rehabilitation plan | English | none | The plan approved by the court for repaying creditors. Candidate: 재생 계획. Provisional. |
 | release candidate | English | none | A build that will ship as the final version unless testing finds a problem; abbreviated RC. Candidate: 출시 후보. Provisional. |
@@ -1183,6 +1196,7 @@ everywhere it is called for.
 | skill score | English | none | A forecast's accuracy relative to a baseline such as Seasonal Naive, in percent, where higher is better. Candidate: 스킬 점수. Provisional. |
 | sleep-time compute | English | none | Letta's term for consolidating memory while the agent is idle. Provisional. |
 | SLH-DSA | English | none | The NIST post-quantum hash-based signature standard, formerly SPHINCS+. Keep the abbreviation. Provisional. |
+| sliding scale | English | none | Dues or prices that the payer chooses within a range according to ability to pay. Candidate: 자율 금액제. Provisional. |
 | SLO | English | none | Service level objective, a target for how reliably a service runs. Keep the abbreviation. Provisional. |
 | slop | English | none | Low-effort generic AI-made output, here in UI and copy. Never 슬롭. Candidate: 저품질 생성물. Provisional. |
 | slop creep | English | none | The source's own term for a codebase decaying through many individually reasonable changes. Never 슬롭 크립. Provisional. |
@@ -1218,6 +1232,7 @@ everywhere it is called for.
 | SQL injection | Korean | SQL 인젝션 | An attack that slips database commands into an input field or request. Decided by the user. |
 | squatting | English | none | Taking a name only to sell it or to keep it from its rightful owner. Candidate: 선점. Provisional. |
 | SSRF | English | none | Server-side request forgery: making a server send a request to an address the attacker chooses. Keep the abbreviation. Provisional. |
+| stacked pull request | English | none | A chain of small pull requests in which each builds on the one before. Candidate: 쌓은 변경 제안. Provisional. |
 | standby | English | none | A PostgreSQL server that follows the primary and can take over or serve reads. Candidate: 대기 서버. Provisional. |
 | state explosion | English | none | The state space of even a small program growing so large that model checking becomes infeasible. Candidate: 상태 폭발. Provisional. |
 | state file | English | none | Terraform's record that binds the written configuration to the live infrastructure. Keep the term. Provisional. |
@@ -1385,6 +1400,7 @@ everywhere it is called for.
 | warrant canary | English | none | A regularly updated statement that a provider has received no secret government order; if it stops updating, the order may have arrived. Candidate: 워런트 카나리. Provisional. |
 | WASI | English | none | WebAssembly System Interface: the standard host interfaces that let WebAssembly modules reach files, network and clocks outside the browser. Keep the abbreviation. Provisional. |
 | WasmGC | English | none | The WebAssembly garbage-collection feature that lets managed languages use the host collector. Keep the form. Provisional. |
+| watermark | English | none | A signal embedded in generated text, image or audio so that its origin can be detected later. Candidate: 워터마크. Provisional. |
 | weak fairness | English | none | The assumption that a thread that can always run is eventually scheduled. Candidate: 약한 공정성. Provisional. |
 | weak signal | English | none | A small observation, such as a prototype or an announcement, that hints at a trend not yet named. Candidate: 약한 신호. Provisional. |
 | web of trust | English | none | A decentralized way to confirm identities in which people sign the keys of those they know, so that trust extends to friends of friends; first described by Phil Zimmermann for PGP. Candidate: 신뢰망. Provisional. |
