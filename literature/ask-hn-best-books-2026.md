@@ -9,7 +9,7 @@ GN 토론: <https://news.hada.io/topic?id=39526>
 HN 사용자 Insanity가 2026년 12월 22일에 올린 질문이다.
 연말 연휴를 앞두고 책을 집어 들 사람이 많을
 테니 올해 읽은 가장 좋은 책을 나누자고 했다.
-2026년 12월 24일 기준 448점을 받았고 댓글은 629개다.
+2026년 12월 26일 기준 491점을 받았고 댓글은 681개다.
 올해 나온 책이 아니라 올해 읽은 책을 묻는 질문이라, 답의 대부분은 오래된 책이다.
 
 ### 여러 사람이 언급한 책과 작가
@@ -19,17 +19,17 @@ HN 사용자 Insanity가 2026년 12월 22일에 올린 질문이다.
 
 | 책 또는 작가                                | 언급한 사람 |
 | ------------------------------------------- | ----------- |
-| Dungeon Crawler Carl 시리즈 (Matt Dinniman) | 19명        |
-| Culture 시리즈 (Iain M. Banks)              | 12명        |
+| Dungeon Crawler Carl 시리즈 (Matt Dinniman) | 21명        |
+| Culture 시리즈 (Iain M. Banks)              | 15명        |
+| Haruki Murakami의 책                        | 12명        |
+| Lonesome Dove (Larry McMurtry)              | 11명        |
+| Greg Egan의 책                              | 11명        |
 | Brandon Sanderson의 책                      | 10명        |
-| Haruki Murakami의 책                        | 10명        |
 | East of Eden (John Steinbeck)               | 9명         |
-| Lonesome Dove (Larry McMurtry)              | 9명         |
-| Greg Egan의 책                              | 8명         |
+| There Is No Antimemetics Division (qntm)    | 9명         |
 | The Power Broker (Robert Caro)              | 7명         |
 | Hyperion (Dan Simmons)                      | 7명         |
-| There Is No Antimemetics Division (qntm)    | 7명         |
-| The Soul of a New Machine (Tracy Kidder)    | 5명         |
+| The Soul of a New Machine (Tracy Kidder)    | 7명         |
 
 busymichael은 스레드의 책을 언급 수로 정리한 표를 올렸고,[^busymichael]
 roansh는 역대 Ask HN 책 스레드를 모은 사이트를 소개했다.[^roansh]
@@ -93,7 +93,7 @@ GeekNews의 pkj3186이 스레드에 나온 책의 한국어판을 찾아 정리�
 
 ### 새 책보다 다시 읽은 책
 
-다시 읽었다는 말은 36명의 댓글에 나왔고, 오디오북은 13명이 언급했다.
+다시 읽었다는 말은 37명의 댓글에 나왔고, 오디오북은 15명이 언급했다.
 andyjohnson0는 올해 소설은 대부분 다시 읽은 책이었다며, 새 책을 더 읽어야겠지만
 옛 책을 다시 볼 시간이 없을지도 모를 나이가 되어 간다고 적었다.[^andyjohnson0]
 “올해의 책”을 묻는 언론의 목록과 다른 점이 여기 있다.
@@ -120,11 +120,20 @@ mvcosta91은 Fred Brooks가 Claude를 보지 못하고 떠난 것을 아쉬워�
 순위는 품질이 아니라 이 공동체에서
 함께 이야기할 사람을 찾기 쉬운 정도로 읽는 편이 맞다.
 
+같은 책에 대한 반대 평가도 있다.
+notbukowski는 가장 많이 언급된 『Dungeon Crawler Carl』을 두고
+인물이 평면적이고 설명이 지나치다며, 첫 권이 싫었는데
+전권을 읽을 이유를 모르겠다고 했다.[^notbukowski]
+mdnahas는 『Nonviolent Communication』의 이름이 모호하고 책은 좋지 않지만,
+사실과 믿음과 해석을 가르는 생각은 훌륭하다고 평했다.[^mdnahas]
+
 ### 한쪽으로 기운 서가
 
 영어로 쓰인 SF와 미국 역사, 기술 기업 이야기가 목록의 중심이다.
 한강과 무라카미처럼 번역된 작가도 나오지만,
 언급은 영어권에서 이미 널리 알려진 이름에 몰린다.
+Fraterkes는 위쪽 댓글의 상당수가 지난 10년 동안 HN에서
+늘 이야기되던 책이라고 지적했다.[^Fraterkes]
 다른 언어의 책을 찾는 독자에게는 basiliobeltran이 적은
 스페인 고전처럼 한 번만 나온 댓글이 더 쓸모 있다.[^basiliobeltran]
 
@@ -193,3 +202,9 @@ mattbrewsbytes는 한 권을 꼽는 대신, 자기 전에 전자책 단말로
 [^basiliobeltran]: <https://news.ycombinator.com/item?id=51014037>
 
 [^mattbrewsbytes]: <https://news.ycombinator.com/item?id=51008317>
+
+[^notbukowski]: <https://news.ycombinator.com/item?id=51038670>
+
+[^mdnahas]: <https://news.ycombinator.com/item?id=51037917>
+
+[^Fraterkes]: <https://news.ycombinator.com/item?id=51022082>
