@@ -2,13 +2,14 @@
 
 원문: [You probably want to train your own decision model.](https://www.gradiated.com/library/train-your-own-decision-model/)
 
-HN 토론: <https://news.ycombinator.com/item?id=51009503> (210점, 49개 댓글)
+HN 토론: <https://news.ycombinator.com/item?id=51009503> (211점, 49개 댓글)
 
 GN 토론: <https://news.hada.io/topic?id=39609>
 
 ## 요약
 
 Gradiated의 Charley Carriero가 2026년 12월 21일에 쓴 글이다.
+Gradiated는 PostHog가 소유한 브랜드다.
 콘텐츠 검토나 보안 점검처럼 같은 판단을 대량으로 반복하는 일에는
 범용 LLM보다 직접 학습한 작은 의사결정 모델(decision model)이 낫다고 주장한다.
 의사결정 모델은 글을 쓰는 대신 정해진 선택지마다 정답일 확률을 돌려준다.
@@ -30,12 +31,27 @@ Gradiated의 Charley Carriero가 2026년 12월 21일에 쓴 글이다.
 Gemma 4 31B는 농담을 섞어 171개 토큰으로 답했고, 같은 모델에서
 나온 linden-1은 출력 토큰 없이 세 선택지에 11.5%, 29.5%, 59.0%를 매겼다.
 
+방식이 모두 같지는 않지만 큰 줄기는 비슷하다고 글은 덧붙인다.
+선택지를 대문자로 표시하는 까닭은 Gemma의 어휘에서
+대문자 하나하나가 별도의 토큰이기 때문이다.
+이 변형은 의사결정 모델의 질문 구조를 쓴 프롬프트로 학습시켜 다듬는다.
+
+저자들이 시험 삼아 만든 linden-1은
+이미 의사결정용으로 바뀐 KnowLine-31B에서 출발했다.
+상업적 이용이 허락된 공개 데이터로 전체를 fine-tuning했고,
+하루 학습으로 Jev를 앞섰으며 정확도와 calibration이 조금 나아졌다고 한다.
+저자들은 이 모델을 더 좁은 업무용 모델의 바탕으로 쓴다.
+
 자기 업무에 맞추는 방법으로는 trainable head를 권한다.
 기존 의사결정 모델의 가중치는 그대로 두고
 뒤에 작은 층을 붙여, 기존 답을 얼마나 고칠지만 배우게 한다.
 바뀌는 parameter가 적으므로 데이터가 적어도 overfitting의 위험이 작다.
 정답이 붙은 사례 500개 이상이면 시작할 수 있고, 수천 개면 훨씬 좋다.
 Gradiated는 이 과정을 레시피로 담은 오픈소스 도구 grad를 함께 내놓았다.
+grad는 MIT license이며 자기 GPU나 Gradiated의 GPU에서 학습할 수 있다.
+만든 모델은 내려받아 직접 운영하거나 Gradiated Cloud에 맡길 수 있고,
+레시피가 좁게 느껴지면 Trainer API를 쓴다.
+글을 쓸 때 grad는 나온 지 1주일 남짓이었다.
 
 ## 분석
 
@@ -52,6 +68,15 @@ linden-1의 모델 카드가 이 특징을 숫자로 보여 준다.
 Jev 1.14는 두 경우에 165ms와 219ms여서 긴 입력에서는 순서가 뒤집혔다.
 다만 linden-1은 같은 장비에서,
 Jev는 공개 API로 잰 값이라 네트워크 시간이 다르게 들어 있다.[^card]
+
+### 토큰 하나의 확률을 읽는 방법과의 차이
+
+HN에서 hedgehog는 일반 모델에 토큰 하나를 만들게 하고
+logprob을 읽는 것과 전용 모델이 무엇이 다른지 물었다.[^hedgehog]
+senko는 원리는 같고 쓰기가 더 편할 뿐이라고 이해했다.[^senko-logprob]
+willy_k는 차이가 있다면 더 믿을 만한 확률을 내도록
+학습한 calibration에 있을 것이라고 답했다.[^willy_k]
+글의 설명도 출력 방식을 바꾸는 일 뒤에 질문 구조에 맞춘 학습을 둔다.
 
 ### 확률과 confidence의 차이
 
@@ -88,6 +113,12 @@ Jev는 공개 API로 잰 값이라 네트워크 시간이 다르게 들어 있�
 말하지만, 붙이기 전과 후의 정확도를 제시하지 않는다.
 HN의 fy20도 head가 실제로 얼마나 나아지게 하는지 물었고,
 저자는 앞선 실험에서 수치를 찾아보겠다고 답했다.[^fy20][^charcarr-numbers]
+
+다만 HN의 chrisellwood는 화면을 OCR한 결과를 분류하는 의사결정 모델을
+fine-tuning해 점수가 10점 가까이 올랐고, 거의 항상 도움이 되며
+비용도 크지 않았다고 전했다.[^chrisellwood]
+이는 head만 붙인 결과라고 밝힌 것은 아니므로,
+글의 방법에 대한 근거로는 제한적이다.
 
 하루 만에 Jev를 앞섰다는 대목도 나누어 읽어야 한다.
 출발점인 KnowLine-31B는 학습 전부터 Jev보다 점수가 높았고,
@@ -191,6 +222,14 @@ HN의 rahimnathwani는 “개를 위한 Uber를 만들어야 할까?”
 [^openrouter]: OpenRouter, [Tokens rose 37% in October](https://openrouter.ai/data/october-2026), 2026-11-06
 
 [^card]: Hugging Face, [gradiated/linden-1](https://huggingface.co/gradiated/linden-1)
+
+[^hedgehog]: <https://news.ycombinator.com/item?id=51014853>
+
+[^senko-logprob]: <https://news.ycombinator.com/item?id=51015200>
+
+[^willy_k]: <https://news.ycombinator.com/item?id=51018738>
+
+[^chrisellwood]: <https://news.ycombinator.com/item?id=51025273>
 
 [^guo]: arXiv, [On Calibration of Modern Neural Networks](https://arxiv.org/abs/1706.04599), 2017-06-14
 
