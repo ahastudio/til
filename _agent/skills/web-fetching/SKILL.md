@@ -8,6 +8,7 @@ description: Rules for fetching web content in this repository, covering the ord
 ## Table of Contents
 
 - Browser Choice: order of attempts is plain fetch, direct retrieval, then the user's own Chrome through the browser extension; the headless browser is a fallback only
+- Launching a Browser Yourself: always headless, never `--headed`; set a regular Chrome User-Agent when a site refuses
 - Twitter: never plain fetch for tweet URLs; open them in the browser and read the exact text
 - Paywalled and Logged-In Pages: browser only; if unreadable, stop and report
 - Other JavaScript-Rendered Pages: look for a `.md` sibling, oEmbed, JSON API or RSS first
@@ -42,6 +43,25 @@ report rather than switching silently.
 1. Is Claude in Chrome available in this session?
 2. If YES — use it. Do not use `agent-browser`.
 3. If NO — say so in the response, then fall back to `agent-browser`.
+
+## Launching a Browser Yourself (ABSOLUTE PRIORITY — NO EXCEPTIONS)
+
+**A browser you launch yourself runs headless. Never pass `--headed`, and never
+open a visible browser window, for Twitter or any other site.**
+
+When a site refuses the headless browser (Twitter answers the default
+User-Agent with `net::ERR_HTTP_RESPONSE_CODE_FAILURE`), stay headless and set a
+regular Chrome User-Agent. The option applies when the browser starts, so close
+the running one first:
+
+```bash
+UA="Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/141.0.0.0 Safari/537.36"
+agent-browser close --all
+agent-browser --user-agent "$UA" open "<URL>"
+```
+
+If the page still cannot be read headless, STOP and report the URL and what was
+tried. Do not switch to a visible window.
 
 ## Twitter (ABSOLUTE PRIORITY — NO EXCEPTIONS)
 
@@ -117,8 +137,8 @@ discover a new one, add it there rather than rediscovering it later.
 
 Use only when Claude in Chrome is unavailable, and say so when you do.
 
-1. `agent-browser open <URL>` — open a page (add `--headed` when a site
-   blocks headless)
+1. `agent-browser open <URL>` — open a page, headless (see «Launching a Browser
+   Yourself»)
 2. `agent-browser snapshot -i` — get interactive element tree
 3. `agent-browser click @<ref>` — click an element
 4. `agent-browser eval "<JS expression>"` — extract text via JavaScript
