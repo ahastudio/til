@@ -2,7 +2,7 @@
 
 원문: [Freehand: The Bitter Lesson Comes to Agent Harnesses](https://microsoft.github.io/FreeHand/)
 
-HN 토론: <https://news.ycombinator.com/item?id=50770612> (430점, 199개 댓글)
+HN 토론: <https://news.ycombinator.com/item?id=50770612> (449점, 205개 댓글)
 
 GN 토론: <https://news.hada.io/topic?id=38425>
 
@@ -38,7 +38,7 @@ Freehand는 하나의 규칙으로 만든 범용 하네스다.
 저자들은 5개 분야와 3개 최전선 모델 계열에서
 Freehand가 더 낫고 더 싸고 더 빠르다고 보고한다.
 각 모델 개발사의 자체 하네스(Codex, Claude Code,
-Gemini CLI)를 11개 설정 모두에서 앞서고, 평균 5.1점 높고 비용은 49% 낮다고 한다.
+Gemini CLI)를 11개 설정 모두에서 앞서고, 평균 5.1점 높고 비용은 45% 낮다고 한다.
 통제된 나란히 재실험에서는 다른 하네스들이 17~62% 더 오래 걸렸다.
 OpenCode, Pi, DeepSeek Harness, 워크플로와 타임아웃을
 여전히 고정하는 bash 전용 하네스도 앞선다고 한다.
@@ -48,6 +48,19 @@ OpenCode, Pi, DeepSeek Harness, 워크플로와 타임아웃을
 낮은 등급 세 모델에서는 개발사 하네스가 Freehand를 5.1~6.7점 앞서고,
 최전선 세 모델에서는 순서가 뒤집혀 Freehand가 2.5~7.6점 앞선다.
 
+### 요소를 하나씩 뺀 실험
+
+논문은 GPT-6-astra로 Freehand의 요소를 바꾸어 보는 ablation도 했다.[^paper]
+맥락 자기 관리를 90% 임계값 compaction으로
+바꾸면 점수는 거의 같고 과제당 비용이 5~18% 늘었다.
+Codex의 시스템 프롬프트와 도구를 되돌려 넣으면
+점수가 2.5~3.8점 떨어지고 비용이 52~67% 늘었다.
+저자들은 점수 하락과 비용 증가의 주된 원인이
+지시형 프롬프트와 전용 도구라고 해석한다.[^paper]
+
+API의 요청 크기 제한, 이미지 수 제한, 분류기 거부로 중단된 과제를 모두 빼고
+다시 비교해도 Freehand는 개발사 하네스보다 평균 4.3점 앞섰다.[^paper]
+
 ### 설정별 점수와 비용
 
 저장소 README의 표는 11개 설정에서 Freehand와
@@ -56,16 +69,16 @@ Freehand가 모든 설정에서 점수가 가장 높고 비용이 가장 낮다.
 
 | 벤치마크               | 모델            | Freehand        | 개발사 하네스                |
 | ---------------------- | --------------- | --------------- | ---------------------------- |
-| Terminal-Bench 4       | GPT-6-astra     | 57.1%, 3.12달러 | Codex 54.6%, 5.88달러        |
+| Terminal-Bench 4       | GPT-6-astra     | 57.1%, 3.34달러 | Codex 54.6%, 6.13달러        |
 | Terminal-Bench 4       | Claude Opus 5.5 | 61.9%, 3.38달러 | Claude Code 54.9%, 4.91달러  |
 | Terminal-Bench 4       | Gemini 4 Carbon | 57.1%, 8.76달러 | Gemini CLI 49.5%, 13.72달러  |
-| Terminal-Bench Science | GPT-6-astra     | 63.8%, 7.71달러 | Codex 58.1%, 12.99달러       |
+| Terminal-Bench Science | GPT-6-astra     | 63.8%, 8.54달러 | Codex 58.1%, 12.99달러       |
 | Terminal-Bench Science | Claude Opus 5.5 | 55.2%, 8.16달러 | Claude Code 54.3%, 12.86달러 |
-| Agents' Last Exam      | GPT-6-astra     | 67.5%, 1.92달러 | Codex 63.6%, 4.45달러        |
-| Agents' Last Exam      | Claude Opus 5.5 | 66.5%, 1.16달러 | Claude Code 62.2%, 2.29달러  |
-| OSWorld 2.1            | GPT-6-astra     | 76.2%, 3.96달러 | Codex 68.3%, 14.94달러       |
-| OSWorld 2.1            | Claude Opus 5.5 | 80.1%, 2.09달러 | Claude Code 74.9%, 7.49달러  |
-| AutomationBench        | GPT-6-astra     | 49.5%, 0.56달러 | Codex 44.8%, 0.89달러        |
+| Agents' Last Exam      | GPT-6-astra     | 67.5%, 2.06달러 | Codex 63.6%, 4.64달러        |
+| Agents' Last Exam      | Claude Opus 5.5 | 66.5%, 1.20달러 | Claude Code 62.2%, 2.29달러  |
+| OSWorld 2.1            | GPT-6-astra     | 76.2%, 4.51달러 | Codex 68.3%, 15.33달러       |
+| OSWorld 2.1            | Claude Opus 5.5 | 80.1%, 2.09달러 | Claude Code 74.9%, 4.47달러  |
+| AutomationBench        | GPT-6-astra     | 49.5%, 0.61달러 | Codex 44.8%, 0.89달러        |
 | AutomationBench        | Claude Opus 5.5 | 54.4%, 0.19달러 | Claude Code 47.9%, 0.27달러  |
 
 낮은 등급 모델에서는 Terminal-Bench 4의 순서가 뒤집힌다.[^repo]
@@ -91,15 +104,15 @@ SEC 재무 파싱에서 OpenCode의 읽기 도구는 78쪽 신고서를 세 번�
 Freehand는 신고서를 디스크의 텍스트로 바꿔 필요한 재무제표만 검색해 27번,
 116만 토큰, 2.66달러로 같은 점수를 냈다.
 mini-swe-agent는 bash만 쓰지만 30초 고정 타임아웃에 긴 작업이 끊겨 확인하는
-폴링이 334단계였고 호출은 403번, 70.77달러가 들었다.
+폴링이 334단계였고 호출은 403번, 71.45달러가 들었다.
 Freehand는 타임아웃을 스스로 정해 한 번에 최대 24분을 기다리고
-42번, 2.28달러에 끝냈다.
+42번, 2.47달러에 끝냈다.
 마지막 사례는 단백질 도킹 자세 순위를 매기는 무해한 구조 생물학 과제로, Codex의
-시스템 프롬프트만 바꿔 넣었더니 생물 안전 조항이 없는 그 프롬프트에서 모델이
+시스템 프롬프트만 바꿔 넣었더니, 그 프롬프트에 생물 안전 조항이 없는데도 모델이
 10번 중 10번 첫 턴에 거부했고 Freehand의 프롬프트에서는 10번 모두 수행했다.
 
 저장소는 2026년 11월 17일에 만들어졌고 MIT 라이선스이며
-2026년 12월 7일 기준 별 3,635개, fork 260개, 열린 이슈 100개다.[^repo]
+2026년 12월 26일 기준 별 14,642개, fork 1,243개, 열린 이슈 611개다.[^repo]
 README는 이 프로젝트를 Microsoft Research의 AgentOpt 시리즈의 하나로 소개한다.
 이 시리즈는 에이전트 시스템의 부분마다 한 프로젝트씩 다루며 SkillLens,
 SkillOpt, Resource2Skill, EnvOpt, EvalOpt, Freehand로 이루어진다.[^repo]
@@ -120,8 +133,10 @@ ACP v1로 편집기와 다른 로컬 클라이언트에 노출한다.[^repo]
 
 ### 설치와 사용
 
-macOS와 Linux를 지원하고, CLI와 웹 인터페이스는 WSL2의 Linux에서도 돈다.
-네이티브 Windows는 곧 지원할 예정이며 Python은 3.10 이상이 필요하다.[^repo]
+macOS, Linux와 미리보기 상태의 네이티브 Windows를 지원하고,
+WSL2의 Linux에서도 돈다.
+PyPI로 설치하려면 Python 3.10 이상이 필요하며,
+PyPI의 0.1.6에는 Windows 지원이 들어 있지 않다.[^repo]
 
 ```bash
 curl -LsSf https://raw.githubusercontent.com/microsoft/FreeHand/main/install.sh | sh
@@ -214,12 +229,11 @@ richardcrng는 캐시를 깨고도 총비용이 싸다는 점이
 
 ### 하네스 비교에서 설정의 공정성이 보이지 않는다
 
-비교 대상 하네스는 각자 기본 설정에서 돌았을 가능성이 크고,
-각 하네스에 맞는 최적 설정을 찾았는지는 페이지에서 알 수 없다.
-프로젝트 페이지에는 Freehand가 프롬프트를 짧게 만든 덕분에 얻은
-이득과 도구 구조 덕분에 얻은 이득을 나눈 결과가 나오지 않는다.
-README는 다른 기준선과 ablation과 분석이 논문에 있다고만 적는다.[^repo]
-요소별 ablation 결과가 있어야 어떤 요소가 성능에 기여했는지가 분명해진다.
+ablation은 프롬프트와 도구를 되돌렸을 때의 손해를 보여 주지만
+GPT-6-astra와 벤치마크 두 개에 한정된다.[^paper]
+프롬프트와 도구를 한꺼번에 되돌렸으므로
+둘 가운데 어느 쪽의 영향이 큰지는 나뉘지 않는다.
+비교 대상 하네스마다 최적 설정을 찾았는지도 분명하지 않다.
 
 HN의 carlosneves는 가장 비슷한 하네스인 mini-swe-agent가
 모든 막대 그래프에 들어가지 않은 이유를 물었다.[^carlosneves]
@@ -233,16 +247,32 @@ veeti는 자사 하네스를 뺀 나머지 중에서는 Pi가
 5개 벤치마크 가운데 4개에서 점수가, 5개 모두에서 비용이 가장 낫다고
 읽었고, 시험에서 code mode를 켰는지도 궁금해했다.[^veeti]
 
-### 안전 조항을 빼서 얻은 결과를 장점으로 보여 준다
+### 거부 사례가 보여 주는 범위
 
-마지막 사례는 Codex의 프롬프트가 생물 안전 조항 때문에
-무해한 과제를 거부하게 만들고 Freehand의 프롬프트는 수행한다는 비교다.
-이는 과잉 거부의 문제를 보여 주지만, 같은 구조가
-위험한 요청에서도 수행하게 만들 수 있다는 질문을 남긴다.
-페이지는 이 비교를 하네스가 모델의 결정을 막는 사례로만 제시하고
-안전 장치가 필요한 경우를 다루지 않는다.
-README는 첫머리에서 sandbox가 없고 명령이 묻지 않고 실행된다고 경고하므로 이
-질문에 대한 답은 안전 장치를 하네스 바깥의 실행 환경에 맡긴다는 쪽이다.[^repo]
+zdock 사례에서 Codex의 프롬프트에는 생물 안전 조항이 없었는데도
+모델이 무해한 과제를 거부했다.
+논문은 긴 지시형 프롬프트가 거부의 경계를 옮긴다고 해석한다.[^paper]
+과제 하나를 10번 실행한 결과이므로,
+긴 프롬프트가 언제나 과잉 거부를 늘린다고 말하기는 어렵다.
+짧은 프롬프트가 위험한 요청에서는 어떻게 동작하는지도 이 사례로는 알 수 없다.
+README가 sandbox가 없고 명령이 묻지 않고 실행된다고
+경고하는 만큼, 안전 장치는 실행 환경에서 따로 마련해야 한다.[^repo]
+
+### 캐시 만료와 실제 비용
+
+Misha Strebkov는 NATS 서버의 버그 두 개를 Claude Fable 5.2로
+고치게 하여 Freehand 0.1.4와 Claude Code를 비교했다.[^strebkov]
+두 하네스는 6번씩 모두 성공했지만
+Freehand가 시간은 81%, 비용은 16% 더 들었다.[^strebkov]
+모델이 긴 테스트를 7~14분씩 기다리는 동안 5분짜리 프롬프트 캐시가 만료되어,
+대화 전체를 다시 쓰는 비용이 생겼기 때문이다.[^strebkov]
+이 실험은 셀마다 3번 실행한 작은 규모이고,
+Freehand 0.1.6은 명령이 도는 동안 캐시를 유지하는 수정을 넣었다.[^strebkov]
+타임아웃을 모델에게 맡기려면 그 결정의 비용을
+모델이나 하네스가 알아야 한다는 사례다.
+
+HN의 kluyg는 Fable 5.2에서 Freehand가 개발사 하네스보다 못했다며,
+독립적인 검증을 기다려야 한다고 적었다.[^kluyg]
 
 ### 모델 개발사 하네스를 기준선으로 삼는다
 
@@ -274,7 +304,6 @@ Freehand의 세 요소 가운데 가장 특징적인 것은
 
 하네스가 결정을 적게 할수록 안전을 위한 제약은
 모델 자체나 실행 환경으로 옮겨 간다.
-Codex 프롬프트의 안전 조항이 하네스 안에 있었다는 사례가 보여 주듯,
 하네스를 얇게 만들면 그 책임을 누가 지는지가 비어 버린다.
 이 이동을 의도적으로 설계하지 않으면 안전이 빠진 채 성능만 남는다.
 
@@ -328,7 +357,13 @@ Freehand의 비용 차이가 이 쟁점의 비용을 보여 준다.
 
 ---
 
-[^repo]: GitHub, [microsoft/FreeHand](https://github.com/microsoft/FreeHand), 2026-12-07
+[^repo]: GitHub, [microsoft/FreeHand](https://github.com/microsoft/FreeHand), 2026-12-26
+
+[^paper]: arXiv, [Freehand: The Bitter Lesson Comes to Agent Harnesses](https://arxiv.org/html/2612.02442), 2026-12-09
+
+[^strebkov]: Misha Strebkov, [Don't sleep on it: Freehand vs Claude Code on two real bug fixes](https://strebkov.dev/posts/freehand-vs-claude-code/), 2026-12-09
+
+[^kluyg]: <https://news.ycombinator.com/item?id=50838515>
 
 [^pointlessone]: <https://news.ycombinator.com/item?id=50779440>
 
