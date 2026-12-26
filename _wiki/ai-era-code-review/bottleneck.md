@@ -85,6 +85,8 @@ OpenJDK는 AI 기여 금지의 첫 근거로 리뷰어 부담을
 오픈소스의 정책 대응은 [책임은 누구에게 있는가](accountability.md)에서 다룬다.
 검증 부채가 자율성 확대와 맞물리는 구조는
 [에이전틱 코딩의 실패/함정 패턴의 자율성이 검증을 잠식하는 구조](../agentic-coding-failure-patterns/autonomy-erodes-verification.md)에 더 자세히 있다.
+리뷰 앞뒤의 저장소와 CI가 한계에 닿는 순서는
+[부하가 무너뜨리는 순서](../agent-scale-dev-infra/bottleneck-order.md)에서 다룬다.
 
 ## 출처
 

@@ -121,6 +121,8 @@ Addy Osmani는 반대로 AI가 쓰고 사람은 위험도 분류만 보는 “�
 [하네스 엔지니어링의 검증 계층의 분리와 그 한계](../harness-engineering/evaluator-separation.md)에 있다.
 AI 리뷰를 결정론적 도구로 바꾸는 쪽은
 [리뷰를 어디로 옮기는가](shifting-review.md)를 본다.
+사람 리뷰 없이 통과시키는 세 가지 방식의 비교는
+[사람의 리뷰와 작업 기록](../agent-scale-dev-infra/human-review-and-records.md)에 있다.
 
 ## 출처
 

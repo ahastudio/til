@@ -160,6 +160,8 @@ Tan 스스로도 자신의 방식이 사실상 “불 꺼진 공장”이라고
 [에이전틱 코딩의 실패/함정 패턴의 스펙/TDD가 하는 일과 못 하는 일](../agentic-coding-failure-patterns/spec-and-tdd-as-guardrails.md)에,
 자율과 개입의 경계선은
 [어디까지 자율을 주고 어디서 개입해야 하는가](../agentic-coding-failure-patterns/where-to-draw-the-line.md)에 있다.
+병합 전 검증을 줄일 때의 정책과 조건은
+[CI와 병합 검증의 위치](../agent-scale-dev-infra/ci-and-merge.md)에 있다.
 
 ## 출처
 

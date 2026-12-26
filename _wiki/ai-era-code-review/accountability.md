@@ -99,6 +99,8 @@ Linus Torvalds는 LLM이 메인테이너에게 고통이 아니라 도움이 되
 관련: 이 비용 전가가 리뷰어 개인에게 어떻게
 쌓이는지는 [리뷰하는 사람](reviewers.md)에서,
 메인테이너 대기열의 규모는 [리뷰가 병목이 되다](bottleneck.md)에서 다룬다.
+에이전트가 만든 변경의 의도와 증거를 남기는 방법은
+[사람의 리뷰와 작업 기록](../agent-scale-dev-infra/human-review-and-records.md)에서 다룬다.
 
 ## 출처
 

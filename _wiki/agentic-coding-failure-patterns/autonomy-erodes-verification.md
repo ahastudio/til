@@ -127,6 +127,8 @@ reviewer) 2명, 수정자 1명으로 구성된 태스크 단위를 64개 동시�
 
 관련:
 [AI 시대의 코드 리뷰의 리뷰가 병목이 되다](../ai-era-code-review/bottleneck.md)는 검증 부채를 낳는 리뷰 병목의 실측 데이터와 러버스탬프 승인을 리뷰 쪽에서 정리한다.
+대규모 변경에서 사람의 확인을 무엇으로 바꾸는지는
+[사람의 리뷰와 작업 기록](../agent-scale-dev-infra/human-review-and-records.md)에서 다룬다.
 
 ## 출처
 
