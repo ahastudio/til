@@ -2,7 +2,7 @@
 
 원문: [We are entering the software singularity](https://borischerny.com/ai/2026/12/21/software-singularity.html)
 
-HN 토론: <https://news.ycombinator.com/item?id=50999769> (41점, 38개 댓글)
+HN 토론: <https://news.ycombinator.com/item?id=50999769> (920점, 1357개 댓글)
 
 ## 요약
 
@@ -50,6 +50,10 @@ LLM은 이 friction을 다시 한 자릿수 배율만큼 낮췄다고 그는 말
 그는 이런 실패 하나하나를 시험 사례로
 삼아 다시 일어나지 않게 자동화했다고 말한다.
 
+지난 1년 사이 팀의 여러 사람이 손으로 작성하고 디버깅하고
+최적화하던 일을 멈췄고, 코드를 운영에 올리기까지 챙기는 과정도 점점 자동화했다.
+Claude Code와 그 배포 도구는 Claude로 만들어진다.
+
 속도는 설계, 코딩, 권한 확인, 코드 검토,
 병합, 보안 검토의 병목을 차례로 없애면서 빨라졌다.
 인프라가 코드로 표현되어 있어서 모델이 코드를 쓰는 동시에 배포도 싸게 만든다.
@@ -71,6 +75,11 @@ Claude Code 팀의 첫 6개월 로드맵은 4~6개월, 다음은 2~3개월,
 지금은 목표를 정하고 접근을 합의한 뒤 방법은 개인과 소그룹에 맡긴다.
 그는 일의 대부분이 코딩이 아니라 제품 문제, 상위 시스템 설계,
 가정을 검증하는 절차를 분명히 말하는 데 있다고 느낀다.
+
+그는 1950년의 프로그래머에게 Chromium을 설명하기 어려웠을 것처럼,
+추상화가 쌓이기 전에는 상상하기 힘든 소프트웨어가 있다고 말한다.
+이제는 상상할 수 있을 때면 이미 만들 수 있어서,
+한계는 코드가 아니라 다음 것을 떠올리는 자신의 상상력처럼 느껴진다고 적는다.
 
 글의 결론은 software singularity다.
 소프트웨어를 만드는 일이 계획하는 일보다 빨라지는 지점을 뜻한다.
@@ -97,14 +106,28 @@ Cherny의 설명에서 속도는 모델 성능 하나가 아니라 병목 제거
 software singularity의 정의가 “만들기가 계획보다 빠른 지점”이 된다.
 로드맵 주기가 줄다가 없어진 일화는 이 정의를 팀 운영에서 보여 주는 근거다.
 
+### 추상화 층인가, 코드 생성인가
+
+HN에서 notarobot123은 LLM이 하는 일은 추상화 층이 아니라 코드 생성이며,
+산출물이 black box라면 프로그램의 추상화 수준과
+혼동해서는 안 된다고 했다.[^notarobot123]
+senfiaj는 기존 추상화는 결정적이지만 AI는 그렇지 않아,
+검토를 줄여 생산성을 올리면 신뢰 문제가 남는다고 지적했다.[^senfiaj]
+컴파일러의 출력은 읽지 않아도 되지만 모델의 출력은 아직 그렇지 않다.
+세 시대 구분이 성립하려면 이 차이를 메우는 검증 수단이 함께 있어야 한다.
+
 ## 비평
 
 ### 당사자의 관찰
 
 Cherny는 자신이 시작한 Claude Code와 Anthropic의 모델을 사례로 든다.
 Anthropic의 코드 비율, 산출 배수, 결함 감소는 모두 회사 안의 값이다.
-10~100배는 무엇을 산출로 셌는지 글에 나오지 않고,
-결함이 크게 줄었다는 말에도 수치가 붙지 않는다.
+10~100배는 무엇을 산출로 셌는지 글 본문에 나오지 않는다.
+결함이 크게 줄었다는 말에도 본문 수치가 없고,
+그 문장이 연결한 코드 검토 글은 revert와 incident가 늘지 않는 것을
+목표이자 안전장치로 설명할 뿐이다.[^code-review]
+그 글이 내놓는 수치는 실질적인 검토 의견이 달린 내부 PR이 16%에서
+54%로 늘었다는 것이어서, 출시 결함의 감소와는 다른 지표다.
 Google 등 다른 회사의 사례는 AI가 쓴 코드의 비율이어서
 같은 속도 향상을 보여 주는 값은 아니다.
 
@@ -138,6 +161,26 @@ Hacker News의 한 댓글은 사람은 써 보기 전에는 기능에 대한 자
 생산량의 증가와 사용자가 겪는 품질은 따로 측정해야 하는데,
 글은 뒤쪽을 뒷받침하는 자료를 거의 내놓지 않는다.
 
+### 병목이 원래 코딩이었는가
+
+HN의 infeyx는 코딩은 AI 이전에도 가장 빠른 부분이었고, 시간이 드는 것은
+문제를 이해하고 무엇을 만들지 조율하는 일이었다고 했다.[^infeyx]
+그렇다면 만들기가 계획보다 빨라지는 지점은 새로 생긴 것이
+아니라 일부 작업에서 더 뚜렷해진 것일 수 있다.
+wayeq는 LLM이 나온 지 몇 년인데도 쓰는 소프트웨어 대부분이 더 자주 고장 나고
+느려지는 이유를 모르겠다고 썼다.[^wayeq]
+개발 속도의 증가가 곧 사용자 품질의 증가라는 연결은 따로 입증이 필요하다.
+
+### 유지보수와 이해의 비용
+
+tuan은 만들기가 빨라진 만큼 유지보수도 빨라지는지 물었다.[^tuan]
+frogperson은 서비스를 없애는 PR이 30만 줄을 더하고
+2,000줄을 지웠으며 사람이 이해하기 어려워졌다고 전했다.[^frogperson]
+duendefm은 직접 반복해 고치지 않으면 코드에 대한 이해와 책임감,
+실력이 줄어든다고 걱정했다.[^duendefm]
+글은 만드는 속도를 말하지만,
+만든 것을 몇 년 뒤에 누가 이해하는지는 거의 다루지 않는다.
+
 ## 인사이트
 
 ### 만들 수 있게 된 일의 범위
@@ -168,6 +211,22 @@ Hacker News의 한 댓글은 공정 엔지니어가 생산 시설의
 ---
 
 [^shalmanese]: <https://news.ycombinator.com/item?id=51005575>
+
+[^notarobot123]: <https://news.ycombinator.com/item?id=51034312>
+
+[^senfiaj]: <https://news.ycombinator.com/item?id=51031448>
+
+[^code-review]: claude.dev, [How the Claude Code team does code review](https://claude.dev/blog/solving-code-review-at-anthropic/)
+
+[^infeyx]: <https://news.ycombinator.com/item?id=51030936>
+
+[^wayeq]: <https://news.ycombinator.com/item?id=51031279>
+
+[^tuan]: <https://news.ycombinator.com/item?id=51031358>
+
+[^frogperson]: <https://news.ycombinator.com/item?id=51031035>
+
+[^duendefm]: <https://news.ycombinator.com/item?id=51000102>
 
 [^rvz]: <https://news.ycombinator.com/item?id=51000014>
 
