@@ -60,6 +60,13 @@ commit 없이도 결과가 달라지는 쿼리는 등록할 때 오류로 거절
 만료 시각을 비교하는 조건은 고정된 시각을 매개변수로 넘기고
 주기적으로 다시 구독하는 식으로 바꿔야 한다.[^whitepaper]
 
+### 구독 만료 시각
+
+0.3.0에서는 구독 자체에 끝나는 시각을 줄 수 있게 되었다.
+`sql.as()`나 `.watch()`의 `expiresAt`에 토큰 만료 시각을
+넘기면 PostgreSQL 서버의 시계를 기준으로,
+commit이 없어도 그 시각에 구독이 오류 상태로 끝난다.[^release-030]
+
 ## 사용법
 
 Docker 이미지에는 확장이 설치되어 있다.
@@ -91,6 +98,13 @@ for await (const event of live) {
 다른 언어에서는 `kyber.subscribe()`와 `kyber.next()`를 일반 SQL로 호출한다.
 브라우저가 데이터베이스에 바로 붙는 구조는 아니다.
 애플리케이션 서버가 구독을 들고 WebSocket이나 SSE로 화면에 전달한다.
+
+`kybersql/drizzle`과 `kybersql/kysely`를 쓰면 ORM의 쿼리를 그대로 구독하고,
+`kybersql/effect`는 Effect SQL의 결과를 stream으로 내보낸다.
+읽기를 복제본으로 보내는 `replicas`와, 실시간 쿼리의 재실행을
+PostgreSQL 16 이상의 standby로 옮기는 `watchUrl` 선택지도 있다.
+홈페이지는 그림판에서 획과 커서를 모두 PostgreSQL 19에
+저장하는 공개 데모를 보여 준다.
 
 ## 도입 조건
 
@@ -189,6 +203,16 @@ PostgreSQL 16부터는 worker를 읽기 전용 standby로
 버전을 올릴 때마다 PostgreSQL을 재시작해야 한다.
 빠른 개선은 반갑지만, 재시작이 점검 시간을 뜻하는 서비스에는 그대로 부담이 된다.
 
+### 차이가 뒤집히는 측정
+
+같은 벤치마크의 채팅방 시험에서 작성자 이름을 바꾸고 세 방이 갱신되기까지의
+시간은 Supabase Broadcast가 1.92ms로, Kyber보다 0.09ms 빨랐다.[^bench]
+client가 방의 조인을 메모리에서 직접 유지하는
+조건이어서 구현 부담은 Broadcast 쪽이 크다.
+홈페이지는 이 항목에서 Broadcast를 빼고
+직접 운영한 Convex의 26.39ms를 기준으로 “12.2배”를 내세운다.
+어느 방식이 빠른지는 읽기 모양에 따라 달라진다.
+
 ## 인사이트
 
 ### 권한 설계가 정하는 비용
@@ -244,6 +268,8 @@ standby가 있다면 standby에서 화면 하나로 시작하는 길이 가장 �
 [^many]: GitHub, [Many subscribers and games](https://github.com/reylosql/kyber/blob/main/docs/many-subscribers.md)
 
 [^release]: GitHub, [v0.1.2](https://github.com/reylosql/kyber/releases/tag/v0.1.2), 2026-12-16
+
+[^release-030]: GitHub, [v0.3.0](https://github.com/reylosql/kyber/releases/tag/v0.3.0), 2026-12-20
 
 [^colinmcd]: <https://news.ycombinator.com/item?id=50908649>
 
