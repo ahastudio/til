@@ -2,9 +2,9 @@
 
 <https://eieio.games/shellvetica/>
 
-HN 토론: <https://news.ycombinator.com/item?id=51025885> (975점, 135개 댓글)
+HN 토론: <https://news.ycombinator.com/item?id=51025885> (1442점, 168개 댓글)
 
-Lobste.rs 토론: <https://lobste.rs/s/s1pwtn/shellvetica_font_operating_system>
+Lobste.rs 토론: <https://lobste.rs/s/s1pwtn/shellvetica_font_operating_system> (123점, 8개 댓글)
 
 GN 토론: <https://news.hada.io/topic?id=39574>
 
@@ -38,6 +38,14 @@ Shellvetica는 폰트 파일 하나로 배포되는 셸 환경이다.
 세션이 20줄을 넘으면 편집기의 한도 때문에 메모리가 부족해질 수 있고,
 페이지는 이때 앞의 명령을 지워 보라고 안내한다.
 Safari에서는 브라우저 시연이 원활하지 않을 수 있다.
+파일과 디렉터리 권한은 Unix 관례를 따르며,
+Windows처럼 Unix가 아닌 호스트에서는 일부 기능이 동작하지 않을 수 있다.
+HN의 yonatan8070는 Android의 Firefox에서는 처음 두 명령 뒤로 반응이 없고
+Chrome에서는 동작했다고 적었다.[^yonatan8070]
+
+리다이렉션도 Unix 규칙을 따른다.
+Hello_2D_World는 `echo h2>example.txt`가 기대와 다르게 동작해 살펴보니 `2>`가
+표준 오류를 보내는 표기였고, `h2` 뒤에 공백을 넣어 해결했다.[^hello2d]
 
 ### 동작 원리
 
@@ -141,6 +149,16 @@ AI 에이전트가 웹을 읽으면서 이 간격은 더 중요해진다.
 명령이나 계약 문구를 승인받는 화면이라면, 페이지가 고른 폰트가
 아니라 승인 도구 자신의 폰트로 실제 문자를 다시 보여 주는 편이 안전하다.
 
+### 가상 환경과 폰트 처리기의 위험은 다르다
+
+HN에서는 폰트가 공격 수단이 될 수 있는지를 두고 질문이 이어졌다.
+Shellvetica의 명령은 상상 속 sandbox의 파일만 다루며
+실제 파일에는 닿지 않는다고 pimlottc는 답했다.[^pimlottc-sandbox]
+반면 rvz는 폰트 처리기 자체의 취약점을
+AI 에이전트가 찾아 악용할 가능성을 걱정했다.[^rvz]
+앞의 답은 폰트 안의 셸에 관한 것이고 뒤의 걱정은 폰트를 읽는
+프로그램에 관한 것이므로, 두 위험은 따로 따져야 한다.
+
 ### 표현 형식이 계산을 품게 되는 경로
 
 글자를 치환하는 규칙의 목적은 계산이 아니었다.
@@ -172,6 +190,14 @@ HN의 kccqzy는 Chrome이 폰트 처리를 sandbox 안에서 하며,
 [^mmulet]: <https://news.ycombinator.com/item?id=51030351>
 
 [^eieio-limit]: <https://news.ycombinator.com/item?id=51027207>
+
+[^yonatan8070]: <https://news.ycombinator.com/item?id=51046732>
+
+[^hello2d]: <https://news.ycombinator.com/item?id=51035070>
+
+[^pimlottc-sandbox]: <https://news.ycombinator.com/item?id=51026698>
+
+[^rvz]: <https://news.ycombinator.com/item?id=51028889>
 
 [^bkowalski]: <https://news.ycombinator.com/item?id=51026840>
 
