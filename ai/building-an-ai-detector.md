@@ -2,7 +2,7 @@
 
 원문: [I spent three months investigating Pangram's false positives, built my own AI detector, and found more than I bargained for](https://www.xda-developers.com/spent-three-months-investigating-pangram-building-own-ai-detector/)
 
-HN 토론: <https://news.ycombinator.com/item?id=51023662> (19점, 0개 댓글)
+HN 토론: <https://news.ycombinator.com/item?id=51023662> (196점, 121개 댓글)
 
 Lobste.rs 토론: <https://lobste.rs/s/efuanp/investigating_pangram_s_false_positives>
 
@@ -18,6 +18,16 @@ Conway는 자신이 쓴 기사가 AI 글로 표시되자 석 달 동안 Pangram�
 결론은 두 층으로 나뉜다.
 Pangram의 판정이 글쓴이와 무관한 변화에 크게 흔들린다는 것은 관찰 결과다.
 그 원인이 글의 시대를 저자의 정체로 착각하는 데 있다는 것은 가설이다.
+
+### 1만분의 1이 가리키는 것
+
+Pangram 4.1의 대표 오탐률은 2022년 이전 문서 781,981건에서 잰 값이다.
+학술 글은 Pangram 4.0의 측정에서 62,971건 중 12건, 약 5,250분의 1이었다.
+4.1의 기술 문서는 평가에 쓰는 필드가 문자의
+90% 이상이 사람 글인 문서를 Human으로 돌려준다고 적는다.
+회사는 Conway에게 평가에서는 사람 글에 나온 AI 비율을
+조금이라도 모두 false positive로 센다고 답했고,
+9.58%가 AI로 나온 문서가 보고된 70건에 들어가는지는 답하지 않았다.
 
 ### 판정을 바꾼 변화
 
@@ -35,6 +45,17 @@ Conway는 같은 글에서 저자와 무관한 부분만 바꾸고 점수를 다
 Pangram 결과 화면의 복사 버튼을 눌러 다시 붙여 넣자 공백이 바뀌었다.
 2025년에 쓴 기사 19편을 무작위로 뽑은
 시험에서는 6편에 AI가 썼다는 구간이 나왔다.
+
+수정과 무관한 흔들림도 있었다.
+ESP32 기사의 오타 하나를 고치자 AI 비율이 8.52%에서 1.87%로 내려갔다.
+같은 4.1로 표시된 결과도 11월 21일과 27일 사이를 경계로 확률과 구간이 달라졌다.
+언어 모델이 만든 난수 100개는 높은 신뢰도의 AI 글로 판정되었고,
+순서를 섞자 사람 글이 되었다.
+말로 3분 44초 동안 녹음해 받아쓴 330단어 초안은 100% AI 글로 표시되었다.
+회사는 받아쓰기 프로그램이 LLM을 써서 저자에 해당하는
+결정을 많이 내리므로 false positive로 보지 않는다고 답했다.
+Conway는 Apple Voice Memos를 조사해 별도의
+LLM이 말을 고쳐 쓴 증거를 찾지 못했다고 반박했다.
 
 반대 방향의 오류도 만들어졌다.
 ChatGPT에 Napster 기사를 2001년 문체로
@@ -61,6 +82,22 @@ Conway는 토큰 수가 일치하는지를 3,897건에서
 Conway의 새 글을 91.72%의 비교에서 더 AI답다고 보았다.
 시대를 맞바꾸자 이 값은 17.73%로 내려갔다.
 두 탐지기 모두 AI 글과 사람 글을 구별하는 순위 시험에서는 0.999를 넘었다.
+
+### 학습 자료와 서식의 영향
+
+어려운 오답을 다시 학습시키는 hard negative mining은
+RAID 자료의 사람 글에서 false positive를 5.51%에서 4.38%로 낮추었다.
+같은 조치로 Conway가 2017년부터 2022년 11월까지 쓴 글의
+false positive는 5.61%에서 9.44%로 올랐다.
+
+직접 만든 탐지기가 Pangram의 판정을 맞힌 사례도 있다.
+아일랜드 뉴스의 두 문장에서 indicated를 said로
+바꾸면 사람 글이 된다는 예측이 Pangram에서도 그대로 나타났다.
+공개 탐지기 Anagram은 문단 사이의 빈 줄에 민감했다.
+학습 자료를 전처리한 뒤에도 빈 줄 하나의
+비율이 사람 글은 51.63%, AI 글은 93.14%였다.
+Conway가 연속된 줄 바꿈을 하나로 줄여 다시 학습시키자 빈 줄이
+AI 합성 글 쪽으로 점수를 옮기던 평균 폭이 87.68% 줄었다.
 
 ### 회사의 답변
 
@@ -155,6 +192,18 @@ Pangram이 연 현상금에서는 참가자가 2억 1,400만 단어의 온라인
 오탐은 드물면서 특정한 글에 몰려 있을 수 있고,
 두 결과는 그렇게 읽으면 함께 성립한다.
 
+### 필자를 향한 반론
+
+Hacker News에서는 글쓴이의 동기를 묻는 반론이 나왔다.
+Aurornis는 높은 점수가 일부 필자의 AI 등장 이후 글에 몰려 있으므로, AI를 썼다는
+설명이 가장 단순하다고 보고 기사의 통계 분석에도 의문을 제기했다.[^Aurornis]
+gitremote는 옛 글과 새 글의 점수 차이를 지적하는 것만으로는 학습 자료의
+시대가 섞였다는 설명과 통제 실험을 반박하지 못한다고 답했다.[^gitremote]
+
+공백이나 연도만 바꾼 결과는 Conway의 작성 과정과 무관하게 남는다.
+반면 그의 특정 기사가 false positive였다는 주장은 수정 이력과
+목격자에 기대며, 독자가 기사만으로 가릴 수는 없다.
+
 ### 며칠 만에 나온 수정
 
 Pangram은 12월 23일에 4.2를 내면서 드문 유니코드 문자가 점수를 흔들고
@@ -185,6 +234,12 @@ GeekNews의 xguru는 2021년까지 발표된 글이라는 조건이 사람 글�
 수천 건뿐이라도 이런 자료의 오탐률은 지금 제출되는
 과제에 대해 더 많은 것을 말해 준다.
 
+Hacker News의 azakai도 2022년 이후의
+확인된 사람 글로 검증해야 한다고 했다.[^azakai]
+rahimnathwani는 감독이나 기록이 있는 환경에서 모은 글은 실제의 여러 글쓰기를
+대표하지 못한다며 그런 자료를 만들 수 있다는 데 회의적이었다.[^rahim]
+그러므로 이 자료의 오탐률은 같은 조건에서 쓴 글에 한정해 읽어야 한다.
+
 ### 정답 없이도 잴 수 있는 뒤집힘 비율
 
 Conway의 방법에는 최근 글의 저자를
@@ -198,6 +253,16 @@ Conway의 방법에는 최근 글의 저자를
 이 비율이 높다면 오탐률이 아무리 낮아도 경계에 있는 점수를 근거로 삼기 어렵다.
 접근성 문서를 다루는 Quin이 평소에 무심코 하는 공백 정리가 저자 판정을 바꿀 수
 있다는 데 놀란 것도, 이 변화가 일상 업무에서 생긴다는 점을 보여 준다.[^Quin]
+
+### 언어에 따라 달라지는 위험
+
+jdw64는 한국어에서는 Pangram이 잘 맞지 않았다고 했다.
+2019년에 쓴 글이 AI 글로 표시되었고, 격식을 갖춘 문체일수록 false positive가
+잦았으며 인터넷 커뮤니티 말투의 AI 글은 탐지를 피했다는 것이다.[^jdw]
+한 이용자의 경험이지만, 영어에서 잰 오탐률을
+한국어 보고서나 과제에 그대로 옮기기 어렵다는 점은 분명하다.
+한국어 문서를 판정하려는 기관은 도입 전에
+격식체의 확인된 사람 글로 따로 재야 한다.
 
 ### 문서의 평균과 사람의 확률
 
@@ -241,3 +306,13 @@ AI를 쓰지 않았다는 사실을 확인할 검사는 없다고 지적한다.
 [^Quin]: <https://lobste.rs/s/efuanp/investigating_pangram_s_false_positives#c_pgdkol>
 
 [^singpolyma]: <https://lobste.rs/s/efuanp/investigating_pangram_s_false_positives#c_mdxvsd>
+
+[^Aurornis]: <https://news.ycombinator.com/item?id=51052588>
+
+[^gitremote]: <https://news.ycombinator.com/item?id=51049985>
+
+[^azakai]: <https://news.ycombinator.com/item?id=51045907>
+
+[^rahim]: <https://news.ycombinator.com/item?id=51047895>
+
+[^jdw]: <https://news.ycombinator.com/item?id=51048679>
