@@ -96,6 +96,8 @@ AI 이전에 리뷰는
 [리뷰는 무엇을 지키는가](purpose.md)에,
 리뷰어 부담을 키우는 작성자의 행동은
 [책임은 누구에게 있는가](accountability.md)에 있다.
+AI 도입 뒤 개발자의 고용과 일이 어떻게 바뀌는지는
+[개발자 일자리](../ai-industry-cost-and-labor/developer-jobs.md)에서 다룬다.
 
 ## 출처
 
