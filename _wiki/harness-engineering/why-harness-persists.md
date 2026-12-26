@@ -101,6 +101,11 @@ smell”](../../claude/fable-5-big-model-smell.md)은 이 논쟁에 방법론적
 [결정론적 강제와 텍스트 지침의 경계](deterministic-vs-prompted.md) ·
 [하네스는 소모품이다: 유지와 가지치기](harness-as-disposable.md)
 
+관련: 모델 공급자를 바꿀 수 있게 준비하는 방법은
+[공급자 이중화의 설계](../ai-provider-access-control/provider-redundancy.md)에,
+구독 로그인을 다른 하네스에서 쓰는 문제는
+[구독 로그인과 외부 클라이언트](../ai-provider-access-control/subscription-clients.md)에 있다.
+
 ## 출처
 
 - [openai/gpt-6-astra-harness-is-the-product.md](../../openai/gpt-6-astra-harness-is-the-product.md)
