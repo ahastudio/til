@@ -210,6 +210,7 @@ everywhere it is called for.
 | black-box testing | English | none | Testing that checks only a program's inputs and outputs without reading its code. Candidate: 블랙박스 테스트. Provisional. |
 | blast radius | English | none | The set of code that a change or failure can affect. Candidate: 영향 범위. Provisional. |
 | blend shape | English | none | A stored mesh deformation target blended by weight. Never 블렌드 셰이프. Provisional. |
+| blendshape | English | none | A stored mesh offset that is mixed by weight to form a facial expression. Candidate: 블렌드셰이프. Provisional. |
 | blocklist | English | none | A hashed list of known-bad keys, as in badkeys. Candidate: 차단 목록. Provisional. |
 | bloom | Korean | 블룸 | The graphics post-processing effect that makes bright areas glow into their surroundings; only in that sense. Write 블룸(bloom) at first use in a document. Decided by the user. |
 | Blueprint | English | none | Unreal Engine's node-based visual scripting system. Keep the name. Provisional. |
@@ -310,6 +311,7 @@ everywhere it is called for.
 | colophon | English | none | The closing note of a text or work that states its maker, patron and date. Candidate: 간기. Provisional. |
 | columnar storage | English | none | Storing each column's values together so that analytical scans read only the columns they need. Candidate: 컬럼형 저장소. Provisional. |
 | commitment scheme | Korean | 커밋먼트 스킴(commitment scheme) | Publishing a hash of a secret now so that one can prove later that one held it at that time. Write the English alongside at first use in a document. Decided by the user. |
+| commoditize your complements | English | none | A strategy of making the goods used together with your product cheap so your product gains value. Candidate: 보완재 범용화. Provisional. |
 | compaction | English | none | Summarizing old context in an agent. Never 압축 alone, which collides with data compression. Provisional. |
 | compaction thrashing | English | none | Compaction that keeps refilling the context right away until the harness stops the session. Never 압축 스래싱. Provisional. |
 | comparator | English | none | The Projections part that diffs two extractions to find what changed. Never 비교기. Provisional. |
@@ -751,6 +753,7 @@ everywhere it is called for.
 | line of sight | English | none | A straight unobstructed path between two radio points. Candidate: 가시선. Provisional. |
 | lineage | English | none | The trace of where data came from and where it is used. Candidate: 계보. Provisional. |
 | linear attention | English | none | Attention whose cost grows linearly with length by compressing history into a fixed-size state. Candidate: 선형 어텐션. Provisional. |
+| linear blend skinning | English | none | Moving mesh vertices by a weighted mix of joint transforms. Candidate: 선형 블렌드 스키닝. Provisional. |
 | linear memory | English | none | The single contiguous byte array that a WebAssembly module reads and writes. Keep the term. Provisional. |
 | linear type | English | none | A type whose value must be consumed exactly once, as by default in Rattle. Candidate: 선형 타입. Provisional. |
 | LiteRT | English | none | Google's successor runtime to TensorFlow Lite for on-device ML. Keep the product name. Provisional. |
@@ -918,6 +921,7 @@ everywhere it is called for.
 | paid media | English | none | Advertising bought on platforms such as Google and LinkedIn, as opposed to organic channels. Candidate: 유료 광고. Provisional. |
 | pairing-friendly curve | English | none | An elliptic curve that supports an efficient pairing, as used in BN254 and BLS12-381. Provisional. |
 | pane | English | none | One split area of a terminal window. Never 창 alone, which also means window. Provisional. |
+| paradata | English | none | Data about how a survey answer was entered, such as key events and response time. Candidate: 파라데이터. Provisional. |
 | parallax | English | none | Layers moving at different speeds on scroll to suggest depth. Candidate: 시차 효과. Provisional. |
 | parallel tool calls | English | none | A model issuing several tool calls in one step instead of one at a time. Candidate: 병렬 도구 호출. Provisional. |
 | Pareto frontier | English | none | The set of options that no other option beats on both axes at once. Candidate: 파레토 최전선. Provisional. |
