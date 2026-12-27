@@ -345,7 +345,8 @@ def check_prose(lines, in_fence, issues):
 
 LAYOUT_EXEMPT = re.compile(
     r"^(\||\[\^|<|#|원문:|영문판:|트윗:|영상:|논문:|HN 토론:|Lobste\.rs 토론:|GN 토론:|"
-    r"Show GN:|Show HN:|Ask GN:|Ask HN:|Tell HN:|Launch HN:|---|>|!\[|\s|([-*+]|\d+\.)\s)"
+    r"Show GN:|Show HN:|Ask GN:|Ask HN:|Tell HN:|Launch HN:|"
+    r"GeekNews Article:|---|>|!\[|\s|([-*+]|\d+\.)\s)"
 )
 SENT_END = re.compile(r"[.?!:][”’)\]]*(?:\[\^[^\]]+\])*$")
 
