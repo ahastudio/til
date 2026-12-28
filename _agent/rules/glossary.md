@@ -375,6 +375,7 @@ everywhere it is called for.
 | crossfade | English | none | Fading one track out while the next fades in. Candidate: 크로스페이드. Provisional. |
 | crowd augmentation | English | none | The paper's own term for AI agents trained on player contributions that extend a citizen science platform. Never 군중 증강. Provisional. |
 | crumple zone | Korean | 크럼플 존(crumple zone) | The author's metaphor for a deliberately large safety margin in cryptographic choices. Write the English alongside at first use. Decided by the user. |
+| cryptanalysis | Korean | 암호 분석(cryptanalysis) | The study of attacks on cryptographic schemes. Write the English alongside at first use in a document. |
 | cryptogram | English | none | A puzzle in which readable text is turned into symbols by a cipher. Candidate: 암호 퍼즐. Provisional. |
 | cryptographic agility | English | none | The ability to replace cryptographic algorithms without redesigning a system. Never 암호 민첩성 alone. Provisional. |
 | CSP | English | none | Content Security Policy, a browser header that limits what a page may load. Keep the abbreviation. Provisional. |
@@ -633,6 +634,7 @@ everywhere it is called for.
 | handoverism | English | none | The view that running the world should be handed over to advanced AI while humans survive. Candidate: 이양주의. Provisional. |
 | hard mask | Korean | 하드 마스크 | A binary mask that fixes which pixels an edit may change, as in Nano Banana 3. Decided by the user. |
 | hard negative mining | English | none | Retraining a classifier on the examples it gets most wrong. Candidate: 어려운 음성 예시 발굴. Provisional. |
+| hardness assumption | Korean | 난해성 가정(hardness assumption) | The assumption that a mathematical problem is hard to solve, on which a cryptographic scheme rests. Write the English alongside at first use in a document. |
 | hardware as code | English | none | The source's own term for keeping a hardware design in linked text files tracked in Git so that every agent works from the same files. Provisional. |
 | hardware attestation | English | none | A check, backed by hardware keys, that proves to an app or server which system and software state a device runs. Candidate: 하드웨어 증명. Provisional. |
 | hardware root of trust | English | none | The hardware-anchored base of trust for firmware signatures. Never a coined Korean noun. Provisional. |
@@ -739,6 +741,7 @@ everywhere it is called for.
 | latent semantic indexing | English | none | A 1988 Bellcore method that matches documents by shared meaning instead of shared words. Candidate: 잠재 의미 색인. Provisional. |
 | launch economics | English | none | The cost of lifting a system into orbit, driven by mass and volume. Candidate: 발사 경제성. Provisional. |
 | layer | Korean | 레이어 | Standalone layer is always 레이어. When an English word comes before it, the whole term stays English: semantic layer, never semantic 레이어. Decided by the user. |
+| layer looping | English | none | Running some model layers more than once to add compute without adding weight memory, as listed in Epoch AI's analysis. Candidate: 레이어 반복. Provisional. |
 | leader election | English | none | Choosing one of several tabs or processes to do a job that only one may do. Candidate: 리더 선출. Provisional. |
 | lean startup | English | none | Eric Ries's method of building a minimum product, testing it with customers and iterating. Candidate: 린 스타트업. Provisional. |
 | learning velocity | English | none | How fast a startup learns what works, the speed of learning times its direction. Candidate: 학습 속도. Provisional. |
@@ -1046,6 +1049,7 @@ everywhere it is called for.
 | recheck | English | none | The PostgreSQL step that tests index candidates against the real row to drop false matches. Candidate: 재검사. Provisional. |
 | recompilation | English | none | Rebuilding a program's source form from its binary to run it elsewhere. Candidate: 재컴파일. Provisional. |
 | recurring revenue | English | none | Revenue that keeps coming in on a contract instead of a one-time sale, as in Nvidia's plan to rent chips. Candidate: 반복 매출. Provisional. |
+| recursive self-improvement | English | none | AI helping to develop its successors, which in turn speed up the next ones, as in Anthropic's research restriction notice; abbreviated RSI. Candidate: 재귀적 자기 개선. Provisional. |
 | red teaming | English | none | Playing the attacker against a system or an AI model to expose its weaknesses. Candidate: 레드팀 활동. Provisional. |
 | redaction | English | none | Covering sensitive parts of a document or image before sharing. Never 리댁션. Candidate: 가림 처리. Provisional. |
 | reference architecture | English | none | A published design that other makers can follow. Candidate: 기준 설계. Provisional. |
