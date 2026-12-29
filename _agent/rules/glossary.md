@@ -98,6 +98,7 @@ everywhere it is called for.
 
 | Term | Form | Korean equivalent | Note |
 | --- | --- | --- | --- |
+| 0-click | English | none | An attack that needs no action from the victim, as in Calif's AirDrop chain; also written zero-click. Candidate: 제로클릭. Provisional. |
 | 9-9-6 | English | none | A work schedule of 9 a.m. to 9 p.m., six days a week. Keep the form. Provisional. |
 | A/B test | Korean | A/B 테스트 | Randomly splitting live traffic between two versions to compare results. Decided by the user. |
 | A2A | English | none | Agent2Agent: a protocol for agents to talk to other agents. Keep the abbreviation. Provisional. |
