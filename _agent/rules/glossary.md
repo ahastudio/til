@@ -188,6 +188,7 @@ everywhere it is called for.
 | backend | English | none | The storage system behind a gateway (POSIX filesystem, ScoutFS, Azure Blob Storage, another S3 server). Candidate: 백엔드. Provisional. |
 | background worker | English | none | A PostgreSQL process that an extension runs inside the server. Candidate: 백그라운드 워커. Provisional. |
 | backlink | English | none | A link from another site to a page, which classic SEO counts as a vote of authority. Candidate: 백링크. Provisional. |
+| backlog | English | none | The list of work items waiting to be done, as in Noodle's todos file. Candidate: 백로그. Provisional. |
 | backpressure | English | none | The slow end of a system telling the fast end to wait; here, pausing a loop when its open PRs reach a limit. Candidate: 배압. Provisional. |
 | backpropagation | English | none | Computing a model's error gap and pushing it back to adjust its weights; here an analogy for feeding production signals back into code. Provisional. |
 | backtest | Korean | 백테스트(backtest) | Scoring a forecasting method on past questions using only information available at that time. Write 백테스트(backtest) at first use in a document. Decided by the user. |
@@ -679,6 +680,7 @@ everywhere it is called for.
 | ICP | English | none | Ideal customer profile: the kind of buyer a company sells to. Keep the abbreviation. Provisional. |
 | ID3 | English | none | The tag format at the start of an MP3 file that holds title, artist and other frames. Keep the abbreviation. Provisional. |
 | idempotency | English | none | The property that repeating an operation has the same effect as doing it once. Candidate: 멱등성. Provisional. |
+| idiolect | English | none | One person's own way of using a language: favorite words and grammar. Candidate: 개인어. Provisional. |
 | illusion of explanatory depth | English | none | Overestimating one's understanding until asked to explain. Candidate: 설명 깊이 착각. Provisional. |
 | IME | English | none | Input method editor: the OS component that composes CJK text from keystrokes. Keep the abbreviation. Provisional. |
 | immediate mode | English | none | A GUI style that rebuilds and draws the interface every frame. Candidate: 즉시 모드. Provisional. |
@@ -803,6 +805,7 @@ everywhere it is called for.
 | measured boot | English | none | Recording each boot stage into TPM registers. Candidate: 측정 부팅. Provisional. |
 | meat proxy | English | none | The source's own term for a person who only carries information between two machines. Provisional. |
 | memory safety | English | none | The guarantee that a program never reads or writes memory it does not own. Candidate: 메모리 안전성. Provisional. |
+| mentorship | English | none | Helping engineers grow by sharing context and unblocking problems. Candidate: 멘토링. Provisional. |
 | merchant of record | English | none | A reseller that handles payment and tax for a seller. Candidate: 판매 대행사. Provisional. |
 | merge | Korean | 병합 | Joining Git branches. The whole stage of gathering piece results is 합치기(combine), never 합치기(merge). Provisional. |
 | merge queue | English | none | A queue that merges proposed code changes one by one after checks. Never 머지 큐. Candidate: 병합 큐. Provisional. |
@@ -904,6 +907,7 @@ everywhere it is called for.
 | oracle | English | none | The rule that decides whether a test result is correct. Never 오라클 alone in prose where it could be read as the company. Provisional. |
 | oracle problem | Korean | 오라클 문제(oracle problem) | The testing problem that no cheap rule exists to tell whether an output is correct. Write the English alongside at first use in a document. Decided by the user. |
 | orbital datacenter | English | none | A datacenter placed on satellites in orbit. Candidate: 궤도 데이터센터. Provisional. |
+| orchestration | English | none | Scheduling and coordinating the work of several agents. Candidate: 오케스트레이션. Provisional. |
 | orchestration color | English | none | Eclectic's preset combination of instruments that is applied to a sketch to orchestrate it. Candidate: 오케스트레이션 컬러. Provisional. |
 | orchestrator | Korean | 오케스트레이터 | The agent that plans, delegates and synthesizes. Provisional. |
 | orchestrator-subagent | Korean | 오케스트레이터-서브에이전트 | Anthropic's coordination pattern in which a lead agent delegates bounded subtasks to subagents and synthesizes the results. Write 오케스트레이터-서브에이전트, with the English alongside in headings and at first use. Decided by the user. |
@@ -1297,6 +1301,7 @@ everywhere it is called for.
 | TCC | English | none | Transparency, Consent and Control: the macOS privacy system that gates apps' access to protected data and folders. Keep the abbreviation. Provisional. |
 | TDD | English | none | Test-driven development: writing the test before the code. Keep the abbreviation. Provisional. |
 | TDRP | English | none | Transfer Dispute Resolution Policy: ICANN's process for disputes between registrars over a domain transfer. Keep the abbreviation. Provisional. |
+| Tech Lead | English | none | The role responsible for a team's technical direction; abbreviated TL. Candidate: 테크 리드. Provisional. |
 | technical debt | Korean | 기술 부채 | Cunningham's metaphor for rushed code. Write 기술 부채(technical debt) at first use in a document. Decided by the user. |
 | TED-AI | English | none | Top-Expert-Dominating AI: an AI better than top human experts at virtually all tasks. Keep the abbreviation. Provisional. |
 | TEDS | English | none | Tree-edit-distance-based similarity score for table structure, where 1 is perfect. Keep the abbreviation. Provisional. |
