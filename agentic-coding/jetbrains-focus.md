@@ -22,6 +22,8 @@ Focus는 여러 언어, 저장소, 에이전트를 한 화면에서 다루는 �
 관리하는 JetBrains Air를 결합한 형태이다.
 언어별 분석, 디버거, 프로파일러가 필요하면 code intelligence 플러그인을 더한다.
 서로 다른 기술을 쓰는 프로젝트도 한 작업 공간에서 열 수 있다.
+Kazakova는 댓글에서 Focus가 기존 IDE와 플랫폼과
+플러그인 API를 함께 쓰므로 나중에 옮기기가 수월할 것이라고 설명했다.
 
 EAP는 2027년에 시작하며, JetBrains는 같은 해부터 IDE 개발 역량을 Focus로 옮긴다.
 IntelliJ IDEA, PyCharm, GoLand는 당분간 계속 쓸 수 있다.
@@ -36,7 +38,10 @@ IDE 창을 열지 않아도 에이전트가 파일을 글자로
 검색하는 대신 엔진에 직접 물을 수 있다.
 기사는 Netflix가 IntelliJ IDEA의 엔진을 Claude Code와
 Codex에 연결해 20~30%의 효율 향상을 얻었다고 전한다.
+Netflix는 2026년 7월과 8월에 자사의 Java와 Kotlin 코드로 이를 측정했고,
+창 없이 엔진을 부르는 명령줄 도구는 직접 만들어야 했다.
 지금은 몇몇 회사가 Java와 Kotlin으로 시험하고
+있고, JetBrains는 함께 시험할 설계 협력사를 더 찾고
 있으며, 다른 언어로 넓힐 계획이지만 공개 시기는 정해지지 않았다.
 
 ### 사용자 반응과 남은 문제
@@ -47,6 +52,7 @@ JetBrains IDE 부문의 성장·매출 책임자 Anastasia Kazakova는
 AI를 원하지 않는 사용자를 위한 경험을 없앨 계획은 없으며,
 Focus가 사람과 에이전트를 똑같이 지원하게 하겠다고 답했다.
 
+JetBrains는 구독 하나로 Focus와 IDE CLI를 모두 쓸 수 있을 것이라고 밝혔다.
 정식 출시일, 기존 IDE의 종료 계획, 구체적인 가격 구조는 발표되지 않았다.
 C#과 C++는 Focus에서 처음부터 지원되지 않을 수 있고,
 일부 플러그인은 조금 고쳐야 한다.
@@ -119,6 +125,10 @@ GeekNews의 hambuga는 데이터베이스 연동과 통합 기능은 아직 JetB
 보고서는 두 회사가 함께 진행한 시험을 JetBrains가 자사 블로그에 실은 것이다.
 과제 수와 반복 횟수도 나와 있지 않다.
 
+또한 이 수치는 Netflix가 직접 만든 명령줄 도구로 잰 결과이다.
+기사는 IDE CLI를 쓰면 공식 지원을 받으며 같은 구성을 만들 수 있다고
+전하지만, 정식 제품이 같은 효율을 낸다는 측정은 따로 제시하지 않는다.
+
 ### 가격 고정이라는 표현
 
 기사는 인상 전에 구독하면 현재 가격이 앞으로 3년 동안 고정된다고 설명한다.
@@ -189,6 +199,15 @@ IDE CLI는 안전한 리팩터링과 진단, 실행 중인 프로그램의
 고치는 일은 틀린 변경 자체를 줄일 수 있다.
 구독료를 정당화하는 쪽은 뒤의 능력일 것이다.
 
+GeekNews에는 이 경쟁을 더 어렵게 보는 의견도 있다.
+kallare는 레거시 시스템이 아니라면 AI가 잘 다루는 언어를 고르면 되므로
+언어별 사용을 최적화해 주는 가치가 얼마나 될지 의문을 제기했다.[^kallare]
+Focus가 ADE 제품들과 경쟁해야 하는데 이미 큰 회사가 수익성을 먼저 따지며
+만들기는 쉽지 않을 것이라고도 보았다.[^kallare-ade]
+click은 Java와 Kotlin의 언어 서버를 다른 편집기에 제공하는
+방안은 많이 늦었고, Swing을 크게 뜯어고쳐 오래 끌고
+온 탓에 자원 사용량 문제도 크다고 적었다.[^click]
+
 ### 무료 편집기의 역할
 
 무료 Focus는 유료 기능으로 이어지는 배포 경로이기도 하다.
@@ -230,3 +249,9 @@ Focus에서는 여러 프로젝트가 한 창에 열리고,
 [^priorities]: The JetBrains Blog, [JetBrains at 26: Our Priorities](https://blog.jetbrains.com/blog/2026/12/01/jetbrains-at-26-our-priorities/), 2026-12-01
 
 [^hambuga]: <https://news.hada.io/topic?id=39547#cid72189>
+
+[^kallare]: <https://news.hada.io/topic?id=39547#cid72255>
+
+[^kallare-ade]: <https://news.hada.io/topic?id=39547#cid72254>
+
+[^click]: <https://news.hada.io/topic?id=39547#cid72192>
