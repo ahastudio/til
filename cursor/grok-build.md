@@ -4,6 +4,8 @@
 
 HN 토론: <https://news.ycombinator.com/item?id=50703930> (42점, 4개 댓글)
 
+HN 토론: <https://news.ycombinator.com/item?id=50703885> (35점, 13개 댓글)
+
 GN 토론: <https://news.hada.io/topic?id=38215>
 
 ## 요약
@@ -87,6 +89,38 @@ Jira 같은 앱에서 `@Cursor` 대신 `@Build`를 쓴다.
 글은 2027년에 컴퓨트 10GW를 추가로 가동하고 첫 Starmind 위성을
 쏘아 우주 기반 컴퓨트를 현실로 만들 계획이라고 쓰며, 12월 3일 워크숍을 안내한다.
 
+### 제품 페이지의 소개
+
+제품 페이지는 Grok Build를 “AI 엔지니어링 팀원”으로 소개하고,
+일을 맡긴 뒤 돌아온 결과를 검토하는 방식을 앞세운다.[^product]
+Grok, Anthropic, OpenAI, open-weight 모델을 쓸 수 있으며,
+요청마다 성능과 비용을 따져 모델을 골라 보낸다고 설명한다.[^product]
+클라우드 에이전트는 Mac, Windows, Linux VM을 하나씩 받아 코드와
+테스트를 실행하고 증거를 붙인 pull request를 돌려준다.[^product]
+
+리뷰 에이전트는 네 가지다.[^product]
+
+- Bugbot: pull request의 버그를 찾는다.
+- Security Review: 취약점과 수정안을 낸다.
+- Change Monitors: 반영되는 위험한 변경을 살핀다.
+- Incident Management: 무엇이 왜 고장 났는지 알린다.
+
+활용 사례에는 다음 수치가 붙어 있다.[^product]
+
+| 사례             | 제품 페이지의 수치                  |
+| ---------------- | ----------------------------------- |
+| 버그 분류와 해결 | 주 2,000건의 자율 에이전트 실행     |
+| 코드 리뷰        | 월 2,000건의 pull request 리뷰      |
+| 새 기능 개발     | 주간 production commit 3배          |
+| 마이그레이션     | 한 핵심 마이그레이션에서 75% 빨라짐 |
+| 자동 테스트      | flaky test 850개에서 0개            |
+
+기업용으로는 무보존(zero data retention), 고객 데이터 학습 금지,
+SAML SSO, SCIM, SOC 2 Type 2 인증, 연간 침투 테스트,
+저장 시 AES-256과 전송 시 TLS 1.2 이상의 암호화를 내세운다.[^product]
+설치는 `curl -fsSL https://grok.com/product/build/install.sh | bash`로 하며,
+데스크톱 앱과 CLI를 macOS, Linux, Windows에서 쓴다.[^product]
+
 ## 분석
 
 ### 브랜드 통합은 제품보다 이름의 정리가 먼저다
@@ -136,6 +170,14 @@ IDE의 VS Code 내부 위에서 떼어 냈다고 한다.
 오픈 베타이고 앞으로 몇 주에 걸쳐 배포된다는 문장은,
 지금 쓰는 사용자 모두가 같은 앱을 보지는 않는다는 뜻이다.
 
+### 사례 수치의 출처와 기준
+
+제품 페이지의 2,000건, 3배, 75%, 850개라는 수치에는 기간의 시작점,
+비교 기준, 측정 방법이 붙어 있지 않다.[^product]
+주 2,000건의 실행은 사용량일 뿐 해결한 버그의 수가 아니며, flaky test가
+0이 된 것도 고친 결과인지 지우거나 건너뛴 결과인지 수치만으로는 구분되지 않는다.
+
+
 ### 전망의 근거가 제품 글에 붙어 있다
 
 2027년의 10GW와 위성은 코딩 도구의 기능과 직접 이어지지 않는 계획이고,
@@ -146,6 +188,13 @@ IDE의 VS Code 내부 위에서 떼어 냈다고 한다.
 
 HN에서 andrewlin247은 Cursor가 훨씬 나은 이름이었다고 했고,[^andrewlin247]
 rearview는 Grok Build가 Cursor만큼 멋져 보이지 않는다고 했다.[^rearview]
+
+실사용 경험을 든 반응도 있다.
+약 9개월 동안 Cursor를 많이 썼다는 ryx는 다른 모델용 credit은 며칠 만에 떨어지고
+Grok 사용량은 한 달 내내 20% 아래였다며,
+Grok이 코딩과 계획에서 Claude에 못 미친다고 떠날 뜻을 밝혔다.[^ryx]
+jdlyga는 앱이 이전 중인 상태처럼 느껴지며
+새 agent window의 베타에 버그가 많다고 했다.[^jdlyga]
 
 GeekNews에서 hmmhmmhm은 한때 Cursor를 주력으로 썼는데
 지금은 Claude와 ChatGPT만 쓴다고 했고,[^hmmhmmhm] mse9000은 설정을
@@ -173,9 +222,15 @@ Slack과 GitHub 같은 곳에 걸어 둔 멘션 규칙과 팀 문서가 영향�
 
 ---
 
+[^product]: [Grok Build: Autonomous AI coding agents | Grok](https://grok.com/product/build)
+
 [^andrewlin247]: <https://news.ycombinator.com/item?id=50704213>
 
 [^rearview]: <https://news.ycombinator.com/item?id=50707446>
+
+[^ryx]: <https://news.ycombinator.com/item?id=50705313>
+
+[^jdlyga]: <https://news.ycombinator.com/item?id=50707297>
 
 [^hmmhmmhm]: <https://news.hada.io/topic?id=38215#cid70954>
 
